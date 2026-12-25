@@ -1,6 +1,744 @@
 {
- "updated": "2026-12-24T06:33:12.566873+00:00",
+ "updated": "2026-12-25T06:43:30.855369+00:00",
  "articles": [
+  {
+   "paper": "The Daily Star",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "We cannot fight poverty with outdated data",
+   "date": "2026-12-25",
+   "url": "https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931",
+   "excerpt": "Bangladesh is facing a painful reality. Poverty is mounting again, but the figures used to understand its scale are largely estimates, not findings from an updated official household poverty survey.",
+   "fullText": "This raises a fundamental question: how accurately can we plan public spending to reduce poverty when our most comprehensive official household poverty data are already several years old? Poverty statistics are not simply numbers used in economic reports. They influence decisions about cash transfers, food assistance, subsidies, healthcare spending, and development priorities. They also matter when governments decide how much revenue to raise and who should bear the burden of taxation. When the underlying information is outdated, even well-intentioned fiscal policies risk missing the people they are designed to help.\n\nConsider Bangladesh’s social protection system. The FY2026-27 budget proposed allocating Tk 1,44,338 crore to social safety net programmes, up 13.89 percent from the previous year’s revised budget. This is a significant commitment of public resources. But larger allocations do not necessarily mean better protection for poor households.\n\nThe World Bank’s latest assessment highlights a troubling mismatch. Bangladesh administers around 90 social protection programmes across 25 ministries. Yet, according to the World Bank’s analysis of 2022 data, programmes designed to support poor and vulnerable households excluded more than 60 percent of households in the poorest fifth of the population, while reaching 18 percent of those in the richest fifth.\n\nThe Family Card initiative offers an opportunity to improve the way household assistance is organised. However, its effectiveness will depend on accurate beneficiary identification, transparent eligibility criteria, and updated information about household circumstances. A digital card cannot correct targeting errors if the information behind it is unreliable.\n\nThere is another problem with depending too heavily on conventional poverty estimates. The poverty line tells us who falls below a particular threshold, but it does not fully explain how economically secure those above it really are. A household may be classified as non-poor but survive on irregular earnings, borrowed money or reduced spending on essential services. BBS’s Living Standard Survey 2025 found that 47.42 percent of households nationwide had fallen into debt amid rising living expenses and stagnant earnings. One serious illness, job loss, or flood may be enough to push a family into poverty.\n\nPublic debate often concentrates on how much the government allocates for poverty reduction. Far less attention is given to how the government collects revenue and whether those measures place additional pressure on low-income households.\n\nFor a country seeking to strengthen domestic resource mobilisation, this creates a difficult policy challenge. Bangladesh needs more revenue to finance essential public services, infrastructure, and social protection. But increasing revenue without understanding its distributional consequences risks placing additional burdens on households already struggling to meet basic needs.\n\nThe solution is not to avoid taxation or preserve every subsidy. Rather, fiscal decisions should be informed by evidence about who ultimately pays and who benefits. Fiscal incidence analysis offers a practical way forward. By examining taxes, transfers, subsidies, and public services together, policymakers can assess whether the overall fiscal system reduces poverty and inequality. Such analysis can also help anticipate the effects of proposed tax changes, energy price adjustments, or subsidy reforms before they are implemented.\n\nThe World Bank’s October 2026 assessment illustrates why such analysis matters. Using 2022 household data, it found that the poverty-reducing effects of direct taxes and transfers were offset by regressive indirect taxation, even after accounting for subsidies. Poor households, therefore, paid more in taxes than they received through cash transfers and subsidies, although publicly funded healthcare and education helped offset this burden.\n\nBut credible analysis depends on reliable household information. Without sufficient current data on consumption, income, employment, and vulnerability, policymakers cannot confidently assess how proposed fiscal measures will affect different population groups today. What, then, should Bangladesh do differently?\n\nFirst, poverty measurement needs to become more regular, timely, and transparent. Beyond completing the ongoing HIES, BBS should establish a predictable cycle for comprehensive household surveys and publish clear methodologies for interim poverty estimates. These estimates should be distinguished from survey-based official poverty statistics, while providing policymakers with more timely evidence. Measures of vulnerability, including employment insecurity, healthcare costs, indebtedness, and exposure to climate shocks should complement conventional poverty indicators.\n\nSecond, the distributional effects of fiscal policy should receive greater attention during budget preparation. Alongside revenue and expenditure projections, the government should publish assessments showing how major tax proposals, subsidies, and social transfers are likely to affect different income groups. This would help policymakers and citizens understand whether fiscal decisions are reducing poverty or creating additional financial pressure for vulnerable households.\n\nThird, poverty data must be connected more effectively with social protection delivery. The World Bank has highlighted the importance of implementing Bangladesh’s Dynamic Social Registry to improve beneficiary identification and enable continuous enrolment. Such systems should be supported by transparent eligibility rules, regular updates, and accessible mechanisms for correcting errors or appealing exclusion.\n\nThese reforms require coordination among BBS, the Ministry of Finance, social protection agencies, and other institutions responsible for collecting and using household information. Poverty measurement should not remain disconnected from budget formulation, revenue policy, and public expenditure management.\n\nA government budget is ultimately a statement of priorities. It determines who contributes to public revenue, who receives public support, and who needs attention. Those decisions must be grounded in the realities households face today, not only in conditions recorded several years earlier.\n\nBangladesh does not lack poverty reduction commitments. What it needs is a stronger connection between poverty evidence and fiscal decisions. Until we can measure poverty and vulnerability more accurately, we cannot know with sufficient confidence whether public money is reaching the people who need it most.\n\nRizwana Tabassum is PhD researcher and finance and governance professional.",
+   "hasFullText": true,
+   "words": [
+    {
+     "w": "poverty",
+     "sentence": "This raises a fundamental question: how accurately can we plan public spending to reduce poverty when our most comprehensive official household poverty data are already several years old?"
+    },
+    {
+     "w": "households",
+     "sentence": "But larger allocations do not necessarily mean better protection for poor households."
+    },
+    {
+     "w": "household",
+     "sentence": "This raises a fundamental question: how accurately can we plan public spending to reduce poverty when our most comprehensive official household poverty data are already several years old?"
+    },
+    {
+     "w": "revenue",
+     "sentence": "They also matter when governments decide how much revenue to raise and who should bear the burden of taxation."
+    },
+    {
+     "w": "protection",
+     "sentence": "Consider Bangladesh’s social protection system."
+    },
+    {
+     "w": "analysis",
+     "sentence": "Yet, according to the World Bank’s analysis of 2022 data, programmes designed to support poor and vulnerable households excluded more than 60 percent of households in the poorest fifth of the population, while reaching 18 percent of those in the richest fifth."
+    },
+    {
+     "w": "decisions",
+     "sentence": "They influence decisions about cash transfers, food assistance, subsidies, healthcare spending, and development priorities."
+    },
+    {
+     "w": "information",
+     "sentence": "When the underlying information is outdated, even well-intentioned fiscal policies risk missing the people they are designed to help."
+    },
+    {
+     "w": "subsidies",
+     "sentence": "They influence decisions about cash transfers, food assistance, subsidies, healthcare spending, and development priorities."
+    },
+    {
+     "w": "transfers",
+     "sentence": "They influence decisions about cash transfers, food assistance, subsidies, healthcare spending, and development priorities."
+    },
+    {
+     "w": "percent",
+     "sentence": "The FY2026-27 budget proposed allocating Tk 1,44,338 crore to social safety net programmes, up 13.89 percent from the previous year’s revised budget."
+    },
+    {
+     "w": "policymakers",
+     "sentence": "By examining taxes, transfers, subsidies, and public services together, policymakers can assess whether the overall fiscal system reduces poverty and inequality."
+    }
+   ]
+  },
+  {
+   "paper": "The Daily Star",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Alleged rape attempt by police shocking",
+   "date": "2026-12-25",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/alleged-rape-attempt-police-shocking-4368911",
+   "excerpt": "Ensure an impartial probe and take appropriate action",
+   "fullText": "These allegations come at a time when police are already facing serious questions about their ability to maintain law and order and curb crime. Data shows a nearly 2.5 percent rise in major crimes in the first six months of the current government’s tenure, with murders, violence against women and children, and attacks on police increasing. Public confidence in law enforcement is already weak, and now police officers themselves stand accused of serious crimes, including sexual assault and attempted rape. This is an alarming institutional failure that cannot be brushed aside as the misconduct of a few individuals.\n\nThe incident also underscores the state of women’s safety in the country, where widespread violence against women and girls persists amid weak law enforcement and low conviction rates, allowing many perpetrators to go unpunished. If those entrusted with protecting women act like criminals themselves, where can people turn for justice and protection?\n\nThe local police authorities have said they are investigating the allegations and that legal action will follow if they are proven. But given the gravity of the accusations, an assurance of an investigation is not enough. Police must ensure that the investigation is independent, impartial and completed without delay. The complainants and their family must also be protected from further intimidation or pressure. Any politically motivated harassment under the cover of law must stop as well. Criminal behaviour within the police force must not be tolerated.",
+   "hasFullText": true,
+   "words": [
+    {
+     "w": "allegations",
+     "sentence": "These allegations come at a time when police are already facing serious questions about their ability to maintain law and order and curb crime."
+    },
+    {
+     "w": "already",
+     "sentence": "These allegations come at a time when police are already facing serious questions about their ability to maintain law and order and curb crime."
+    },
+    {
+     "w": "enforcement",
+     "sentence": "Public confidence in law enforcement is already weak, and now police officers themselves stand accused of serious crimes, including sexual assault and attempted rape."
+    },
+    {
+     "w": "investigation",
+     "sentence": "But given the gravity of the accusations, an assurance of an investigation is not enough."
+    },
+    {
+     "w": "serious",
+     "sentence": "These allegations come at a time when police are already facing serious questions about their ability to maintain law and order and curb crime."
+    },
+    {
+     "w": "themselves",
+     "sentence": "Public confidence in law enforcement is already weak, and now police officers themselves stand accused of serious crimes, including sexual assault and attempted rape."
+    },
+    {
+     "w": "violence",
+     "sentence": "Data shows a nearly 2.5 percent rise in major crimes in the first six months of the current government’s tenure, with murders, violence against women and children, and attacks on police increasing."
+    },
+    {
+     "w": "ability",
+     "sentence": "These allegations come at a time when police are already facing serious questions about their ability to maintain law and order and curb crime."
+    },
+    {
+     "w": "accusations",
+     "sentence": "But given the gravity of the accusations, an assurance of an investigation is not enough."
+    },
+    {
+     "w": "accused",
+     "sentence": "Public confidence in law enforcement is already weak, and now police officers themselves stand accused of serious crimes, including sexual assault and attempted rape."
+    },
+    {
+     "w": "alarming",
+     "sentence": "This is an alarming institutional failure that cannot be brushed aside as the misconduct of a few individuals."
+    },
+    {
+     "w": "allowing",
+     "sentence": "The incident also underscores the state of women’s safety in the country, where widespread violence against women and girls persists amid weak law enforcement and low conviction rates, allowing many perpetrators to go unpunished."
+    }
+   ]
+  },
+  {
+   "paper": "The Daily Star",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Bangladesh needs to make its regulations on sugary drinks work",
+   "date": "2026-12-25",
+   "url": "https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926",
+   "excerpt": "Sugar-sweetened beverages (SSBs) have become a familiar part of everyday consumption in Bangladesh, particularly among younger people.",
+   "fullText": "We know which taxes are imposed on different beverages and what information manufacturers are required to display. But we know far less about whether these measures are influencing purchasing behaviour, encouraging product reformulation or supporting healthier choices. Passing a regulation is not the same as making it work. Consumption patterns are shaped not only by individual preferences but also by prices, product availability, advertising and information presented on packaging. Addressing these factors requires a coordinated approach involving government agencies, researchers, manufacturers and consumers. Nevertheless, Bangladesh’s policy response remains fragmented. Tax authorities focus on revenue collection, food regulators oversee product standards, and health authorities promote healthier behaviour. Each institution has an important responsibility, but their efforts are not consistently evaluated against shared public health objectives.\n\nA recent scoping review published in BMC Nutrition examined sugary beverage regulations in Bangladesh, India, Nepal, Pakistan and Sri Lanka. Taxation was the most widely adopted intervention, while nutrition labelling, marketing regulations and measures addressing product availability were less consistently developed. Evidence on implementation and actual policy effects was also limited. The findings point to a broader regional challenge: governments have introduced policies, but often lack the systems needed to assess whether these are delivering their intended results.\n\nThere is a useful lesson from the World Health Organization’s Framework Convention on Tobacco Control. Its contribution was not to invent every policy instrument, but to provide a practical structure for coordinated implementation and monitoring. Drawing on this experience, a recent commentary published in Public Health Nutrition by Cambridge University Press proposed S-POWER, a framework for strengthening sugary beverage regulation in South Asia. It brings together six complementary actions: Surveil, Protect, Offer, Warn, Enforce and Raise. S-POWER is a framework proposed by South Asian researchers, not an existing WHO programme for sugary beverages. Nor does it require governments to introduce six entirely new policies. Its purpose is to connect established interventions and make their implementation more coherent and measurable.\n\nConsider taxation. Bangladesh already imposes taxes on different categories of sugary beverages. These measures generate revenue and can influence prices. However, higher tax revenue alone does not demonstrate improved public health. We also need to understand how taxes affect retail prices, purchasing decisions and product reformulation. The same applies to nutrition labelling. Bangladesh has been considering stronger front-of-pack labelling requirements to help consumers make informed choices. However, providing information does not necessarily mean consumers understand or use it. Are labels visible and understandable? Do consumers use them when making purchases? Are existing requirements sufficiently clear and practical? Regular assessments could help policymakers and manufacturers identify opportunities for improvement.\n\nChildren’s food environments deserve particular attention. Educational initiatives and appropriate marketing guidelines can support healthier consumption habits. Equally important is the availability of healthier alternatives. Schools cannot reasonably encourage children to consume fewer sugary drinks without ensuring reliable access to safe drinking water. These measures complement one another and should not be evaluated in isolation. The question now is how Bangladesh can translate this approach into practice.\n\nThe Ministry of Health and Family Welfare could coordinate a government-led process involving the National Board of Revenue, Bangladesh Food Safety Authority, Bangladesh Standards and Testing Institution, education authorities and other relevant stakeholders. Existing institutions should retain their regulatory responsibilities while contributing to shared outcomes. The first task would be to establish a reliable baseline. What beverages are available in Bangladesh? How much sugar do they contain? How affordable are they? Who consumes them, and how does consumption differ across age, income and location? Not every answer requires a new national survey. Existing household surveys, regulatory records, market information and periodic product assessments could provide much of the evidence. Targeted research could address the remaining gaps.\n\nBangladesh has been considering stronger front-of-pack labelling requirements to help consumers make informed choices. However, providing information does not necessarily mean consumers understand or use it. Are labels visible and understandable? Do consumers use them when making purchases? Are existing requirements sufficiently clear and practical? Regular assessments could help policymakers and manufacturers identify opportunities for improvement. The second task would be to agree on a limited number of measurable indicators. These could include changes in sugary beverage consumption, average sugar content, compliance with labelling requirements, children’s exposure to marketing and access to safe drinking water in schools. Success should be assessed through changes in market conditions and consumer behaviour, rather than simply the number of inspections conducted, regulations issued or awareness campaigns organised. The third task would be to establish a transparent reporting mechanism. Regular assessments, prepared jointly by the responsible agencies and made publicly available, could identify achievements, implementation challenges and areas requiring policy adjustment. Independent research could help distinguish between policies that need better design, those requiring stronger implementation and those that need adjustment as market conditions or consumer preferences change.\n\nEffective regulation requires an understanding of both public health needs and market realities. Policy changes may have implications for businesses, employment, consumer prices and government revenue. These effects deserve careful assessment alongside the long-term health and economic benefits of reducing excessive sugar consumption. Beverage manufacturers can also contribute to this transition through product reformulation, clearer consumer information and the wider availability of lower-sugar alternatives. Predictable regulatory requirements and reasonable implementation periods could facilitate such adjustments.\n\nBangladesh should not simply replicate another country’s regulatory model. Its beverage market, administrative capacity, consumer behaviour and access to healthier alternatives must inform policy design. Nor does the government need to implement every S-POWER component simultaneously. It could begin by strengthening the monitoring of existing taxes and labelling requirements, promoting healthier beverage choices in educational settings and establishing a transparent system for reporting progress. Other measures could follow through a phased implementation plan, informed by evidence and practical experience.\n\nBangladesh does not need another policy statement to recognise the importance of healthier consumption. What it needs is a clearer picture of how existing measures are working and where they are falling short. S-POWER could help provide that direction by bringing different interventions under a common framework and making government agencies more accountable for their outcomes. Ultimately, the success of sugary beverage regulation should be judged not by the number of policies introduced or committees formed, but by whether consumers have better information, healthier alternatives are more accessible, manufacturers reduce sugar content and people begin to make healthier choices. That is the progress Bangladesh should be working towards.\n\nDr SM Abdullah is associate professor in the Department of Economics at Dhaka University and honorary deputy director at ARK Foundation. Dr Rumana Huque is professor in the Department of Economics at Dhaka University and executive director at ARK Foundation.",
+   "hasFullText": true,
+   "words": [
+    {
+     "w": "healthier",
+     "sentence": "But we know far less about whether these measures are influencing purchasing behaviour, encouraging product reformulation or supporting healthier choices."
+    },
+    {
+     "w": "consumers",
+     "sentence": "Addressing these factors requires a coordinated approach involving government agencies, researchers, manufacturers and consumers."
+    },
+    {
+     "w": "beverage",
+     "sentence": "A recent scoping review published in BMC Nutrition examined sugary beverage regulations in Bangladesh, India, Nepal, Pakistan and Sri Lanka."
+    },
+    {
+     "w": "existing",
+     "sentence": "S-POWER is a framework proposed by South Asian researchers, not an existing WHO programme for sugary beverages."
+    },
+    {
+     "w": "implementation",
+     "sentence": "Evidence on implementation and actual policy effects was also limited."
+    },
+    {
+     "w": "information",
+     "sentence": "We know which taxes are imposed on different beverages and what information manufacturers are required to display."
+    },
+    {
+     "w": "product",
+     "sentence": "But we know far less about whether these measures are influencing purchasing behaviour, encouraging product reformulation or supporting healthier choices."
+    },
+    {
+     "w": "requirements",
+     "sentence": "Bangladesh has been considering stronger front-of-pack labelling requirements to help consumers make informed choices."
+    },
+    {
+     "w": "consumption",
+     "sentence": "Consumption patterns are shaped not only by individual preferences but also by prices, product availability, advertising and information presented on packaging."
+    },
+    {
+     "w": "labelling",
+     "sentence": "Taxation was the most widely adopted intervention, while nutrition labelling, marketing regulations and measures addressing product availability were less consistently developed."
+    },
+    {
+     "w": "manufacturers",
+     "sentence": "We know which taxes are imposed on different beverages and what information manufacturers are required to display."
+    },
+    {
+     "w": "measures",
+     "sentence": "But we know far less about whether these measures are influencing purchasing behaviour, encouraging product reformulation or supporting healthier choices."
+    }
+   ]
+  },
+  {
+   "paper": "The Daily Star",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "To fight off the hackers, our banks need more than an off switch",
+   "date": "2026-12-25",
+   "url": "https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916",
+   "excerpt": "For years, a sophisticated cyberattack needed time, money and rare skill. AI is making all three cheaper.",
+   "fullText": "The government itself has fared little better. Intruders got in through a server at the Bangladesh Agricultural Research Council, using a software flaw catalogued back in 2024. By 3:25am on December 5, they were trying to log in to other machines at the National Data Center. Officials say the attack appears to have been assisted by artificial intelligence. We still don’t know whether it’s linked to the attacks on the banks, and there is no clear proof of serious data loss. It is, however, no comfort, because this is just the beginning.\n\nFor years, a sophisticated cyberattack needed time, money and rare skill. AI is making all three cheaper. The head of one US security firm told Reuters this month that attackers can now work up to 100 times faster than before. What if the models behind those tools become 10 times cheaper and far more capable? Work that once took a well-funded gang will be within the reach of a bored amateur. Perhaps it already is. Our legacy systems were never built for such ridiculously fast-shifting environments. The National Cyber Security Agency’s own list of weak spots in our banks includes unsupported software, idle old systems, and irregular security testing.\n\nAgainst this constantly shifting digital world, our banks’ favourite defence is the off switch. Over the years, we have watched many of them close net banking from midnight until morning, as though hackers only worked the night shift. In 2020, after a warning about a North Korean group, some banks shut down their ATMs from midnight till 6am.\n\nHonestly speaking, isolating a system in the middle of an attack is a sound—and recommended—practice. But it is only first aid. A weak password at midnight is a weak password always. And the thieves who took $101 million from Bangladesh Bank in 2016 struck when its offices were closed for the weekend. Our closing time was their opening hour.\n\nFor years, a sophisticated cyberattack needed time, money and rare skill. AI is making all three cheaper. The head of one US security firm told Reuters this month that attackers can now work up to 100 times faster than before. What if the models behind those tools become 10 times cheaper and far more capable? Work that once took a well-funded gang will be within the reach of a bored amateur. Perhaps it already is. Our legacy systems were never built for such ridiculously fast-shifting environments. The blunt truth is, most of our banks’ technology teams are not competent to face what is coming, and in their present state, they will not survive it. Look at where the money goes. A study by the Bangladesh Institute of Bank Management (BIBM) found that , of every Tk 100 banks spent on technology in 2024, just over Tk 8 went to security and 20 paisa to auditing IT systems. Only a quarter of IT staff received any training that year. In a later survey of 34 banks, only 31 percent said they regularly tested their incident response plans for banking apps.\n\nThe central bank issued IT security guidelines in 2023 and a cybersecurity framework this March, which banks must implement by December 31. But too many banks treat security as a matter of documentation only. An independent researcher recently carried out an audit of annual reports of banks in the country and found that only a handful of them thought IT and security was important enough to dedicate whole chapters to the subject. To the rest, it was probably an afterthought and a formality.\n\nIn Bangladesh, a bank’s IT department has long been where a typical tech graduate goes to stop worrying and settle down. No one should be blamed for wanting a steady salary and a quiet life, but this culture punishes people who fear change. The greater fault lies with the boards that kept choosing “safe” people over capable ones, then mistook the absence of bad news for competence. That lack of innovation now threatens the industry.\n\nWhat must change? Start with the right hires. Banks need engineers who understand how AI is used both to attack and to defend. They must pay them what the market pays, and let them break into the bank’s own systems before someone else does. The head of security should answer to the board. The existing staff deserve a fair chance to retrain, with a deadline attached. After that, the rule should be simple: get skilled or get gone.\n\nBanks should buy security that meets global standards and test it all year, not in the week before an audit. This is a winnable fight. In one recent trial, a popular AI hacking tool achieved only about a fifth of its goals on realistic corporate networks. Basic security hygiene can still defeat many such attacks. For now, the machines are mostly finding what we left lying about.\n\nFinally, a bank can license foreign software, but a country needs people at home who understand how its payment systems, ministries and armed forces can be hurt. This month, government cyber responders warned of a campaign hunting for valid Microsoft 365 accounts at Bangladeshi organisations, in an alert aimed at defence establishments among others. We have founders who built wallets and delivery apps. We now need founders building strong, defensible cybersecurity products for banking, defence and sovereign affairs. What they lack is a first customer. The Bangladesh Bank and the ministries could open a supervised testing ground and buy from those who pass. That would do more for this industry than another decade of conferences.\n\nThe digital banking services will eventually resume, the danger will be declared over, and there will be a strong temptation to file December 2026 beside February 2016 and move on. But an economy that lives on its phone cannot be switched off every time someone rattles the gate.\n\nSo far, our banks have answered the hackers by closing the shop. But the attacks are only getting started, and next time, pulling down the shutters will not help.",
+   "hasFullText": true,
+   "words": [
+    {
+     "w": "security",
+     "sentence": "The head of one US security firm told Reuters this month that attackers can now work up to 100 times faster than before."
+    },
+    {
+     "w": "systems",
+     "sentence": "Our legacy systems were never built for such ridiculously fast-shifting environments."
+    },
+    {
+     "w": "banking",
+     "sentence": "Over the years, we have watched many of them close net banking from midnight until morning, as though hackers only worked the night shift."
+    },
+    {
+     "w": "cheaper",
+     "sentence": "AI is making all three cheaper."
+    },
+    {
+     "w": "attacks",
+     "sentence": "We still don’t know whether it’s linked to the attacks on the banks, and there is no clear proof of serious data loss."
+    },
+    {
+     "w": "capable",
+     "sentence": "What if the models behind those tools become 10 times cheaper and far more capable?"
+    },
+    {
+     "w": "december",
+     "sentence": "By 3:25am on December 5, they were trying to log in to other machines at the National Data Center."
+    },
+    {
+     "w": "defence",
+     "sentence": "Against this constantly shifting digital world, our banks’ favourite defence is the off switch."
+    },
+    {
+     "w": "midnight",
+     "sentence": "Over the years, we have watched many of them close net banking from midnight until morning, as though hackers only worked the night shift."
+    },
+    {
+     "w": "shifting",
+     "sentence": "Our legacy systems were never built for such ridiculously fast-shifting environments."
+    },
+    {
+     "w": "software",
+     "sentence": "Intruders got in through a server at the Bangladesh Agricultural Research Council, using a software flaw catalogued back in 2024."
+    },
+    {
+     "w": "already",
+     "sentence": "Perhaps it already is."
+    }
+   ]
+  },
+  {
+   "paper": "প্রথম আলো",
+   "lang": "bn",
+   "kind": "editorial",
+   "title": "কাজে ফাঁকি নয়, যত্নেই পূর্ণ হয় ইবাদত",
+   "date": "2026-12-25",
+   "url": "https://www.prothomalo.com/opinion/column/2nqx0f4y5o",
+   "excerpt": "মহানবী (সা.) বলেছেন, ‘নিশ্চয়ই আল্লাহ প্রতিটি বিষয়ে ইহসান (সর্বোত্তম আচরণ ও পূর্ণতা) আবশ্যক করেছেন।’ (সহিহ মুসলিম, হাদিস: ১৯৫৫)",
+   "fullText": "দৈনন্দিন কথাবার্তায় একটা বাক্য আজকাল খুব শোনা যায়, ‘ভাই, কোনোমতে কাজটা সেরে দেন।’ অফিসের ফাইলপত্র থেকে শুরু করে রাস্তার মেরামত, দোকানের বেচাকেনা কিংবা ঘরের টুকিটাকি কাজ, প্রায় সবখানেই যেন জোড়াতালি দিয়ে পার পাওয়ার এই অভ্যাস জেঁকে বসেছে। কাজটা ভালোভাবে হলো কি না, কোনো খুঁত থেকে গেল কি না, তা নিয়ে ভাবার সময় নেই। অথচ ইসলামের নৈতিক শিক্ষায় দায়সারা কাজের প্রশ্রয় নেই। প্রতিটি কাজ যত্ন, পরিচ্ছন্নতা ও দক্ষতার সঙ্গে সম্পন্ন করাকেই সেখানে বিশেষ গুরুত্ব দেওয়া হয়েছে। আরবিতে এই গুণের নাম ‘ইতকান’। পবিত্র কোরআনে জীবনের পরীক্ষাকে কাজের পরিমাণের চেয়ে মানের মাপকাঠিতে বিচার করা হয়েছে। আল্লাহ বলেছেন, ‘যিনি মৃত্যু ও জীবন সৃষ্টি করেছেন, যাতে তিনি তোমাদের পরীক্ষা করতে পারেন যে কে তোমাদের মধ্যে আমলের দিক থেকে উত্তম’ (সুরা মুলক, আয়াত: ২) জোড়াতালি আর ফাঁকি দেওয়ার অভ্যাস ছেড়ে যে যার অবস্থান থেকে কাজটা নিখুঁত, নির্ভুল ও পরিচ্ছন্নভাবে শেষ করার চেষ্টা করলেই চারপাশের পরিবেশ ধীরে ধীরে বদলাতে শুরু করবে। প্রতিদিনের দায়িত্ব পালনে এই আন্তরিক যত্নই আমাদের ইবাদত ও ধর্মচর্চাকে পূর্ণতা দিতে পারে এখানে কত বেশি কাজ করা হলো, সেই হিসাবের আগে এসেছে কাজটা কত ভালোভাবে করা হলো, সেই প্রশ্ন। এমনকি মহাবিশ্বের শৃঙ্খলার কথা বলতে গিয়ে আল্লাহ নিজের সৃষ্টিকে ‘আতকানা কুল্লা শাইইন’ হিসেবে বর্ণনা করেছেন, অর্থাৎ তিনি সবকিছু নিখুঁত ও মজবুতভাবে সৃষ্টি করেছেন। (সুরা নামল, আয়াত: ৮৮) ‘ইতকান’ পরিভাষাটির মূল উৎস এই আরবি ক্রিয়াপদটিই। মহানবী (সা.) এই নীতিকে প্রাত্যহিক জীবনের নিয়মে নামিয়ে এনেছিলেন। আয়েশা (রা.) বর্ণিত এক প্রসিদ্ধ হাদিসে তিনি বলেছেন, ‘নিশ্চয়ই আল্লাহ ভালোবাসেন, তোমাদের কেউ যখন কোনো কাজ করে, তখন সে যেন তা নিখুঁত ও সুন্দরভাবে করে।’ (বায়হাকি, শুআবুল ইমান, হাদিস: ৪৯২৯) হাদিসটি শুধু নামাজ, রোজা বা হজের মতো আনুষ্ঠানিক ইবাদতের মধ্যে সীমাবদ্ধ নয়; মানুষের যেকোনো বৈধ পেশা ও দায়িত্বই এর আওতায় পড়ে। চিকিৎসক যখন মনোযোগ দিয়ে রোগী দেখেন, শিক্ষক যখন আন্তরিকতা নিয়ে পড়ান, মিস্ত্রি যখন খুঁত না রেখে কাজটি শেষ করেন কিংবা পরিচ্ছন্নতাকর্মী যখন রাস্তাটা ঠিকমতো পরিষ্কার করেন, সবই এই নির্দেশনার অন্তর্ভুক্ত। কাজ ঠিকঠাক শেষ করার পাশাপাশি এর ভেতরের সৌন্দর্য ও নিষ্ঠার কথাও ইসলামে বারবার এসেছে। মহানবী (সা.) বলেছেন, ‘নিশ্চয়ই আল্লাহ প্রতিটি বিষয়ে ইহসান (সর্বোত্তম আচরণ ও পূর্ণতা) আবশ্যক করেছেন।’ (সহিহ মুসলিম, হাদিস: ১৯৫৫) পশু জবাইয়ের মতো দৈনন্দিন একটি কাজের প্রসঙ্গেও সেখানে ছুরি ভালোভাবে ধার দিয়ে নেওয়ার এবং প্রাণীকে অকারণ কষ্ট না দেওয়ার নির্দেশ এসেছে। আরেকটি হাদিসে নবীজি বলেছেন, ‘নিশ্চয়ই আল্লাহ সুন্দর এবং তিনি সৌন্দর্য ভালোবাসেন।’ (সহিহ মুসলিম, হাদিস: ৯১) তাই অগোছালো, অবহেলাপূর্ণ বা দৃষ্টিকটু কোনো কাজ ইসলামের এই রুচি ও নৈতিকতার ধারণার সঙ্গে খাপ খায় না। আমাদের সমাজে ধর্মচর্চা নিয়ে একটা সীমাবদ্ধ ধারণা চালু আছে। অনেকে মনে করেন, ধার্মিক হওয়া মানে মসজিদে যাওয়া, তসবিহ জপা আর কিছু নির্দিষ্ট আচার পালন করা। এসব নিঃসন্দেহে গুরুত্বপূর্ণ ইবাদত। কিন্তু প্রতিদিনের কাজে ফাঁকি থাকলে, লেনদেনে স্বচ্ছতা না থাকলে কিংবা দায়িত্ব পালনে আন্তরিকতার অভাব দেখা দিলে সেই ধর্মচর্চা অসম্পূর্ণই থেকে যায়। তাড়াহুড়ার এই সময়ে তাই দরকার কাজে আরেকটু মনোযোগ ও ধৈর্য। জোড়াতালি আর ফাঁকি দেওয়ার অভ্যাস ছেড়ে যে যার অবস্থান থেকে কাজটা নিখুঁত, নির্ভুল ও পরিচ্ছন্নভাবে শেষ করার চেষ্টা করলেই চারপাশের পরিবেশ ধীরে ধীরে বদলাতে শুরু করবে। প্রতিদিনের দায়িত্ব পালনে এই আন্তরিক যত্নই আমাদের ইবাদত ও ধর্মচর্চাকে পূর্ণতা দিতে পারে। মনযূরুল হক জ্যেষ্ঠ সহসম্পাদক, ধর্ম বিভাগ, প্রথম আলো",
+   "hasFullText": true,
+   "words": []
+  },
+  {
+   "paper": "প্রথম আলো",
+   "lang": "bn",
+   "kind": "editorial",
+   "title": "সামাজিক সুরক্ষা কর্মসূচি ঢেলে সাজাতে হবে",
+   "date": "2026-12-25",
+   "url": "https://www.prothomalo.com/opinion/editorial/wnu7t689dh",
+   "excerpt": "আমরা মনে করি, সামাজিক সুরক্ষা কর্মসূচির ত্রুটি ও গলদ সরকার যত দ্রুত কাটিয়ে উঠতে পারবে, ততই জনগণের জন্য মঙ্গলজনক হবে।",
+   "fullText": "সামাজিক সুরক্ষা কর্মসূচি দারিদ্র্য বিমোচনে বড় অবদান রাখলেও উপকারভোগী বাছাইয়ের পদ্ধতি যে ত্রুটিপূর্ণ, তা নিয়ে অর্থনীতিবিদেরা দীর্ঘদিন ধরেই কথা বলে আসছিলেন। রাজনৈতিক হস্তক্ষেপ, নির্ধারিত কোটা, স্থানীয় অনিয়ম ও তথ্যের ঘাটতি—এসব কারণেই দরিদ্র ও ঝুঁকিপূর্ণ জনগোষ্ঠীর বড় অংশই সামাজিক সুরক্ষা কর্মসূচির বাইরে থেকে যাচ্ছে। ফলে প্রতিবছর বাজেটে বড় বরাদ্দ রাখার পরও এই কর্মসূচি দারিদ্র্য কমাতে প্রত্যাশিত সুফল দিচ্ছে না। বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) ও জাতিসংঘের বিশ্ব খাদ্য কর্মসূচির (ডব্লিউএফপি) যৌথ উদ্যোগে পরিচালিত ‘সামাজিক-অর্থনৈতিক ঝুঁকি মূল্যায়ন জরিপ’ (এসভিএএস) প্রতিবেদন সামাজিক সুরক্ষা কর্মসূচির গলদকে আরও স্পষ্টভাবে সামনে নিয়ে এল। প্রতিবেদনে দেখা যাচ্ছে, ভালনারেবল উইমেন বেনিফিট (ভিডব্লিউবিপি) কর্মসূচির আওতায় আসার যোগ্য দরিদ্র পরিবারের ৫৩ শতাংশ নারী সরকারি সহায়তার বাইরে থেকে যাচ্ছেন। একইভাবে মাতৃত্বকালীন ও শিশুসুবিধা কর্মসূচির (এমসিবিপি) আওতায় আসার যোগ্য, এমন দরিদ্র পরিবারের ৩৮ শতাংশও সহায়তা পাচ্ছে না। এই তথ্য নানা কারণেই উদ্বেগজনক। দেশে চার বছরের বেশি সময় ধরে উচ্চ মূল্যস্ফীতি চলছে। প্রকৃত আয় ক্রমাগত কমে যাওয়ায় আশঙ্কাজনক হারে দারিদ্র্য বেড়ে চলেছে। অক্টোবর মাসে বিশ্বব্যাংকের বাংলাদেশ ডেভেলপমেন্ট আপডেট প্রতিবেদন জানিয়েছিল, চার বছরে দরিদ্র হয়েছে ৮০ লাখ মানুষ। এ ছাড়া সোয়া ছয় কোটি মানুষ এমন ঝুঁকিতে রয়েছেন যে প্রাকৃতিক দুর্যোগ, জিনিসপত্রের দাম বেড়ে যাওয়াসহ যেকোনো অর্থনৈতিক ধাক্কায় তাঁরা দরিদ্র হয়ে যেতে পারেন। ৬ ডিসেম্বর বেসরকারি গবেষণা সংস্থা র‍্যাপিডের গবেষণায় উঠে এসেছে, চার বছরে গরিব হওয়া মানুষের সংখ্যা ৯৮ লাখ। এই উদ্বেগজনক পরিস্থিতিতে ঝুঁকিতে থাকা জনগোষ্ঠীর জন্য খাদ্যসহায়তা, অর্থসহায়তা বাড়ানোর বিকল্প নেই। যৌথ প্রতিবেদনে দেখা গেছে, সামাজিক নিরাপত্তা কর্মসূচিগুলো সামগ্রিকভাবে দরিদ্রবান্ধব হলেও উপকারভোগী নির্বাচনে ত্রুটি রয়েছে। ফলে একদিকে সহায়তা পাওয়ার যোগ্য দরিদ্র পরিবার বঞ্চিত হচ্ছে, অন্যদিকে অযোগ্য ব্যক্তিরাও এসব কর্মসূচির সুবিধা পাচ্ছেন। বাংলাদেশের সামাজিক সুরক্ষা কর্মসূচির একটি বড় সমস্যা হলো এটি বহু ভাগে বিভক্ত এবং রাজনৈতিক প্রতিশ্রুতির ভারে ভারাক্রান্ত। আমরা মনে করি, সামাজিক সুরক্ষা কর্মসূচির ত্রুটি ও গলদ সরকার যত দ্রুত কাটিয়ে উঠতে পারবে, ততই জনগণের জন্য মঙ্গলজনক হবে। সে ক্ষেত্রে প্রতিবেদনে উপকারভোগী নির্বাচনের পদ্ধতি বদলের যে সুপারিশ করা হয়েছে, সরকারকে সেটা গুরুত্বের সঙ্গে বিবেচনা করতে হবে। কেননা, বর্তমান আর্থসামাজিক বাস্তবতায় বিদ্যুৎ–সংযোগ ও স্যানিটেশন সুবিধা দরিদ্র ও অদরিদ্র পরিবারের মধ্যে পার্থক্য নির্ধারণের কার্যকর সূচক হতে পারে না। এর পরিবর্তে পরিবারের খাদ্যনিরাপত্তাহীনতা, নির্ভরশীল সদস্যের অনুপাত, জরুরি প্রয়োজনে ঋণ নেওয়ার প্রবণতা ও দৈনিক মজুরিভিত্তিক শ্রমের মতো বিষয় অন্তর্ভুক্ত করা প্রয়োজন। একই সঙ্গে পরিবারের স্মার্টফোন ও পৃথক রান্নাঘর থাকার বিষয়টিও বিবেচনায় নেওয়া উচিত। বর্তমান সরকার নির্বাচনী প্রতিশ্রুতি অনুযায়ী ফ্যামিলি কার্ড, কৃষক কার্ডসহ আরও কিছু সামাজিক সুরক্ষা কর্মসূচি বাস্তবায়ন শুরু করেছে। দারিদ্র্য বিমোচন, বৈষম্য কমানো ও উৎপাদক পর্যায়ে সহায়তা বাড়াতে এই কর্মসূচিগুলোর প্রয়োজনীয়তা রয়েছে। তবে পুরোনো হোক আর নতুন হোক, সামাজিক সুরক্ষা কর্মসূচির সুফল যেন ঝুঁকিপূর্ণ জনগোষ্ঠীর কাছে পৌঁছায়, সে ব্যাপারে সরকারকে মনোযোগ দিতে হবে। নানাভাবে ছড়িয়ে-ছিটিয়ে থাকা কর্মসূচিগুলোকে ঐক্যবদ্ধ ও লক্ষ্যভিত্তিক করতে হবে।",
+   "hasFullText": true,
+   "words": []
+  },
+  {
+   "paper": "প্রথম আলো",
+   "lang": "bn",
+   "kind": "editorial",
+   "title": "জয় হোক শান্তি ও মানবতার",
+   "date": "2026-12-25",
+   "url": "https://www.prothomalo.com/opinion/editorial/dt0jzdlw8q",
+   "excerpt": "যিশুর জন্মভূমি ফিলিস্তিনের গাজায় যুদ্ধবিরতি কার্যকর হওয়ার পরও মানুষের দুর্ভোগের অবসান হয়নি।",
+   "fullText": "আজ ২৫ ডিসেম্বর শুভ বড়দিন। খ্রিষ্টধর্মাবলম্বীদের সবচেয়ে বড় ধর্মীয় উৎসব। দুই হাজার বছর আগে ফিলিস্তিনের বেথলেহেমে জন্ম নিয়েছিলেন যিশুখ্রিষ্ট। তাঁর জীবন ও শিক্ষা মানবজাতিকে ভালোবাসা, ক্ষমা, ত্যাগ ও সহমর্মিতার পথ দেখিয়েছে। তাই বড়দিন শুধু একটি ধর্মীয় উৎসব নয়, মানবিক মূল্যবোধ ও শান্তির বার্তা ছড়িয়ে দেওয়ারও দিন। যিশু নিপীড়িত, দরিদ্র ও বঞ্চিত মানুষের পাশে দাঁড়িয়েছিলেন। ঘৃণার বদলে ভালোবাসা, প্রতিশোধের বদলে ক্ষমা এবং বিভেদের বদলে সম্প্রীতির শিক্ষা দিয়েছিলেন। তাঁর এই মানবিক আদর্শ কোনো বিশেষ ধর্ম বা জাতির জন্য নয়; সব মানুষের জন্যই প্রযোজ্য। কিন্তু দুর্ভাগ্যজনকভাবে আজকের পৃথিবীতে তাঁর শান্তির বাণী সবচেয়ে বেশি প্রয়োজন হলেও সংঘাত ও সহিংসতা থামছে না। যিশুর জন্মভূমি ফিলিস্তিনের গাজায় যুদ্ধবিরতি কার্যকর হওয়ার পরও মানুষের দুর্ভোগের অবসান হয়নি। ইসরায়েলি হামলা, বাস্তুচ্যুতি, খাদ্যসংকট ও চিকিৎসার অভাবে বিপর্যস্ত সেখানকার মানুষ। ইউক্রেনের যুদ্ধও বন্ধ হয়নি। সুদানে সংঘাত ও গণহত্যায় লাখ লাখ মানুষ বাস্তুচ্যুত হয়েছে। মধ্যপ্রাচ্যের অস্থিরতা, অভিবাসীদের প্রতি বৈরিতা এবং জলবায়ু পরিবর্তনের অভিঘাত বিশ্বকে আরও অনিশ্চিত করে তুলেছে। প্রযুক্তি ও অর্থনৈতিক সমৃদ্ধির যুগেও মানুষের জীবন ও মর্যাদা সুরক্ষিত হচ্ছে না। বাংলাদেশও রাজনৈতিক ও সামাজিক অস্থিরতা থেকে পুরোপুরি মুক্ত হতে পারেনি। ২০২৪ সালের গণ-অভ্যুত্থানের পর ক্ষমতার পালাবদল ঘটলেও সমাজে সহিংসতা, অসহিষ্ণুতা ও প্রতিহিংসার প্রবণতা উদ্বেগজনক। প্রথম আলো ও ডেইলি স্টার কার্যালয়ে হামলা, অগ্নিসংযোগ এবং সাংস্কৃতিক প্রতিষ্ঠানে আক্রমণের ঘটনা মতপ্রকাশের স্বাধীনতা ও বহুত্ববাদী সমাজের জন্য অশনিসংকেত। দেশের দক্ষিণ–পশ্চিমাঞ্চলে এখনো সহিংস ঘটনা ঘটছে। সরকারের কাছে আমাদের প্রত্যাশা, আইনশৃঙ্খলা প্রতিষ্ঠা, সংখ্যালঘুদের নিরাপত্তা এবং গণতান্ত্রিক পরিবেশ নিশ্চিত করতে তারা কার্যকর পদক্ষেপ নেবে। বড়দিনের শিক্ষা আমাদের মনে করিয়ে দেয়, মত ও বিশ্বাসের ভিন্নতা থাকলেও মানুষের মর্যাদা ও অধিকার সবার জন্য সমান। প্রতিহিংসা নয়, সহনশীলতা; বিভাজন নয়, সম্প্রীতিই হোক সমাজ পরিচালনার ভিত্তি। ধর্মীয় পরিচয়ের কারণে কাউকে যেন নিরাপত্তাহীনতায় ভুগতে না হয়। বড়দিন উপলক্ষে বাংলাদেশের খ্রিষ্টধর্মাবলম্বীসহ বিশ্বের সব মানুষের প্রতি রইল আন্তরিক শুভেচ্ছা। যুদ্ধ, সহিংসতা ও বিদ্বেষের অবসান হোক। যিশুর ভালোবাসা, ক্ষমা ও শান্তির বাণী মানুষের জীবনকে আলোকিত করুক। বিজয়ী হোক মানবতা।",
+   "hasFullText": true,
+   "words": []
+  },
+  {
+   "paper": "The Business Standard",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Clint Eastwood: The dark side of a Hollywood tough guy",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd1pLZnlZSUc4UHZQMWxCSXEtdVVlV1NseUl6MHItVWROenFQMi1id0hrYlc4TlRQM1lUZkFBRk9hLXR0SmV3VlpWX1dNTldHckl5WDJNUlNKa09WcFYyeXdTbm5lcUdkbzA5Q21qOGNqaWlJR2F3TGgzRlZqaW9QOGhSNEFuamhTZENR?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "দৈনিক ইত্তেফাক",
+   "lang": "bn",
+   "kind": "editorial",
+   "title": "বড়দিনের শিক্ষা : ক্ষমা ও ভালোবাসার শক্তি",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQMGJiQkZ0WngtWWtPNFE3N1BRaFloUERDYnZsWkpfX2lPYUQ3a3dvSzNHZHZ5YmcxLUJrV1BZMFlQUXF4aGhrRWdzaGI2SFhWV2VVd0swZ2hJcE0tTEEzYjJzU1NwV1VFbWZvUDRTekxpN1JhVEhoUTZaUlZLX0Y3VUJFRVNjbF9oX084OERacm9wMF8tQTlBRjdiNEZ2ZW43cmliRG11RWJaaDZMdnhpdDZXS3NFejFQMFYtOVFHOVljTHh4QVUya0dvTFBPNmpoXzNQaTdnUndEOUhCNkl4NnVFXzZaVm9KQzBoTU0xVEJ0TmZQaFotYUhaRW41dVlhUU9rZWVvSDJYdUFOTkFOZTNvUkhLcUN1V0pFaDkweFVpZ3hLa200UXBaQ1VDazRTRUdrVXk0WGkyNGVKZEk4VEdQQ0ZLb0l3SnIwMk00ZHB1MGJqUkU2MVhfNjBYV1BfbDYyZ0p3WkFHSzVycmRGbW5TQnFPV0VaTjV2Z2hURzBBcGhpMjhlZDdadHBQOXhhalZUUG40b0lIM1VjVWc0ajFQcGlwN1lUU19xaHEzbkU3WHdDVmN5LTFOQ0FTT19QTElvN196eF9JNFRaYmFjaU9aRmR0Yk9TZmlLU9IB4gNBVV95cUxNNHZKMUc4Q0lDWE16NFZ3TU13ZTRNTkw5X0hDenhldGRfeEpRWkZfRFlIMnBRbHhmaldWWVZrUGRyWE84UzNZZG9FNmJUd3p4LXF0RHREMlV5R2lvRjN4akI0dTE3ejRRdjJJMUlDWnJPdUJMZF96dkh5VkhiV3l4clZtckk0R2NOOHZ6ZF9pUlVkM2VTVGlicm15LWxpenU4NGpodTRJUlY5SkpnZ0oySVNCVWFtV0c3VC1zV3owX3FZRWJXWWt4bDdJQnNzNzhzVEZ5OEE2Tk5XRDcwcXhONnZ2UEN0ekI4Vlo1RkhxQWdlVmVSUU1vczRSRkpyQ3ZlV0poSGNnZy1rQksxU25kY051aTBFTDJjdWlCX3dUNXc4WXBEeFBIaTRLOHk1WmhpMzhOek5ab05WTnZ0RDhzbW4tY0F6eXpRbTdkQ0JyZmJzY1o4V3cyTi1ONXZacjhhNnhhNDJDMjM5dmJDMmpYd2RFR01Dcl9KNV9WdHB2ekdJN3Y4VC1NdUozb0NnY3A0alB6TFhjcW5RVWJ6X3cwV3FWTnp3MDBqcjM2SXhaN1dTeUxSZU1qRnNGR1JsY1Y0MzNLY0dBbnlkNzlrTmt0MkFNOGNyOEtjNV9HTWgtYWExZw?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "দৈনিক ইত্তেফাক",
+   "lang": "bn",
+   "kind": "editorial",
+   "title": "নামফলক মুছে দেওয়ার সংবাদটি অসত্য বলছে বাফুফে",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxNOWhReFhOaVU0MEhXX2ZSYzhmVmRIVGxzbVhkLUVIZ1ZnaWFHbG9zbW0tZW1yT1drRnBuWTZRSkJFWjktamxodWJrWWJINWtTTkhtQWRoekRUQzZIcmxFNkxaSG1INXpXRjE5VFBWclhxRmZ6dnBqbm80UlczVGJ1c0FKNjI2dm5sdEdQWTdvUXdHNUlDaW1vZTJCcGZlQUdzem9YbjdiOEhnLUhpZUpTUVdjdG5SazZnM09hdU16RUY4SElPUTJhcHpodGhCYjVVNWszZ3NNczJ1UmxIWE4ySHh2TXc5Z0FBWElreVVyY0YtVFppVllHcGxGQTJnS0pFc0hrSVktT0pQSzJkTDlUdU9haXJOVUI1TFJmRXg0NzBIaGllUDlCNjU4RVFoVGZnQWFZRk51TmRqV0lZTVJEX3ZRYUhJTnVHYm5wcXpoQ2NValhYdEdwMC1DdWtfcnJyVmItdkhmZWF0LXM4Wjgzdk0wSlg0TFFJcXg4Y2lRUHQ0QjEyRmpjWVZxTENPQXlUeUp4ZTA1RzRmdF9XbGphNjQ4VGtxUUJrNm9VRVRtVWNXdVRiQ3dVc184QUxaTWFUM01LbHM5U190VEpMY2VOc24tQXNvb0hqdzBpLTZEWjdTcXBQZi1DLURzZGpva1JydlRIVE9lMnlXanV1bXV3V2Jpd0dXakRPc3E2c0stSkFNbnhUX0pHTlNIanFUZGtjelpnMWJNWC1GdFNL0gGyBEFVX3lxTE5PU3hBTE5yY09sejZyVFo4V0E5WWtFTl9qcFVHMFdFd3FHUGl2ekVzRkJGeHJjV2cwMjg1bUZ2TnBISnFibU9tVk1oMEJPWHJ6aW56allETWNST283WDBoYkF1N0NwN1hIV3dsaDl3R0ZZeG40d1NLUi1rR2FUWmR5RWpJbVl3ZHNoUzUya210WmRFLUJxLU14UDk1R1RXSmRjanE0dkljLUozTm1abEZfUXNjemdabU14Zmk5UldneC1lVlB0WVl4WWhMLUstbC1aTGpZaHluVjBVMlYyT2hyaGRTcjZiaTBxakJobzk4UnliWlUwN3o3RTZWU0VBbEV6aE0wa1FBekNyYXkyckJwbU9LMVA1dUFXdmxCSDZ5VUMtc256ZGt1MklUV3lvSXpWOVF5WGlRM3FqRk9xM2NaU3czNlhhZm0tVW15ay1TVlRvN3FVeFNZVk9CNU4xTm1jaTA5Snlsb2pEWE00RFRid1ZmSHBuSU9KanhySks4Q0swN01SSDQtY0NCalJWb1d0Um1SWXJZWEFLM2NfX3lXcURfZ0pWd2ctb0Jzc0lBUVhHMDJDeEhHb3RTam5Vd2JnaEhMcVVsUV92VXNTRkstb042bjVyWFViZ09XV0xGZ3R1eHdwZy1vR1B3RnRmNTVtaGdjSUdjNVJhZ2prVC1SUG1xTll4M04tLThKdGNvZHVUWEpvYzhucXlnRW1OQVVtYTVUQmp2ejhxTXlhZGk3cHc?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "সমকাল",
+   "lang": "bn",
+   "kind": "editorial",
+   "title": "সম্প্রীতির আলোকে উদ্ভাসিত হউক সমাজ",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPRXZsQ25EOEZUMS1aTFkwdU1RNUlrcXlQV2IxRjZrbldRLTlzTDgyR0VRUUJtVkEzU2ZJcHA4MFJpcUYtTWcxQmZDa0I4QVhNU0NrQkVLdXhmR00tS2hZLUg1SGZNOUp1c2d2SmRXMHBvSzY3c1VMYl82QlZaWDJXMXJtNlZKamFKTWpoUERScnE4cXd6bi1fSGdETFlkNHljbTB5X3pGLUtSMUp3RzdDMzJfeElPSXNqSmF4WXhqaVp3V2x6RjBxMlBXRHY4cklyVHNfX3JIZGNLemJVSmRIZWhOaWptRmNvczFmeWJiU3d6TEJfSGhSQ1hxcUhuOWJoc05rVjByeTFCTDVRcXRmamNaanNXOURkTXpOd2JNeDRSU2E4R0RWdEk3Z3hTa1BYU1B1VkNLUlV0M2JuejZ3RWlRR044NzZMNDY4c2pURUxKdEN4UUtpOUg2LUlaUTNrYWVLYzBySS15SVJBb29GR3FPYnhMVENwUlFUVDE4djBzc1ZIYzVHN2Jmd2VibjNWaW00V0o2TXRVSHM2VFZoR3IwdG9sQzh4dnZlR1lRZUE3aVM3d3B1OENfd1NyamVVbnBF?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Bangladesh Sangbad Sangstha (BSS)",
+   "lang": "bn",
+   "kind": "news",
+   "title": "৪ লাখ ডলারের এক বছরের চুক্তিতে রাওয়ালপিন্ডিজে ওয়ার্নার | খেলাধুলা | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JaGhPYVIwTlZYbm5fQjFUWmJMLWZhQ09oTFhrTkY4d0I5ZDBXd29sZEgzWEhQWjQtaDNSX3VZdVpHN2htNVFEc2hUZFdqSmh6dUduazNJVQ?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "The Daily Star",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Why should ordinary people suffer due to AL men's vandalism?",
+   "date": "2026-12-24",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/why-should-ordinary-people-suffer-due-al-mens-vandalism-4368766",
+   "excerpt": "Sheikh Hasina's supporters must stop their campaign of violence immediately",
+   "fullText": "In Hasina’s own words , which she uttered while weeping for the vandalised ticket booth of Mirpur-10 metro rail station in July 2024, \"What kind of mentality leads them to destroy facilities that make people's lives easier?” The road between Kotalipara upazila in Gopalganj and Uzirpur upazila in Barishal, which her supporters destroyed, used to make the local residents’ lives easier, though it may not have cost thousands of crores of taka like the metro rail. What right do Hasina’s supporters have to destroy it?\n\nAnd what right do they have to put thousands of lives on hold by blocking major highways and nearly cutting off the country’s communication with the southern and southwestern parts? The reign of terror they have unleashed in Gopalganj and its surrounding areas has kept many trapped in their own homes. People are afraid to go out and businesses are suffering.\n\nAlthough Hasina vehemently criticised lockdowns and road blockades when the then opposition parties launched such programmes during her rule, her supporters are now, responding to her call, carrying out the exact same actions. Their continuous violence over the past few weeks has only added more to the woes of the people who are already struggling due to high inflation, a global energy crisis, and other macroeconomic challenges. Ironically, most of the problems the economy now faces are the Hasina administration’s doing.\n\nIf AL supporters want to make a case—whatever that may be—for themselves, destroying public property, cutting trees, burning vehicles, hurling crude bombs, arming young boys with local weapons, putting innocent lives at risk, and clashing with law enforcement members is not the way to do it. Such tactics will only alienate the general public. Attempts to make Hasina’s supporter base an enclave of disturbance and darkness are not politics—these are anti-people and anti-state acts. In fact, AL supporters should remember that it was this exact anti-people stance that turned the masses against Hasina’s government in July-August 2024, leading to her fall and flight from the country.\n\nAs for the government, it must take stern but proportionate action against those involved in such violence. Authorities should work to restore services disrupted by roadblocks and lockdowns as soon as possible, and law enforcement agencies must use intelligence to prevent subversive activities without relying on party vigilantism.",
+   "hasFullText": true,
+   "words": [
+    {
+     "w": "supporters",
+     "sentence": "In Hasina’s own words , which she uttered while weeping for the vandalised ticket booth of Mirpur-10 metro rail station in July 2024, \"What kind of mentality leads them to destroy facilities that make people's lives easier?” The road between Kotalipara upazila in Gopalganj and Uzirpur upazila in Bar"
+    },
+    {
+     "w": "cutting",
+     "sentence": "And what right do they have to put thousands of lives on hold by blocking major highways and nearly cutting off the country’s communication with the southern and southwestern parts?"
+    },
+    {
+     "w": "destroy",
+     "sentence": "In Hasina’s own words , which she uttered while weeping for the vandalised ticket booth of Mirpur-10 metro rail station in July 2024, \"What kind of mentality leads them to destroy facilities that make people's lives easier?” The road between Kotalipara upazila in Gopalganj and Uzirpur upazila in Bar"
+    },
+    {
+     "w": "enforcement",
+     "sentence": "If AL supporters want to make a case—whatever that may be—for themselves, destroying public property, cutting trees, burning vehicles, hurling crude bombs, arming young boys with local weapons, putting innocent lives at risk, and clashing with law enforcement members is not the way to do it."
+    },
+    {
+     "w": "gopalganj",
+     "sentence": "In Hasina’s own words , which she uttered while weeping for the vandalised ticket booth of Mirpur-10 metro rail station in July 2024, \"What kind of mentality leads them to destroy facilities that make people's lives easier?” The road between Kotalipara upazila in Gopalganj and Uzirpur upazila in Bar"
+    },
+    {
+     "w": "lockdowns",
+     "sentence": "Although Hasina vehemently criticised lockdowns and road blockades when the then opposition parties launched such programmes during her rule, her supporters are now, responding to her call, carrying out the exact same actions."
+    },
+    {
+     "w": "thousands",
+     "sentence": "In Hasina’s own words , which she uttered while weeping for the vandalised ticket booth of Mirpur-10 metro rail station in July 2024, \"What kind of mentality leads them to destroy facilities that make people's lives easier?” The road between Kotalipara upazila in Gopalganj and Uzirpur upazila in Bar"
+    },
+    {
+     "w": "upazila",
+     "sentence": "In Hasina’s own words , which she uttered while weeping for the vandalised ticket booth of Mirpur-10 metro rail station in July 2024, \"What kind of mentality leads them to destroy facilities that make people's lives easier?” The road between Kotalipara upazila in Gopalganj and Uzirpur upazila in Bar"
+    },
+    {
+     "w": "violence",
+     "sentence": "Their continuous violence over the past few weeks has only added more to the woes of the people who are already struggling due to high inflation, a global energy crisis, and other macroeconomic challenges."
+    },
+    {
+     "w": "actions",
+     "sentence": "Although Hasina vehemently criticised lockdowns and road blockades when the then opposition parties launched such programmes during her rule, her supporters are now, responding to her call, carrying out the exact same actions."
+    },
+    {
+     "w": "activities",
+     "sentence": "Authorities should work to restore services disrupted by roadblocks and lockdowns as soon as possible, and law enforcement agencies must use intelligence to prevent subversive activities without relying on party vigilantism."
+    },
+    {
+     "w": "administration",
+     "sentence": "Ironically, most of the problems the economy now faces are the Hasina administration’s doing."
+    }
+   ]
+  },
+  {
+   "paper": "The Daily Star",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Food adulteration is a crisis of accountability",
+   "date": "2026-12-24",
+   "url": "https://www.thedailystar.net/opinion/views/news/food-adulteration-crisis-accountability-4368646",
+   "excerpt": "Between February and October this year, the Bangladesh Food Safety Authority (BFSA) tested 25,521 food samples and found irregularities in 6,928 of them. That is more than one in every four. Thirty-seven products were withdrawn from the market, including edible oil, bread, cakes, powdered milk, and baby food. What that tells us is that while Bangladesh does not lack food safety rules, it lacks a market where they are implemented successfully.",
+   "fullText": "Food can become unsafe because of poor storage or lack of hygiene. Those problems require training and better facilities. Adulteration is different. Mixing cheaper substances into spices, using chemicals to hide spoilage, or selling an inferior product under a trusted brand name takes a conscious decision. It also requires an excuse: everyone does it, a little will not hurt, nobody will find out.\n\nThis is where a sociologist's perspective helps. When enough traders repeat the same practices, dishonesty starts to look like an ordinary part of doing business. Those who refuse to cut corners can actually suffer for it. Their products cost more, while competitors sell cheaper goods by compromising on quality. Customers, unable to tell the difference, often choose the cheaper option. Distance makes cheating easier. In a village market, a seller might know the buyer's children and meet the family every day. That familiarity could make him think twice before selling something harmful. Today, a bottle of oil may pass through several hands before reaching a kitchen. Most of those involved will never meet the person who eventually consumes it. It is easier to cheat a stranger.\n\nThe damage goes beyond illness. When people begin questioning the milk, the cooking oil and even the medicine they buy, trust in everyday life starts to wear away. Consider what happens when traders are caught. Between February and October this year, the Bangladesh Food Safety Authority (BFSA) conducted 143 mobile court operations . They resulted in 137 cases, fines totalling Tk 1.96 crore and prison sentences for seven people. The average fine was around Tk 1.4 lakh per case. While that may hurt a small eatery, it could simply become another business expense for a large manufacturer.\n\nThe law is not toothless, though. The Food Safety Act, 2013 allows prison sentences of up to five years , while the Consumer Rights Protection Act, 2009 gives consumers a way to complain. The government now proposes to amend the food law, allowing the BFSA to impose administrative fines of up to Tk 10 lakh and shut down repeat offenders . The food minister has also spoken of the death penalty, if necessary . The proposed power to shut down businesses deserves support. But the talk of death sentences deserves caution. An extreme punishment that offenders rarely expect to face is unlikely to change much. What matters is the likelihood of being caught and punished. A dishonest trader should worry less about the harshest possible sentence and more about the certainty of facing consequences.\n\nThere is, however, reason to hope for change. Take turmeric, for example. In 2019, researchers found that 47 percent of market turmeric samples in Bangladesh contained lead , much of it from a bright yellow pigment used to improve its colour. Scientists, the BFSA and the media worked together to address the problem. Traders were warned and fined, consumers were informed, and markets were checked again. By 2021, the share had fallen to zero . The change did not happen because traders suddenly became more honest. The problem was exposed, enforcement followed, and consumers became more aware. The practice became harder to get away with. And through this instance, we have seen that meaningful change is possible. That experience offers some lessons for what should happen next.\n\nInspectors should not stop at the shops where adulterated products are found. The seller may have had little to do with their production, while the real culprits could be a wholesaler or the factory that supplied the goods. The BFSA, the consumer rights directorate and the Bangladesh Standards and Testing Institution (BSTI) need to share information and trace products back to their source. Consumers, meanwhile, should not have to guess which products are unsafe. Whenever a product is withdrawn, its name, brand and batch number should be made public without delay. Knowing that 27 percent of tested samples failed safety tests tells us something is wrong; knowing which products failed tells us what to keep off our tables.\n\nMeanwhile, repeat offenders should lose their licences rather than simply pay another fine. Market committees and business associations also need to speak up. They often know which traders are cutting corners long before inspectors arrive. Staying silent only hurts those members who do business honestly. Consumers, too, need a reason to report violations. The consumer law already entitles a successful complainant to 25 percent of the fine collected . Yet few buyers seem to know about it. The 16121 consumer hotline will only earn people's trust if complaints are followed up and callers know what happened.\n\nAt the end of the day, food adulteration is sustained not only by traders willing to compromise on quality, but also by officials who fail to act, business associations that remain silent and consumers who feel they have little choice but to accept the situation. Addressing the problem requires accountability at every level. It also means recognising the farmers, manufacturers and shopkeepers who maintain quality standards despite the financial pressures of doing so. Ultimately, food safety depends on whether honesty is rewarded and violations carry consequences. In parts of Bangladesh's food market, the opposite remains true: honest businesses struggle to compete, while those who cut corners often face little more than manageable penalties. This needs to change. No business should be allowed to profit by putting consumers' health at risk, and no parent should have to question the safety of the food they buy for their child.\n\nMahmodul Hasan Shesheir is research associate at Yale University.\n\nDr Rasel Hussain is assistant professor of sociology at East West University.",
+   "hasFullText": true,
+   "words": [
+    {
+     "w": "consumers",
+     "sentence": "The Food Safety Act, 2013 allows prison sentences of up to five years , while the Consumer Rights Protection Act, 2009 gives consumers a way to complain."
+    },
+    {
+     "w": "business",
+     "sentence": "When enough traders repeat the same practices, dishonesty starts to look like an ordinary part of doing business."
+    },
+    {
+     "w": "traders",
+     "sentence": "When enough traders repeat the same practices, dishonesty starts to look like an ordinary part of doing business."
+    },
+    {
+     "w": "products",
+     "sentence": "Their products cost more, while competitors sell cheaper goods by compromising on quality."
+    },
+    {
+     "w": "consumer",
+     "sentence": "The Food Safety Act, 2013 allows prison sentences of up to five years , while the Consumer Rights Protection Act, 2009 gives consumers a way to complain."
+    },
+    {
+     "w": "cheaper",
+     "sentence": "Mixing cheaper substances into spices, using chemicals to hide spoilage, or selling an inferior product under a trusted brand name takes a conscious decision."
+    },
+    {
+     "w": "corners",
+     "sentence": "Those who refuse to cut corners can actually suffer for it."
+    },
+    {
+     "w": "offenders",
+     "sentence": "The government now proposes to amend the food law, allowing the BFSA to impose administrative fines of up to Tk 10 lakh and shut down repeat offenders ."
+    },
+    {
+     "w": "percent",
+     "sentence": "In 2019, researchers found that 47 percent of market turmeric samples in Bangladesh contained lead , much of it from a bright yellow pigment used to improve its colour."
+    },
+    {
+     "w": "problem",
+     "sentence": "Scientists, the BFSA and the media worked together to address the problem."
+    },
+    {
+     "w": "quality",
+     "sentence": "Their products cost more, while competitors sell cheaper goods by compromising on quality."
+    },
+    {
+     "w": "sentences",
+     "sentence": "They resulted in 137 cases, fines totalling Tk 1.96 crore and prison sentences for seven people."
+    }
+   ]
+  },
+  {
+   "paper": "The Business Standard",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "ASM Abdur Rab, who hoisted first flag of independent Bangladesh, dies at 81",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1Y5RTJ1dTRndXdTdXhnMWRvZzd2blJfajlOZ3ZfZ25SMVM0akE1dE9jRDNNaGZMVkZkWTdESTdWMktKN3BGeWM5Q3JPLVIybnhubENnbjRTRW93WXE2OTU5endwYkJfUFRRT0xkQlFFN3RDSjhzcVhtbXo2UW9hcHlDWDBUcVc5dWgtMVl0aFQ5cVh1eEh1RTdtRE91Z3NQdmtORUlveEdXc3REckZRR2puNVh5eGt1S2Rr?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "The Financial Express",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Unlocking potential of non-tax revenue mobilisation",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejBxOGdYckdmbmx0U2Z4Q09KM3dIY09MUFFNbmZ0SE02cmJWcDQzdW5ibFpkTzRzSE5TUWZQQnllZ2IwWUhPSHZiTFUwVnZLV280NnhfNmYtQVJpdTRjcGV4RU1GVjVFZnlzd01UTVVua2RGRTNGR1R6NFhlXzJvalhsQlNsU2hEWGhvZzdtcm53OFJ4N19pbXU0ME4?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Project Syndicate",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Stop the AI Madness by Anne-Marie Slaughter",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSGhiYW1kd3RzenNxUHF1OG5kZWt0SGFTdlRPWVJ2dFJ4T3M3SzJ3YzFkdE9Kc2Y3Z194czVGbUdEZ1ktVTlKcXRIWE1QaElpdUtCWEdZUzlpTmJXZmFnZzltdXhzZjRNTnZvMy1RUE0wZWt2RTRxa3hhZ25TOGRVdzFNQzJlZEJEcUpLYUt0bkNKN2oyeWV4eDZOYmtqTDlIRVlYYm41VlM5QXZPWTRwRk1ta3F0RDBaYkNkWmY2cUh6ZGlMNFBQVlpPMXZGSXlp?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Project Syndicate",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Trump’s Authoritarian Iconography by Vanessa Badré",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVDBNcE5YdjRxTXl0V1ZvTFh1RUtoVlNoNExrc1ZNMThLUEhqZl9sd2Fkbk1QUjlIRzJQbmIteDllaWZ5U1BXSFNzMmlJS2hDSEhEekwyX2x2eElOdnFzR3BncEJ1UE1YTEpqZ3hLRHo3a2lXRW5fSGZCT2ZEWXo2dGQ2VnhLelRNUXlidXNtOUh4R0w3T1pEM1laZ05SUHpwWmZqMDEwYkZMOUJ2aGVUQ1hMVERFQ0N3WVl4a0d0QXJGZmZfZDh6dDdLaGlsUGwyZ2c?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Al Jazeera — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "The Arab world must tame the panther of identity",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUG8xcXlBNFBkSE5jWkRGLThCOVRhTUhrYWM0X0VFQmJENi1YYW9zdVJQQ2NnSzE1c2UwSGJNNGZrOEhuZ1Z4dmN5UUdGb0JWZVA0N08tVmw4U05CaGsybU9UTnR1T0FORHNqb01kUEFHZW9fRlFBZzV3WU9pNTdJQmd1NTM4Q2tvUVJtUGF6MENrV3B4VHFiQnV30gGfAUFVX3lxTFBfUHk5ZUVESEpiR0pQWGRld1E3MlROZTFHZzkwZFB3UmpUZ28xSUwtTVV3b1AzeUliMFZFdVI4V0FOM1RJOGkyNUQxYnYyeEo1cnVONHdveHJOQy1qaUMzMDAzMzRaX2ctazhhNXY2OG5QZEJibVJGWFJ1SVRYdE9DSVo5TktpTWwxZ0lBM0FaejExMllpTWFValFGekY5aw?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "The Hindu — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Lebanon on the brink: On the protests by Hezbollah",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmd2UTdNZU5VS19FWXFSSjVaMWdja0dVQ3ZwSWJnTTBxVkZnZEFKdDJIVjRYUVdKYk5SeHQwelNCMU1DODNoZjZBM1NDZ0lCWThqZ0ZFdGloTl84Z1M3Y3V4RWhSLTFtMG5YY0ljTi1QTVZua2UtclU3T29XTGxtNU15VlFaellXallheE43eWlKdDNqQ0s3NmgyZnl6NFBkeElYM3BVM3hsNERodU5PNTZR0gG4AUFVX3lxTE5LTWFzNVpJbUhZUTEtRHdhVjdjUmxxQVZvSFdDXzF3dk9XbDFhNnlJOEx5bUt2TWpxdGJaWkxoN1M1Z2c5c0tQdzZVR1NoZk9ncWJxQWZOampfYTgzM2ljU2xiNXZ3U3FqZk5pUnZkMDRkLW9sWEJtX2NPOVdrMkVDcDE0RHJCWVRYV1JXRDBjNTRPVVdXVzhHZEVZUjBRNjZyZlU4RmxEc0txSE5nR3JWV0E0STA4RDY?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Dawn — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "How could US chip laws impact China and global trade?",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBucHVuNXJlWnVmeXhDV3ZjdUVqUVVXSUdkdkkxS0kwNXU1SWRFTFQ5N3Izb2FFNW0tblZtbjdFZ0ZQQnJGUkM1MA?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Dawn — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "US, China agree to extend trade truce for six months despite chip tensions",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHMTdTeDhkQmdpeEN1SmQzcXFHWUs2OEdGRWVWV0RGMS1Cb2E1cU8xR01TMFVFODhIQldpMkJCWjJIX0tmZ3dpZg?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Dawn — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "OpenAI CEO calls for federal agency to regulate most powerful AI systems",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWd2JYTTlCUGdvUUo3eFl6N2RPQ3JDSF91VVgydEFSN3Nza2ZGOFRPSGFMVXF2MUphR2VoSFcxQ21YU2tIaE13MA?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Reuters",
+   "lang": "en",
+   "kind": "news",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "WION",
+   "lang": "en",
+   "kind": "news",
+   "title": "Sheikh Hasina's return: Bangladesh politics is hurting its economy as south-west cut off from Dhaka; trade, exports, banking hit",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR0NJdjdfOVUtdEhudWREZVdwMkpfOEZfcHVZU0NfaEN5cUt1MWxnSzhSOFZILVZoeXpYTDloZklNQS1hWkt5MGYzRG5CVkVxcjNoT0ZGQVhXRTRkc0FSbTBpQ0ViTWhVQkdhdTdJQVZIRlN5OE95ZGtLVW5WYXVuUEQyMTFJRzJaRXJobDA5di1RdzJlalpPcVljT1pySWVBMEhNcTlZenhBai1mSXZPNEZGbjh2N0tndU9WdmdGcnZSUkV1LU1mNlJ2QlpKUkdGNW00NUxkNFdFRjlQdW5PQlY2ZFJBcGJNQWJGVk5IS2xUckk4a0ZBeWY4VGbSAYICQVVfeXFMTVFUT21LLU5lN3ZCN25EdWJtd2NTZ0tfSjlzVVBnM243cnBPTnRmcFBpLUhCZWs1UjlRX0tJTklhTFU1MnNjdHhxUmU5MnM5ZDFpLWdZQURXeXF6WFQ1enl3SnIyVXhja3UtZE5mSHRCa210RkRxWVFHb0dIWUZrcEpuSzBSckwteFlCT0xwakZDaHNhWEdaMEd0b0tJcW5taWlZeTR3R2lvTnpodXFNc3ZmWDNLa3B1dDVESGVxWWV2eXFLT2o5MnVVQWh0UVk4MVBHTnExbFhaR0xxUk9LNmJUc1o2MkdKSzdXQkFMa1p6bXRoQkEtZDhjSTBCdXdfWjhn?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "International Business Times",
+   "lang": "en",
+   "kind": "news",
+   "title": "Bangladesh Bank Cuts Policy Rate to 9% to Boost Lending and Investment",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhUUM1WVBranlmRVlqSzRaS29UdFFMYmNTZElEM0E0anNNR2NXS2ZDSGYtQmhHWXJIOTJIX2x2OC12SVFULVlLWl9PZHRSanVadzIzVVF4ZGM1UjVneUdwbzZqVzBVMEhZek1R?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "The Climate Watch",
+   "lang": "en",
+   "kind": "news",
+   "title": "Women’s workload rises as climate change hits Bangladesh’s coastal belt",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWHhMUWc3NGlGVzdKeWNNQ20wUDRpU0JPdVdCN0FiU2pPZnJJUEdLSlc5TjMySXh4dHJfRFhPZ3FzbFBCSU9OdVhTcVI3QWZEbmtzZGE1c21vZktHdHpDNHZZRVhnMEhydlFkd2lEWnpvb2Z6aEtaek1rbExNTkdHcGZjeGV5TTA0ZUJOS1lyTlJYcWJ6SFZiRDF5S1FNem8?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "bbarta24.net",
+   "lang": "bn",
+   "kind": "news",
+   "title": "জাতীয় স্বার্থকে অগ্রাধিকার দিয়ে ভারসাম্যপূর্ণ পররাষ্ট্রনীতি অনুসরণ করছে বাংলাদেশ",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04U1FGN3o3WEI3c0lLQ2hDV2pqZ3JWZTZacDc4aTV0WmNpXzVuc2xUNDZ3T1lvS3U5MExyNklieWlwckp3SlJnOXU4SVFOWEZMYmc?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Sarabangla",
+   "lang": "bn",
+   "kind": "news",
+   "title": "ভারসাম্যপূর্ণ পররাষ্ট্রনীতি অনুসরণ করছে বাংলাদেশ: পররাষ্ট্র সচিব",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3T2lNeFRKMHVuV0s5UV9oYnlZVV9rUEVFMzdnQldUSGZ1UlRUWXFNN2dpRkVXUzRvS2wyaklYU2hmMVJHNjZVVXNVN3RvMDFZZ2dV?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Jugantor",
+   "lang": "bn",
+   "kind": "news",
+   "title": "বহুমুখী চ্যালেঞ্জের কঠিন পথ পাড়ি দিচ্ছে বাংলাদেশ: পররাষ্ট্রসচিব",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84dFpnMXZtTzl2U3h6cWYycG0ydmdtQ0F1TmdYSTJRbnR0a0w5T1h4SUJndzV4U3h1V1IwN2xiaHM4X3VPUUhFUWctTGJWZm9LYjBR?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Amar Barta",
+   "lang": "bn",
+   "kind": "news",
+   "title": "বাংলাদেশ এখনো বহুমুখী চ্যালেঞ্জ মোকাবিলা কর‌ছে : পররাষ্ট্রসচিব",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Wd3NNQnEwTTVoSFNGd1Zjb2RXZUQ3RE42QzlPVGZtRzV5N0FlRWlDTjVEU2hjbXdvNVNFaWxHSEttN3pyOE9PSjdzbnZGbUt6?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Bangladesh Sangbad Sangstha (BSS)",
+   "lang": "bn",
+   "kind": "news",
+   "title": "জাতীয় স্বার্থকে অগ্রাধিকার দিয়ে ভারসাম্যপূর্ণ সম্পর্ক চায় বাংলাদেশ : পররাষ্ট্র সচিব",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rU3EwQnJZRUJnLWR5RXhiWTRJaEp2TVhOYVBhWlEyWVV6d09RM1B6Nkk0YWdwR3NkZmlQb3hlZjNuZHlzbmlTdTN0YW4tOVo0OWVKSA?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "এখন টিভি",
+   "lang": "bn",
+   "kind": "news",
+   "title": "সব অংশীদারের সঙ্গে ভারসাম্যপূর্ণ সম্পর্ক বজায় রাখছে বাংলাদেশ: পররাষ্ট্র সচিব",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByUUlINUpqVVVJZmFFOVl2aHJHemhaZkk3cFRkSVQyMWZZQVVEX0xQMjc3R2R6eTcxbUJBemo4OXBiQjVEZUZLVjZiYUtDajY3c1RIXzAxTlM4dk5LbkJWUThtMG5mQQ?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Dhaka Mail",
+   "lang": "bn",
+   "kind": "news",
+   "title": "হরমুজ সংকটের ধাক্কা পাম্পে, বছরজুড়ে জ্বালানিতে অস্থিরতা",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvSnJDTkRrTjZrbGtqbjhFWHl2alhXbTBENjRmTEdaWTJPd0dRUXBHRDBUY25Ec09zUjNKek5qSHRJS055RVNXNWllR3M?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "জাতীয় অর্থনীতি",
+   "lang": "bn",
+   "kind": "news",
+   "title": "যুক্তরাষ্ট্র-চীনের বাণিজ্য যুদ্ধের বিরতি বাড়ল",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1lWTFdpOU5SWXVxbEFKb29OSTdKVEpWYmpWSHowNHhEMDN3bHdtZ0dpa3pkNllFNVJSUWhRc0xQV2Q4UVJUWGo5TUlvNDJFRFRTdFBrOUstdFVnNzRWUWgwMk5Ic21BWjdydnJLcGh1VHFnUndyRGRxdnZzYnRPc2kwckpyZzdZdy03Qm10bElFNWc?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "কালের কণ্ঠ",
+   "lang": "bn",
+   "kind": "news",
+   "title": "যুক্তরাষ্ট্র-চীন বাণিজ্য চুক্তির মেয়াদ বাড়ল আরো ছয় মাস",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLSWtEWmUwV0szVTY5X1VTNmZjenBPZ2tBMmlKZktudmE4a2JVUDVmTWU1ZXJNVW9ORkFibnE4akNQbEs5cmN5YTY1cm51OEZvd1F1ajlOZlRPb3lRVnN2U011ektvVU5uSG4w?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Nippon.com",
+   "lang": "en",
+   "kind": "news",
+   "title": "What Japan Must Do in Energy Policy After the Iran War: The “Asia Shock” Triggered by the Iran War",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lN2NYaThkUmZBYklTMHNLX2QtZnYzUEdjTm1jLTRFYWY3b2Nja1hnUXAtWm9XRUI2RFFrSXVzdGRXcXJlVnpTSkJqYXltclY2YVdsbA?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
   {
    "paper": "The Daily Star",
    "lang": "en",
@@ -366,6 +1104,222 @@
    "words": []
   },
   {
+   "paper": "Dhaka Tribune",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Ex-US ambassador Osman Siddique launches foundation for Bangladeshi Americans",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3BodlV1QjJiWTFVOHhqb3ZWSDAxZW1DOGpBUzAzbGJ1SHlDeTJhR01IYzVvdnZ1dV9renV5bTNvRU9nSTBySlFzWFpLYnNGcTdBVzBTdkxHWWN2SlBNOFIxR2xlYV9UVm1uMjJnQ183dG1id05MYkNyMm9PUHlkVE8yRGM5ZjYzcmFFcEJHZHQyOEtrVDUtVHJjT0x0NnVqSmhGbC1B0gGrAUFVX3lxTE5WOFRac2MyMHRmU29YMkFjV2pERjk3WXRKajBFOFlzYlJGZ0dNajRCNFFrOGg1RlN6SEN4MlhnLWJOU21yeEtGQnVVMTZiV2xVWTk3b2ZWUkc2UWV0aVZCVkkwckhFMVlwbHo0ZUZkd200TU4zZWFqWTJieFAya05mZzRzc1BUVHA2M014Q0tNTUV2YW5wWS1rVWp5MDNHSERyUlljYWxDOGhvNA?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Dhaka Tribune",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "A failure to respect our heritage",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdjRWQlNmNGFROXFZUHVUekFoci1Ebk82QVF1WnpvdUtsMXpZY2lpT2hlbzlkMDlNVjZDWGkzVGJyQzM2bVJRVU5yT1BqQ0NPR2N3WVZZMzNOdUtJcWY4cWdWUU1rX25BeGRDU2tScXJGdzlrRnpaVGI3QUdNZF8wclNRTG9WaGNZTm9nOGFmckI?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "New Age",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "BNP struggles to ramp up local units against AL violence",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFFXaU5xWjhyb250YWJOeG1NZHN3MkNjLUY0blN0UWdLNzM5eGNUN3I5RHB5Nnp0cS0yYkI1c2hPQjlfRUt4ajhhcWF5MnlzUFFDNlRMVnRSZWdYUGI4ejVHalpITUR5T3pudUZreDU1MENoQ19zYklDaDZNS1E4R1JlUGlJZHVuR09LY1d5MkdiOFdMZUI1ZjdsWml2N0gtRjRUdw?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "দৈনিক ইত্তেফাক",
+   "lang": "bn",
+   "kind": "editorial",
+   "title": "ইতিহাসের সাক্ষী ১৫৪ বছরের মসজিদটি আর নেই",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPcHNBNVd3bzdXeUM3VHNDOVZEcHNNZzBrbFZFYlBiYVlxd2pRYlNLTFhwaUEyQzluTmJwenBuN3B3NzlsRzJYcDZmUEdid2YtN2gwTFZ2aUUwZmItV0tUUXpTWDJzckU4QnlrRklmb2VzTmdIRlp2blJwREEzODNDa0dkcWN3aE02dUl5TXN6ZnV0Zi1nRGczQTdfdHRtQmc1bHI5clE2dHpybnFLbUVwX0I3cjFSQ2hHdzY1YVQ5cS1WV1Z6WEtlbGZ2dlZZVmszX3FaMmFpRWQzbk1JMmx1Z2l4YWEtclduRnZady1PMFppX1pqYWJ0aVhKM3N1Mm80MEd0TGQ3Z2dBbGdSWTlxUnJTY1NhdXIxMTNmaVI2dlpoWTZVb1g1ejBWQ1lMMDRzdmNDa0dOT0F2NzVIa1pldTY2eDlNTEZOZkhjZ1NpNDhvS1RXd3Bob1FQMFRZR1llcktjMjFOa1QyZDlyellldDc1cEdWT0hWcm0xSFhDblFGR3A3MVhPR3JjaFo0NWp0NF9uNHFFX1dtaWFYdTdxT2JKVkhRUWtWRDEyOGpaWW5TUnYtaG95eVBOaDVUZ3ljVDJHTjBtOFpGLVlOR201b3JFMGhNTEIxQ1VHcWRYc29IZGl3MFhDc3Jn0gHvA0FVX3lxTFB6NVBqa2NxMjk1VTJJV0tFbkhldGtkY2hwNjNETVZrRTZkbzhCRE45eW1Cc1oyRUtQLUFSa3AwdXRXc202ZS16M0pkeVM4M3JLX2FQbGgydUJNMEs0ODd3bWFpZUtYdjNpbHA0OUxtRGhqRmhzcHp4NmFwWmZ3NHkzOXZrWFNJazR0bU9CcHpEYVJMbGg4R0xvZ2NoSk9rWGlUdjVvcFdpY0ZrQ29TVlJ6N3NSUjdXM3dOYWJBN1NOWUNoczliQ19tVVNDVG5oVWZCOWFiaFV6QVJtaEdINzBuOVFsa0NvR085cW05SWM4ZmRvdkcxcEVrVnU1UUxmbnF0R3pTeU9vbE02RTE0aGJ5c0VNZUhBM21VVjdFazV5NTVOc1hBSU9lNVB2ZTUzYmFQQl9iX3EycWxmVDZjSmJ0NHQ2bDhvcUxFQmNLTVBRVU9NQS1Md2VXQVNvcVcxUFBUa0w4WTdEZmFnTlBidk1FTExLdy1ySUxOcVF2VEM1eDUyeFR0VjNKSjhWcnJhMzFSZ1FTV0J3di1mM3dRWmd4ZUxZdHJycnJVbXRDcW42QzlucVpMa0FRb2U3a2owNVNSYWJQQm0xeVlWT04wSEs4MTJoWVdDdU1KQVNwSFEwZ1dyZ04yUDBQWkJqV3ZZMA?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "The Guardian — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "My father believed connection could heal hatred. What happened in Watts proves him right",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFZ5bmE4V0V0cFllaHVibnFpQmZ4UktLY2NIOEt0cGtseE40aDFXcGUzUHFuUnJNOVZkQmtHbG1USG1kR2hSTTNDSUlZS2I5OXRGRFRuSWVJQnpTX1BUcXhOQUxvUWhiVE1kRmdzRG9kdXhPc2FOTzdFY0hDbjBVXzJ2NU95SWx4TnBhc1NCeHd1LXBHWDNBOQ?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Project Syndicate",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "The Case Against Banning the AfD by Harold James",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORGpobDhpaXAtRUVQTFU5NFQwcVJYUjhZZWhlZHp2SFFvd1A5MmxUZ21oQ1FFQ1BiM1F3cEplc0pRQjlYWWRXSGZUV1pyZXRVSzBOdFdrRFlyQkZTZ2w3MnBIcHNCenNoaExVa3lHdkZmS0lpcFJvWmk1Z1BoRU1seElYRVVQWkVRVGRZRlpfdG1jUjlKSERiUEZTY3JVYU9fT2lwRkMzRGFJWndxTU9uWnF6VGxXOGV0V1IyNFkwYTYtQjNTRXFSOEFGaWNEMXN2Z0JYU1hNX05XX0lfS0hKYzFrbXNLUQ?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Al Jazeera — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWt6Z3V2RXlKOG9FQTRfZ0paZ3dsdk9LS2o5Vzl1ekdMOTBSOEVRaFVNcWxPX3NJTG9OZlAxOGZCNjMwb2ZKMHB1TXJqTHZtT0ZwYnhGa19FZWFIZ3BSLTZTZjNvR2UzdDhGcFBqWDNPXy02TG9ULUFteGd2dW0tSERhQnpINnpRdGd4dV9qVkk1a183UkpDaDl1QVYxQW4tMGxqZVNn0gGrAUFVX3lxTE5WVnllZmh1QWVtR2pRU0NJTDFyT3U0bXFfam9zTEs3dVlYanM3eDdVZnFETVhkRWdsZlNPQVpqaEZBRS1JbVNHSjVSN1RJTHVWNDhUWlh5MnpRd0VIeXprR19yWGprcmFUTU14UEd6aFR4SGJ5VlFDWk1TQmU4V1BYWWpsbjVrTnM1TjVWVjhqYk8xRTA5S0ktNWJEdVRIZEs4RDhLel9BZkhwZw?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Dawn — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Indian filmworkers' bodies condemn Naseeruddin Shah's comments on Dhurandhar role - Culture - Images",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2VXY1hfQk51TU84YkpTZFE3RC1TdUpkUHFvNjg5dTc3ZWtiR1ZhekVxclZ0R3lfbHFydWVtVlh3ZTdmMlJuSW5JOXBwVU1BSnVWeFpWUUVzQS16RzM5MGlDTFlWcFgta3pHZGUxX2hRbkZPLTc4SlVKb1Itejd6THdhYzVGUDFxc3lURk1oR1M3OXhiT3c1Q2YxLWhNaUVkRV9sZDFuYVZmejRRV1ZrYzl3WQ?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Chatham House",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Europe: The World in 2027",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12N0N3ZGlNWjM0bkgxUVoxVzhNbno3SWlZWlJENGowRGZuLTFFTHlzQW52b242U2E0NWZrdzlpNXlTRGdzUGtwdHhkZG9uNUJqNmZCNnJSWlJ6WUZscHp6TTJVMjU?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Council on Foreign Relations",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "How the War in Ukraine Changed in 2026, in Seven Charts",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Council on Foreign Relations",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Why Japan Needs a Robust New Security Strategy",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObklKN1Rmb3ZMaFlsbHZqeWNfbklGMmVHQkpPNnI5REVzeW1lb3d3aUR3aFA3dkNRbmIySThMblJMblc1M0hJWHZjNUpYVXpTRkJvNmp4dnc1UVEwbXEzMGhWRFJhc3EyTWMtVm5JOU53VER1akYzTDl3QmtrV2NERQ?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Atlantic Council",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "The Iran War and an emerging regional order",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUdrMmozZ1U1aWd5NV96OXBrUFBLYlV4aW1KMzM3UE5EYW9JSUdkdXdMUWlVSVp3Y2IzdFJZZlp4aXZTQkhDQmFwWnNIV2hJdUlPeWh2ZUNmc0JTem9mRE1XWS00bnFRRGFFd0lSYVBCNjFkU1BOOWoyejhBTWVQZHo3TGJPOVI4SHNGSTQ1Xy1ISDJqU3lYZHdQTVM1WHo5Rm55cGE5SFZueGYwWFE?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "ORF — Observer Research Foundation",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "India's Maritime Moment 2027: From Ambition to Global Competitiveness",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmlFX3pWSVp5R29WT212aWpodGJnQWNabF9GWWU4dXRRaTYzTHA1WDNCM3dBbzhLazd6LUlaRkdEZlN3eUJkSjJPNDdUUUdsQnlQdXpuN2laeURoNk1LQUFqSVNQejdtVHo2LXE3SXJMMU5DM3FsY1ZXUkEtV2pKM0F5RHVVRjVFd0x2dldMQlg3dzVlR1ZGYXAwMkJ4TFFiTzVab05ucXdqems?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "ORF — Observer Research Foundation",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Japan’s Strategic Recalibration: Implications for the Indo-Pacific and India",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVVdvaU1uQ09DUnBReU9IckUtdDdnUmtDWFNfbmlJMTlZNjRPdVV5c1hvYU5sdEIwNDl3VlJSRjBkN3FTRFh5enlhUlBCSFhxeEVqdUFKcGRYUUwtQ1ZsMjFwUEVFSGFKU2FHSVRGVVZjc053WXVxSWhHV0RWZFJZbG4yWC1ZcU9aUnljdXNhSjVlYU14eGVDdWFpMDBYeW1CRzNtWGRxSjJDcG5HcHVj?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Atlantic Council",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Iran war dilemmas confront key regional players",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWVwR2EwdlJLcmNQaWZPMkpKc05na09zNnp1RllmZzliR21ibkFHQ1VKNEpzdG9hRWlNcjNQRFcwUDAxOE1JOUJfNTJ0Rng4WHliTEx5TXRGbmpFZFVLSzFpSl8wanNidkpobzdLcVNRRHVrcURQNlRZdnEwUFVPYWRUeTdNVXNpNThibnRkc0pYTlpNRVBRR296ZC1LaXcycXlpTkFFV2hlaWpiZEFuYUVmbw?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Atlantic Council",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Q&A with Turkish Aerospace Industries’ CEO Mehmet Demiroğlu",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW8wZ05vY1dUN0loRU9NdmdPa0pBejBlOE9sS29jclJ2NE9KUDZ6SWZocXdJcEtseTFIbjhGUEgxa09IaURQd1pmTjJjUGJrczJHNVhwT3VXbTQzRlBDQkktZ0FYbnhaTmtTUnd2Zm9abVY4T2hCeVRxZVlEY2syR1JJSm5OdmlEUUVnY21EMG0wb1BUUDZKbHlFWF80cC04bkZVR2laaTA5M2ZEZFBGNDY4VE9nckJwRllQTWg0c0o?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Daily Naya Diganta",
+   "lang": "bn",
+   "kind": "news",
+   "title": "ইরান যুদ্ধে খালি হচ্ছে মার্কিনিদের পকেট, দীর্ঘমেয়াদি জ্বালানি সংকটের শঙ্কা",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PanJVSDkxdkI1QS12ZkllZ0lxVGlHM2ZXRkl6bjRUT0dhSlFDT0RKT3lOY0tqakF2V2RMYWxuUVlqOXlWd2pCQ293LWtaWXRiU2lPUk9ia0JLa2FqNXYyOEhndw?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "দৈনিক এদিন",
+   "lang": "bn",
+   "kind": "news",
+   "title": "বাণিজ্য যুদ্ধবিরতি ১০ জুলাই পর্যন্ত বাড়াল যুক্তরাষ্ট্র-চীন",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40cE1yZS1LRmpXTHRhejYtZXpBWVpUZEczSE5FSC1MZjFIbnI0Qnk0QkNEcTdnb0hMUzNTTkNRa2pER2pPTkI0dWNNMDBJVm1xdTlXNzhjdmE?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
    "paper": "The Daily Star",
    "lang": "en",
    "kind": "editorial",
@@ -686,18 +1640,6 @@
    "title": "বাংলাদেশের অর্থনীতি ছয় মাস থেকে এক বছরের মধ্যে ধসে পড়তে পারে: সাবেক কূটনীতিক সাকিব আলী",
    "date": "2026-12-23",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM0RwVUxfVjhRRGJzRlRnXzFwT2M0Tl94VWhOcXMzODBxTEt6b2MtV1BUTkJjb2piUW93bnNXZFJwWG03cFlZU0Q5RGlEWnY2OS1WLW5BdmJMV1hqeVZGeXlQaVFVNHg5V1lYZUd5eEliMi1RamV2SU14bXF1b0tFN0lrbVBWaG51V28wcTRranZ6Q3NOUHJzSXdySVZRSXUyTEhTaVZhREdaT0h4LXJaU1FTbFJFTi1MOW5ZSWlyQkNHWTlpREVfNGNxdw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "প্রথম আলো",
-   "lang": "bn",
-   "kind": "news",
-   "title": "নীতি সুদহার ৯ শতাংশে নামিয়ে আনল বাংলাদেশ ব্যাংক, ব্যবসা–বাণিজ্যে প্রভাব কী",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LVG5DRlBnbXhkUHV4Umt5SU1mWHFuZGVvY0YxVHJ3T1U3LVM5QURPdk1lRGg3NVhxNHJ5WXA2R1dsU19IcGNFYnRHamFSWkh5dm9VV3MwSW5XQdIBZ0FVX3lxTE1iR3I2NWN4YmItSm1sa1ZERGt6SmxDOWxwNmZyMXZRU0Q0bXJoN3AzT2cteUpZQVpTal9aSU1lX2IxLWhfb2pER2JCNnJQc1dHdGVJOFVmaVJ2RTNYWTlMdk92ZTBvQjA?oc=5",
    "excerpt": "",
    "fullText": null,
    "hasFullText": false,
@@ -1202,6 +2144,54 @@
    "words": []
   },
   {
+   "paper": "The Guardian — Opinion",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT0VtZzRWemtiWm5LWDU4V1ktOTVxbVdhZGloWENGY0NmbDNtY3dYVDJ4ZnJ2THhmV0VFTllNNDBXbkg5b21HMDlXNkVDR09ZNTdnSTJhbXh5SU5tNndDa2RFeUZ6RnBCSzlMN2NwYThtX1d3ajJnalJKMUFtTkZqTWszVS1lOWxBYjBYcHFkUzVYU2phM1hrc3N6eTA1aXZvV3RhZ1VDS3puWXVzazRDczFLTjBCenNZVEpIb1NmVnFZVGJTVlVXWXRwZzVyZl93cnpIQThWTG5naEZ2MDhsWkExTDU?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Atlantic Council",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "The dangerous distance between Anchorage and Miami for Trump’s Ukraine policy",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcU9razBTS2JOVnV1TDhwWGF6S0xlUmtNZlR2MmF3RWgxSjFtLXMzYzVoTkIyejdxRzlsUnoyeUNBd1pCYjNzeEMwZy03eXUxSkUxUUlKWmlyQlk0S1ZLaUNBb1NQd0xwM2FoZ2U5cDVUYVcxYUN6OTl0UWVMalZsMUhfRGF5cDM5UngxV3Q5UHN2VFdMVjUzbWo2eEJLbkd6TVJOejRHeGNrS0pSbl9GSFVHeFBlc19GX2RvdEcyRmRZVEsycnlDclFnVW5BNE5zTF9sZGU0WGxXdw?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "The Daily Star",
+   "lang": "en",
+   "kind": "news",
+   "title": "Bangladesh Foreign Policy Challenges | Is Bangladesh ready to navigate a changing world?",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWWV0OXN3a2dlRUU0Z1lFWElzSk1TVzUtQlFGbE5EM1JPZlk1SVBHQXFxeTNyQU1oN3dRTW9GMXBIMkIzSmhtSUxESkVZb0NYSGxQNk5MMDBRclFyeXUwQXVobGRmMjZnMlJpc2gyVjZ5ZTYtd3Rvb1B3QVhDRFA2Y09lY2oyMzVTRllza0pHQ09tWmZxWDBDNi1YMEY?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Just Style",
+   "lang": "en",
+   "kind": "news",
+   "title": "Bangladesh study exposes garment industry’s environmental toll",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5na081eFQ4OHNUT29SVmt4dWhRc25CT3ZnVTF3ZWFlalhjU0RLYkdvS3VlVm44RDNfNUVLRDhaNm5VWXlrZlhHWmpIeXN4eml0blUyMDEwWkgtcU9UUmY3b01VMEU5ZEczM2x3aGxCanJSRjdQU0hKOFZJcEI?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
    "paper": "The Business Standard",
    "lang": "en",
    "kind": "editorial",
@@ -1340,18 +2330,6 @@
    "title": "As Russia probes NATO airspace, Europe debates defending Ukraine’s skies",
    "date": "2026-12-22",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUk3dHFEdHJNU3VGMFlOWldwLXhfZ2RFUWxlYzZRTmtDQUdjSXpBa1JEclA4eUZBcGdNSk04Y0wwcDBPc3cyXzAtazZrNnBsdGxjZXpZWUdJa0ZHYzVxdXNjczVmT3ZKX20talB6T2pxdVFpcGlDNVRpWl8wSUIwQ2NvT0txSDl3MnlFY0U5MkpPdEJ0bzBZTlBlSzUxMzIwVWYyRHFkWnQwc2hTdG1FUVg5UXRUME5xRzV3VXpPYw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Daily Star",
-   "lang": "en",
-   "kind": "news",
-   "title": "Bangladesh Foreign Policy Challenges | Is Bangladesh ready to navigate a changing world?",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWWV0OXN3a2dlRUU0Z1lFWElzSk1TVzUtQlFGbE5EM1JPZlk1SVBHQXFxeTNyQU1oN3dRTW9GMXBIMkIzSmhtSUxESkVZb0NYSGxQNk5MMDBRclFyeXUwQXVobGRmMjZnMlJpc2gyVjZ5ZTYtd3Rvb1B3QVhDRFA2Y09lY2oyMzVTRllza0pHQ09tWmZxWDBDNi1YMEY?oc=5",
    "excerpt": "",
    "fullText": null,
    "hasFullText": false,
@@ -2186,6 +3164,66 @@
    "title": "অর্থনীতি পুনরুদ্ধারে কাঠামোগত সংস্কারের প্রয়োজনীয়তা",
    "date": "2026-12-22",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JbTlXamxFYnB3WVJ1WGtHelpjcDhWNWJIdnoyd0F2THFtZFRBQlREOWQ4QXBqWU5oQlZJcUppN216WlFVUlZQbEVDaVRpd1lyTEhXQnFzRk1WZ3dJb05EbThPalFSQdIBa0FVX3lxTFBPeTZEQ3NwYUZnQkJEdGJWNE9sMHRaUFZiTnlMeGxDUFdfRWtYZjJHbFJubG1Pa2N4Z2RHTWJ5SzBKc3AxajhzQ0hJZE5fQzdISGlWQzBEQmd2eV9uc3VodUJJM3VZQkp0NDFz?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Dhaka Tribune",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Time to restore public order",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1FnSFhNOUpZMzJiODFhcEpKUEVoaXlIbzBWc3loQzRPUTJ3MlNvQS1PMWZKc3JkTXJvb3Z6Y3R0NmtxS2Q0TmV2WXRZNDJpSE5sQTFiZ2ZRYnJybWk1V0pNSVdKTER1aHo0bVNtS2k3TEQ1UDhueFN3SzNrSE9tc1FTdFBJSHlOVVHSAY8BQVVfeXFMT3FsOEU3WmlHYnA5NTZTbWVDdnh1cUFfVl83VHVTUWdONVRhN3JBZzk5MmJmTTJTNDM0T2JwdHF1VzRoVEhHNF9CUXBzdTROU3JBRmxGMTlZSkhzNFlEVFctcUJ1SzZ1bVFucHNxLWFWQWpZMmw0T2dlQ2kxQVhVRWpLTmNXN2NIYjIza004OEE?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "বাংলাদেশ প্রতিদিন",
+   "lang": "bn",
+   "kind": "editorial",
+   "title": "জুডিসিয়াল সার্ভিস অ্যাসোসিয়েশনের সভাপতি ফারুক, মহাসচিব মাজহারুল|1341968 - bd-pratidin.com",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ec2hFLUNlZkZDVzhtTVc3dERDRkhKUENNSVZxV0hTU2ZOdXNWZmFGMUcybFFPVkNZQTNvNVVjZ0RXb0ZlamNxay1fd2tlSlJlbFFGYW5ENm0?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Foreign Policy",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "The Year Audiences Turned to Video",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPanJjQ1lESUUySXVmWGFFc1FBUzlhb2NUZ295UFZjcmw2VmUxRkFaU0NXSDBGWjRGSU4xN290MUdlM0lNbmJDWEJNVkJKY0t4ZTV6Z3l3S2VMZGkzazdJNFRoWTBMd1g2b3ZzOFFPdTVEemR4V1RYNW5MR3pWTUJwbUszeW13eDBscHpUSkY0Z1ZQZlJ4eUZyai1YdmU?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Brookings",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Unlocking global capital for the world’s growth engine",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJX2cydFlSQXBES2ZfZHk2eVBVaGhDdl9kaGZSOHlmc2JwaVFTMkRMTHBXLW44QnMyTWFIUWhoSjk2bnhLS3cxOUc5VXFVRTdQS3pvTFd4ZVVvYnFiYzNjN0lOMnA5TG1PbGllZjFyd1FvYkFCT0dRcQ?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Carnegie Endowment",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "The Tricky Balancing Act of Alawites in Lebanon",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkZ0ck9uN2g4RE10QldRbjRVQlg4M0Q0Y09GN3dPOTBpWm12UWZrTG5HMjZ6Mmk4RG5HT1lGZDZrYUFxVWxBUGlrdHh0T191R0p2Z1FQcG1yNk9SUzZ6VDQyOWJJdVN2aU8yWlpIaXFrS1ZlTlNnTUxneld4NzBhem9HNEdaQS1KTGhqU3NucmFyRHdvbzNubkxXa0p5MS03Um1lNTlR?oc=5",
    "excerpt": "",
    "fullText": null,
    "hasFullText": false,
@@ -3345,6 +4383,18 @@
    "title": "প্রাণহানি গ্রহণযোগ্য নহে",
    "date": "2026-12-21",
    "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPMVdDczBHVm4zSXFmeWdVa0F4RlhDeWhKMDU2TG9UdVdYU3FLN1poZWxqbXVXY0k4bzlza0g3V2FvUGRaazVOTC02OFJPcXEtX2NtRk5NQnVpVjNwNml5OF81TWhkTUNJS3puVHJKODQ0OHJjSmNmbmdWcWlyOG0xZW5FZ3dXcll5V2lEMjdRTC1HU2ZJeDIxTzhEUHpoaG5DcEN3U1o3OEsxcTU4REtGRElzb1hsZXV6QW1GUWRJSGVJa3VCVG5zUTFRZUh4Um9rbm9mLXhNRUE4VTl5R0d5c0VCRlpWVC1GTGZiM3g5bll0dnNUOU5FQWJqZ09qMjhvMVhqWEJoM1NFSVZVeU1Xb1hWbmRKLVBzTUJPcVBldU5vV1FJSXlldHdveWFuNlM5M3RUU1FmbDh0bnBLRkxtUVAzU09yZEdZMnNKa2QwZUNkR0NqZ3hXRm9fZXZ3eDFh?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "New Age BD",
+   "lang": "en",
+   "kind": "news",
+   "title": "A time-bound reform agenda for Bangladesh",
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DRFp2UmpmTnRya3NmTWFMS1UwZ3I1QTBGQ1ppZWE4NWJkWGpXS21laDVGNFhkZzlqVG9oWGdsWWY1SU94ZFFPMU9lMWFlVFItd3hwdnhFdE5OSjdMTWVkS085SG5KLVItMGtBdzVmTHpUYkhHN3kzbFk0N0Fxdw?oc=5",
    "excerpt": "",
    "fullText": null,
    "hasFullText": false,
@@ -4941,6 +5991,54 @@
    "title": "Shifting Alliances in the Horn of Africa: Red Sea Access, Nile Politics, and Regional Instability",
    "date": "2026-12-19",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYV9Ed2EyaVZ0alRmeF9HQ2Fla21UVnkwTTdoc05XM3duNGR2MU5TRXQ0blBPU0xIUTJPZlA0a19WMFFWWWVpbVFBQ2RVemtydmFYRUhjQ2pBb3kzMWgtUG1qUWh1ZmZFcUhJMjFkWkxWd1ljRk8tM25sM1NEcjMzQ3BWc0dvQWhMTDA2TjZBMWM1NGg5WmdmSm42T0FEcGhVallfZG5yZTMzMG1OZ2I4U21lSTFHOTJIYURqYWU4ODM5UQ?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Chatham House",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "China and the US: The World in 2027",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZdHZjYVpUWVNHc21zRWxHRzhuQVozR05zclQwbk8zV0YwQzROd1JDV1p4RUxabDZEZDV0NjViWkhnNU1BUTJnMGI2RzFVSjQ3RHZoV2NicUxRQWlnWE9ScGdJMVFqdURNUTFEWA?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "CSIS",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "Russia's Security Services and the Elites Who Run Them",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHJqdkJaUGtIQk0xX1VoWmUtZlpfcmgtN050MkRQQkw1eDJUYUZ5UDFQSFprQXNmUTRzb01FTmVQWkNHemNWVXNXQk5TbjJnanZqV3NDelJWc25LZG83VmFyV1Y4RjFTalltQXo1amlfM2dHTG9SbGEwRl85eVBlaXRtbTlZeXFyVWtzdTJqQkZ0RmtaMVg5SDNUdlM?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Britannica",
+   "lang": "en",
+   "kind": "news",
+   "title": "Israel-Hamas War (Gaza Conflict) | Explanation, Summary, Ceasefire, Casualties, & Map",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUZSVWt0R3QwOVg1OENhbGZKXzBFbVk4Wi1kVGdvay1zRDN4Z2ZralpEZzVCV1N5Z2JUcUpYWFU1d3hLUThZVUxuN1JoTl9rLXJGMlhmT3o0NmdqR2c?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
+   "paper": "Bruegel",
+   "lang": "en",
+   "kind": "news",
+   "title": "A stuttering summit: the G20 in a fractured world",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vMGNzR3lfbTNtSVlpSXBKTXhHTEJYY2JMVzNpbmVUN2xlbTdYZ3YzRWh4U2x5M1pWRUtJRF9KNlJ3QmduRzNSUTVkcnpFd3ZwdllfbVZCLV81eldzRzVjbmtRZEZ6MW5ybUNLZzg1amZ0LVQ0Q2NHNDJtU1JkTVk?oc=5",
    "excerpt": "",
    "fullText": null,
    "hasFullText": false,
@@ -8842,6 +9940,18 @@
    "words": []
   },
   {
+   "paper": "Lowy Institute",
+   "lang": "en",
+   "kind": "editorial",
+   "title": "India 2036: the hype, the hubris and the hard work ahead",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHhHQTFPemxEZlBTMkxSdUJWWUxMSE9RQXBzbGhLcGlGN3dXbm1NU0xYX0x6V3JQbm52cnNickFnQXVYQ3N5WGRnSjM2eEQ0MTJWc09aU2Ywc1FMYTJBWl9jYjdzWDQtLWppNkZnV3U3eHl6bWZQVFZNMWpnSi1MQ0RYWFZpMVlRTXRyak5PVU5xRWFRWWFWc2h1c3hTQnZjSUE?oc=5",
+   "excerpt": "",
+   "fullText": null,
+   "hasFullText": false,
+   "words": []
+  },
+  {
    "paper": "Stimson Center",
    "lang": "en",
    "kind": "editorial",
@@ -9124,1067 +10234,6 @@
    "title": "Putin just confirmed at G20 that he has no interest whatsoever in peace",
    "date": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0Q1MFE1VW5oMk12dE1UZXhoM0I1WERQT1BXVmxfNUsxbk5oZ2pKZnRzZ19QZjhSZ3dIWUNEd0FjWGN5a1Q0REVfWlNwVU5BVTF4NGNqWlBvYXJQSDdsN2dzdzFhUlhhS2V6LUJNVGIyX3dVS3lvRDdfYjRnbm9zZm93T0tLUEh4NVVkVDViU0FsUjBVaWVGczktVGI0Q1dNaUJhUGhaUC16bmZBYXZGS3FSSFlVcmhRdDlzc3dwZ3k?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Lowy Institute",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Degrees of autonomy: Australia’s self-reliance within the alliance",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2lwMzBqOUJObjB6dTVHeE1nOG1HTl9kSW5yVFF1MVRvYjZLTVNVT01UZGU0Q1dveDNRVVJYZGptbmJoREdGT0kwY1ktbEpQMHdyM2Fpcm4xX1ZzejR1MkN1VnRVLUROa2g3aGRldVdwaVdKeDk3cDl3bk55aFhyZWtleXVnR0MycVktX1R1SDBNR3VLZFNIdkhYcnBZNThZTmhvVUtqN1ZSaXgt?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Lowy Institute",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "The customs clue to China’s opaque foreign aid delivery",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOThpMWExdE0tOUJBWFpDTUY5M1dLcER0dmt2bkVfZlRPODlRQnZWRjRPLVJyelNhMlJTUmE2azlTRVBIazZXb1FDZVVBR1o4WDJ2VFlGLVVJa21vbjJlblFfWkRVelZvWEQzZ0o3WVVhZ2J1WmluQkQtbEI5S3R1aE9PZEJsdW5qNXlhMTI1eVJZYmdNSUV1VDQ1TE85WjZkd2d3?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Carnegie Endowment",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "The Middle Corridor Is Finally Moving. Congress Should Ensure It Stays That Way.",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWtmeTNMVTBxY19wLTdrREF1d3N0Qnp0MkJPaGktVXFXMmcyMFBCSjktNFdZQkNleGdOUFNSZERjaFJqRDRnNDRPMk1FQXpJOGdnUmp2TVVvaTEtVUJORXcyM05MZHo0RUJmbkxmSlBueE45OGRyTUFCMllGWURsenNvYTlFQkZ0eC1XUkd4TGtPbmllWEZXV1A3VFJlcjcw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "New Age BD",
-   "lang": "en",
-   "kind": "news",
-   "title": "Dhaka’s air ‘unhealthy for sensitive groups’ with AQI score of 129",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclgxMWROb3lNM3Y1b2t3cmk2R3ZDR0NKN3BIbmtKQnJXeko3UFN4d3p6cTNzSnpLSTVRMk9ZZER6bWZ1d1JkOTJaUjNyRDh6aTRFTnIyZVhRdkppWW4zMEZEMGM2MTZoSm9sa1dvWU5mZDBrTmtPZ2hmTUY3YW9yYzVxMDlXbEFWY0dlMFRldXB2VWc?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "শুদ্ধস্বর ডটকম",
-   "lang": "bn",
-   "kind": "news",
-   "title": "নেপালের সঙ্গে সম্পর্কের নতুন দিগন্ত : বাংলাদেশের কূটনীতিতে সংসদীয় প্রতিনিধিদলের সফর কতটা গুরুত্বপূর্ণ",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOdE1iWTFqbFpOX2tMa2hxSkhsbzJJU0VmSEJZMkVjQ2RjdnY1ZXZsc3FVb0hsQV9pdFpkZDI1dmtVclZpT3N0U25HdzBzV2djTm45WUhjRzZZTi1pQ2hHc3pvVlRYTVA2dG1XR1A2X2VMd3I3US1IYUowRTlSLTFNSm95Q2JpWU9QTGhqS05vT1RKaHU0bloyTVJDNlh4VEVIb1NVXzJ4VlI3WmxBZXhOMG4ta1FWazVfRDZoU0hhOFBoWVhFckFKRTBZaGd0bnF3UjU1TnlEMlBzMFh3Ti1yZWl3dm1VYW13VEtlS1ZQeVFoc0U2US0zWnR2dUlhLW9ubGtmVUZzUGl3THctTnlaZFlOclBfZEd1RGF5S1prcTltaVZJQmZDbUs4bmViZTBpOEpzU3lIVnJwVV83SENURWVoVVB2Tm_SAcwCQVVfeXFMTzNoam9CWEt2Wl9wbkdwdkdXSWM0VG9rS2luWUxmUE9DSWdqZjFQTnhQVFZ4ckQyZFVzYWpxT1o0YmxBdXdCR3plcHhxRDN1SktQa01hWnNlVFktVGg3X2VCdXlQSzh4MzNYYkZTeGFHcnJhVUY3RXFlRXJ0end3TU1Ca2N0ZS1YQzVIMmVGMC01Q0Zfd2FUaXFzYnhVYkNPVUd5OXlOa2JsQ0JLM0s2ajZDbFFmbDZueVIzdWhJa21MX1pnRGtXTVg0X0JDT084M25zanFac3pYcXlpZzlTaFB2bEdXdE56UEVfSmpsc0EteXdqUEQzd3J0VGU1Uk5BYlFRVFN3UFBiLVhQYm1haWktUEplYjlOdElaUkJxREgxdUZuLU9OejVNM3FYcEdYa0d3cndrTjlBdnJ0blF1NHViVDV0eUdZZEpJZGs?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Amar Desh",
-   "lang": "bn",
-   "kind": "news",
-   "title": "জি২০ সম্মেলন: বাণিজ্য, ইউক্রেন যুদ্ধ ও এআই নিয়ন্ত্রণ নিয়ে মতভেদ",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EZUxJckZwTGxLc2sxX0tZcmtvNl9ZUXo5dTI1OUFuNlMwY0prejcyMGNGaEcyOElaeUluNi15S3c1c29oTm91QU1RSVl4QTVOdzdJdHotZjJJbm1uVFHSAWNBVV95cUxQSC1VdkozeHo0LXJRRFdPRE8xVjdLSUVDcUN1Z2F1SV80OGxTT2tHWmNvS2dVYkphZU9wSUkyTUxlZVVZZzZhRjk3VWJkR2tvQ0pITGI1ejJzX01HYkc1TXBCSWM?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Dhaka Tribune",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Making our victory count",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOHdQUGhWWWtZRGIwU1BSWnp6Ymsyb1JQelhUNEFNMjl0dVpydVFNd3dVVms1VU9xS0UzV3ZhQzdIeXJSbGlTVi1JOGJUTjJ4N0hJcHRBcFVPUFlDOVZNbmVlQUlVV3FFYXB0Z3hHMEVrVi01cDVua1RtTVVOYU1uQTd6NlPSAYoBQVVfeXFMTUtjREIydEwxeV9mRkhNLXpQZmU3c05ra09ab1BMMVk1enM0dXl3Y0dOU2w2N3kyVXZieFpzSWp1QXFHRGxHRFFkUlIzNVYteW9TZHpQOTVvQUctS2hKdHA2bUwxZHFtY05DSE9PQ1hCTWVoVXc3MXRqTWxvcXQ3Y25GTUJXZDNOZF9n?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Dhaka Tribune",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "The climate crisis is a shared global challenge",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHA5dkx5aGdXN05DYTE5eGpwcmQtMTJqcjR4bDJwV2xNN0hlRWxUTGEtbXJpeUFBUHAyTDRaVWRxazd0R0c1SHJrMWx0VkZRYjhCZmtuaUhWU2pIR1VMcUZDMWl3WWxaR0txNHg1UWMxaFJsWk5hUUxwcUh2blBnSW91X2FEQ3JGR3BEOGFRQWJaek9MVkdYUVVCMFZ0a3UwVUlr0gGoAUFVX3lxTE1IdmUtMTVwZDZvcUwzdXI5V2dfOUJ0aEdrWWt4dkVpblMxd013NjVOWFhVaDZIZG9NZm5vbmdKc2dRZXNOMHhRNEgxR05USHJBWEM4Y1U4clI5T21Pbm44Z2tKaFk5M1pLV0xBd0Z4ZGtHaC12UGRzVVRDTktDanAyQWZTWThTd0Vsc0luZnVwaGNEYXNsLTVTOWh2YWJJcVo3MHRKNjRkRg?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "New Age",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "New Age | The Outspoken Daily",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IcGttVmZoejdVNkRiYjB1UVoweUhZRnBKY09rbmp3UU82dkY0M0hwaHlHb3ZKQ2EtUVhFWVNaUmZUTGgzR2tPZW1FWUhrb0xuc0E?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "দৈনিক ইত্তেফাক",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "পঞ্চান্ন বৎসরের ব্যবধান : দুই রাষ্ট্রের দুই ইতিহাস",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOY2FsZTJZeF9GTWJmRmN2eVlrNFV2TndLb05WdlkweGhaT0o0YWxjcVpZZ290Yy1LWnJuaVpIczRUNWgxREVmbDZjS3lPWjE0Uk40RlAwaDhvQVdoR2ZwT0k1bThSMk5jREZUdlFYR19xOWhPZG9lTF80VzlvVjVOSTNzdUR5cVBsc2xsbWcydnFpSHhiOW9NQ0RNMnZUazEzbFdXVDdkcHBHS0wyeWxISlRDaGVuOWU1WVkweXBTN3pBQUc1V05TLVFGS3pNLThrdDktV0VzQnNOYTEzVWxyVUpoTDBpR1ZxSzEwa2VyLWJLOFZ5cWpfNUFocElBMno0RTZocDBldWpZcGpqbmVEZHIwaDhEMzJMaGk1dy1LS050NHpRREJJZjlWbWJDZ0E2aDNiaFQ5RnVfU1hwQkpEeS1LZjVPYjNEbkpHQWIzWE03Nkt4eWRYcllOODlDdjFaTVJ4N2MzQXBvQWthdFF6bXF3VzdIaUZscjhEWDI3ZHMwaTduemxZY0lMWFFXcUlMYlphYnJJNm95c1hteVI0NGlhZjBFMXFreThiblN5UmNlNU9FSEF6ei0ybWpmeU02My1raXBsdjNGMURXMXVhekJKcXdnMElaS0dJczRFMXVQdHVCOTNLeHhsRUFDTUZwVzRDZXdEenN0QTJBTTFMQkdOUWgxdDdQUHFlQ2dDNW94c2doc2FkOFkycHFlTkJibXEtMWFpLW4ydWJLQ21tVU9ldGVIenlkMXlRTEY0aExnOW9Kc0VNQmRB0gHPBEFVX3lxTE1vU3Y4Ym5CUXdoWWtEQWlhdU5zQ0ctY1p4V3RMVU0wTHphV1B3cmliRG95RDlwbWVTdUdoTlR1bzZpMVhSSUZlWk9uaUkyRHBOeDFZRDJzR0I4eTdJa0ZQSExjRTNWV0dwQmpMMVZCZGs1YV8ya3hMT3djTW1iUDFoSHVneUFDM0l6dnFCcngwSHpodUE3VTRVdUlIMUxPNDVMamo2YXQyanMyUGMwWHdQNEgwT0xEVEJ2ZVBldmwzWnFYOEVoTlhDM3pyS2lZamNQNk12ZURxZVpiaDBJNHZFRUxkMlB5QkZ0X1I3X0JBak9HYlgzemJXWjYwQWh1eEl3bUJUWFd3OU5NMk9xdEVvQi10LWFSaTVncUFZSlFOd0xFSzlOVy1PRy1xY2FYV19JSVFsMVJ5NXVtQnJKM2dvdmh5UEJjR0VUQzNkMUZUTk5ENVB1dHBHSjg4OEtVbGhXVnhWU1VJblc0VzFINGRVY2NVRDA0RTZocnZ2RjNxUk80c3ZhX3Z6WndMYTNBZjE2S0xtTEUwcktaYmdEZUtSdHphOERPcjc5c1AtQ251Q3hHcDJ0cWhQQVhYR3NqdHY2SGp0RHNNVHFUUE9NMmNibVlydksxR29zWXlnX2t1VnZlM25PZ1cwa2tIQ2xUOFJKT1dHRDhxVTFzYjhoZWtkOWhJbThlV2R1ZWNBRVdpN0lLZTdyOUx5ZU1ydkFqTFctc0I5c1N1REozSUt6YTdGSXJITVJrOW1tbXJUSnFfWDc4bkh1eWJ0OVBHRzRqdw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "বাংলাদেশ প্রতিদিন",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "মহান বিজয় দিবস আজ - bd-pratidin.com",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GaU1pU0lCdEE1eVk2VWpMVHFBanIzQnRlMDlfYjFYVW5CcjJCRGtGTjktVy0tSGo5NGRkWDJjbVBoVXUzaGRVODFHOGk0bGRNTmRWb25LRVNzUXdHb1BaTnBmVVNFd1BG?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Guardian — Opinion",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Wars are now easier to start and harder to end, and aid is disappearing. If this isn’t a global crisis, what is?",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0ZLcWNjZzB1bkx1eTlGUmc2Z01DZE9IeWpZcW9WNi02dzRMNFdFeGNYbU1wN3lRVzcxcG1iZTI3VkNkODl1T3VZUFFJZmdhaWJ4OHpxQ3FWbG5QNWhoNTIwc2V1VElhbUJFU2o4Znk4eUxQeFFxNmo2SDVPNDRDMFBuTjhHWVF0N010dGpUcTZRblFWS3RCX0dHRVkzSHF3X1VF?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Guardian — Opinion",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it | Minouche Shafik",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1Y1V3F2VHpkX2pDd3NhTTFEQkZDR3Q4MVVaeDNGaWpvQ3kwMWk5cEw4UWN2N2VSdGVYZzVBVTRxQnpXUGR4OTlOd2RMUWlpWEprWnJ5RFc4VzBqMkRqODdYaDBoMWs5Ym5OczAydEQ0bmtaaGJnNW9CU0FZZVpRR29EV1I5cnFRVnZRLXF6dHpSMHBTQ19TN2NKdzlJVHRtLXhVWGxWYk90R3o0UzlCUktVaHNQeEZBLUQtLTlJMA?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Project Syndicate",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "AI’s Lost Generations by Yi Fuxian",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWUwc1BBdnp5eHFJTHgtV2pESlp2alEyMWVWR1NLZWVGQmVCMTlsRlBvOGJkbDJKNUkxclQ5WXpQYkxvNTRKamhEX2JKbVRYUjhHcHg4NHBmNlRkMWpqRGRPTmZON2JGRWZvQXk5STIwVzEwMl9waF8xOXJpTGVLNFMtTUF1ME92MWl2MW4wOXRlZ0p2TzRjblFRVFNEa1BGX2pHb0xnSUhjbnc?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Project Syndicate",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "The World Economy in 2050 by Jim O'Neill",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ3AzY05WallNeWJBazl5SVJGZE9MV01mOV82ZUw2VGg4SENFLTc3MWJpcmNkd2ZIRTNHVGZybFRMeUR0OFZMOHBVLTF5UTBqUFdWQUhwZlFVVTNjNGR2QXU4WDlDd29Ic3ZPamllTUJvTzFhSk1rZjd5bW5BZlM2N1dtaXRjTDM2am9oVkd3WW00VWVHeEp0OWhVMk8wWDJtR3F2Q3Z5Wkk2bGM?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Project Syndicate",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Holding International Financial Institutions Accountable by Margaux Day",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS1BhaW8xbWZiemRqZElZNExjc013RTFkU2hINGR0SmF1Ymh6NUljc0lSQ01lOV9uRVRZLUczaWVqaGhyTGJ4N1FhZkdtTWE4alN1ODBjeFhyc3ViTHVQd2tWRTQ5UkxtU0M3b0wwdjRPTHZoQ3pXanZ0dTFxT0kyQkIwbUJXdVpYNmVQZWdkODhJZ1lJUXo5OE1zTUJ6UFpSQ1c1dUxCRVFsTnE0MmtaVGRpLV9LOWhnMnpPWU03SmFjTWwtT3JHbUtfanppREdGOEpxTUYyN0hjejhwUDhMcmlHaUc0QlZ5?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Foreign Policy",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdXctTjlYcG42bVg3ZXNiN0pmQ2E0dzN0bGJ4TGVJb0Q5QlducXFFY1o3bWhtWUZlS0tObTBFSVlkNlB4R2ttYXkyU3R2OU9wTzh0T0lwbXBoWmptRU5HcTNhd0lUWGNRZlhvM2RiR3VYd3BtWDdfYzZ1VUhPdS14elo3SQ?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Foreign Policy",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Where Does Myanmar Stand With ASEAN?",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0pXZWwxcnYxYlp6cncybks0NXVZZ2RldEFuc0FWUThTYjNyRjQ3S0pRTWFfQ2JsektsYzNBdTNWX3hZbXlBcDdBN1ZzY3RmQ0l3VGRIMXd0N3R4M05sSWE2YjMtYk5PRTJ0SzlOdHNqWVBSN0dLT2JsMjVMcV9ZR2J3NmxaWnowSHM4Y1czZGllQkpjVGdZ?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Hindu — Opinion",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Stress test: on India and the Azure outage",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2k5SEFURnoxZXhzeWVEbVpfcldyS1pZcTlDOHdQZ0pkejU1RmZJYTJuekFBN19jSmpZSUdoRHY3VXVLeU5ubENkVmlRTXNCQnItelhodHV1UnE0aF81bFdndWl4TUY1YWdweUx5V182RThhQUR0SGpjeDdmbDB6ZG1nMV91R2VpZDZabmVPckViUHlKd1NrZnlsNGl5RmJHVWNQcWlHWdIBrgFBVV95cUxQU1dHWTJ4OGZKMGJTMWI3eU5hQVJ5cTA5MnJNRFJrcUxlVHZsTWRTdVQ3MnZRRlpoY09RUW5vQVdNZDBtYUlfVE1aT0VyQTJlaXEyOWZvVzRZNGMyTDU0ZEd4amwwWTEtcG5FLTZwMVFRNm1Pc3g5S0wyMEhRZ251ejdrX1UzN0F6dnI4X0ZjNjVxVmprTDktalZBQkdJTF9Qdjl5a3hBNjNwbDR2b3c?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Dawn — Opinion",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "US, India sign trade deal on G20 summit sidelines",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PMVF4NmVMbDJ2cG40UmNrVnd0THJDRVRxMDZEUHc2OGZJelJnQXdlbEJJUXFqb2Y0N1BMUkhtTmZQdkswVTE2UA?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Dawn — Opinion",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "FBR moves to bring crypto assets into tax net",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LWmM1X1QzU3hiR1d1ZklUV3BvVWR1Q3dybFZXa2xtdFAtUWs0VHVhb3Zkd1ZwSTB5T3pTVHByNXkwQkx4elplVg?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Council on Foreign Relations",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "A Guide to Gadi Eisenkot’s Policy Vision for Israel",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalRMVlBub0J3NldPRzFzU29vTVgycTJZS2RVN05EVFI3REZyd1E4QkVlLUNqakwxM1dOdXNtcWRFOHcxVVJfVHZpRW9kMXdMU056ckxTQ0xjTldSSjFPSjUxSmk5djRZZmdHS0dEMWs4OUtjZjJjdU85VGJPNGJPdEhWclNQdw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Stimson Center",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Myanmar’s Peace Talks Are Coming Home",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12RFo1MUQ1SFdoWmxDZlZPQkEya1BpZnBBYmNkM3ZONF9DS2UtVGFJaVJZX3F3OU5VQzFFZ01PVnJiWHRhbEhYenJHcWx4TTRqVDhOeUtQUUZHQ0czZlhSUGtJZ19WNWU4QVFETDBkQWozdVB0?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "New Age BD",
-   "lang": "en",
-   "kind": "news",
-   "title": "Saudi Arabia keen to invest in Bangladesh, recruit more workers: Shama",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGdnQ09jVElCVDdPb0praEtkN2x4TVo4T0stVmZGeE1obW03YTZjdE5tMm1yUTlBZHBrZ3c3ZzVZb0hwemlhT1c2SkNLd1A2MGpTdjFNTVRUa3NPLVpjcGRfMFBwUTFBQUkxTGstcE5JOWdtWlRabGxNWXFjVjRKTVAxWGF4dGhHTHhFZnNmaXFiRTJ6dUNWWDF3?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "WPLG Local 10",
-   "lang": "en",
-   "kind": "news",
-   "title": "G20 summit ends in Doral as world leaders weigh energy, AI and global crises",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3h4bExnbHRQbDd2eGMxRkVtMjZ2c1RzWk5FTlBIdEFUV01lOWtfdXd2TUIxZVpMbGtmOTFiLU92SUR0NnFXOFhoemxGNjRsRHgta3dTN3ZNVWUyMUpPM1pIaHlBY3ppdXlXdlZfbnJ0V0ZWUVlfSENBOWhpMFU5Z1lOMTV0NlZtdEtIcEtVSG9PdTAtcXUwbm1UaHlHVUVZXzBGTFUyOUVsRkFGQTdfNFV2UUZXU2JmQngweEt1Zw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "DD News",
-   "lang": "en",
-   "kind": "news",
-   "title": "AI investment props up global growth, but war and debt threaten outlook, IMF says",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQWVWY1R0ZTUyUUZmcXhKRWhjVDV4OGUyLVBOTkpCSUlGQ1dVVTlfcjhhckVfUFFrWDhBLTUxTTZtRlJ4WDEzRkZpSXQyamZNdURSeG5BQ2JYeVI3akdfc2NkdGxRNHcyY25fOHRPNWptZFFacUpaWXp0M0QteXpQZ0IwSF93bjNvcXRKem5uNDltVndRbnlpTjlNUHVpeGc5MGZ4NDhtT3I?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "EnergyNow.com",
-   "lang": "en",
-   "kind": "news",
-   "title": "Heads of IEA, IMF, World Bank to Meet Next Monday to Discuss Energy Crisis",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHlBckZoeDlsM0ZoNTdDVmFYSnBJRDdMZXdrNm9laVo2UVVwTmRlbkJUSnJCcWtkdFp0MFZCenNFT3JVRVFjRW1fUzByZFNObkoxenI2aDNZTFdGb0p5TDhrZDRveVBnT08zUEJaWFJsMHQ1dXNZYVRDcWFaQ29IWFA1M01YRDdta015ZHdyaDVkOWlIdThsclJuVXNqREdoUzZHcnBR?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Aaj Bikel",
-   "lang": "bn",
-   "kind": "news",
-   "title": "সেনসেক্স-নিফটি টানা দ্বিতীয় দিনে নামল, বাণিজ্য চুক্তির আশার চেয়ে মূল্যবৃদ্ধির চিন্তা বড়",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbFM3RXR3VnNUc0ZMbFpRam9LY1ZPTk4wSFRHNXV4QWU2RjJzLVl2VmdJNlNzOXJrY19NTlBSNVlMYjEwSl85RW1ITG1IZUFsUFUxSnNhRDBsam0zTzdlZk5Lai1wUklia1hYN3o4SnpTdjh5eHlQWXNDd0l4enRxSER5cWtsRm56b0hHdkZhZEE0VTkwb3JVbXR3d2lBZw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Daily Star",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Keep 999 lines free for those in genuine need",
-   "date": "2026-12-15",
-   "url": "https://www.thedailystar.net/opinion/editorial/news/keep-999-lines-free-those-genuine-need-4361031",
-   "excerpt": "Prank, unnecessary calls are disrupting a vital public service",
-   "fullText": "That means 55 percent of the calls were unnecessary or unserviceable: over 3.3 crore were silent calls, while the rest were prank or missed calls. In one call from October this year, a resident of Dhaka’s Sher-e-Bangla Nagar area reportedly asked for help to find their misplaced house keys. Last month, a man called to propose marriage to a female operator. As the police official pointed out, these nuisance calls place considerable pressure on an already stretched service.\n\nUnfortunately, this problem has persisted for years. In May last year, this daily reported that 56 percent of the calls made to 999 had been blank, prank or missed calls. Every unnecessary call consumes an operator’s time and occupies a line that could be needed by someone facing violence, a fire, or an accident. A recent Prothom Alo report mentioned instances where a call to 999 saved people from potentially life-threatening situations .\n\nPeople must understand that 999 is not a complaints desk for everyday inconveniences or amusement. It is a critical public resource, and abusing it may put other people’s lives at risk. We urge the government to take this matter seriously. Public awareness must be strengthened, particularly among young people, about when and how to use 999. Deliberate and repeated nuisance callers must face strict consequences under applicable law. At the same time, genuine callers must never be discouraged from seeking help for fear of being turned away.\n\nWe also welcome the authorities’ initiative to expand the capacity of the service, which can currently receive only 100 calls simultaneously. A 24-hour emergency service cannot be expected to meet public demand without adequate infrastructure and staffing. The expansion plan must therefore be given due priority. The growing public reliance on 999 reflects the trust it has earned. This trust must be protected. A national emergency service is only as useful as its ability to respond when someone needs help.",
-   "hasFullText": true,
-   "words": [
-    {
-     "w": "service",
-     "sentence": "As the police official pointed out, these nuisance calls place considerable pressure on an already stretched service."
-    },
-    {
-     "w": "callers",
-     "sentence": "Deliberate and repeated nuisance callers must face strict consequences under applicable law."
-    },
-    {
-     "w": "emergency",
-     "sentence": "A 24-hour emergency service cannot be expected to meet public demand without adequate infrastructure and staffing."
-    },
-    {
-     "w": "nuisance",
-     "sentence": "As the police official pointed out, these nuisance calls place considerable pressure on an already stretched service."
-    },
-    {
-     "w": "operator",
-     "sentence": "Last month, a man called to propose marriage to a female operator."
-    },
-    {
-     "w": "percent",
-     "sentence": "That means 55 percent of the calls were unnecessary or unserviceable: over 3.3 crore were silent calls, while the rest were prank or missed calls."
-    },
-    {
-     "w": "someone",
-     "sentence": "Every unnecessary call consumes an operator’s time and occupies a line that could be needed by someone facing violence, a fire, or an accident."
-    },
-    {
-     "w": "unnecessary",
-     "sentence": "That means 55 percent of the calls were unnecessary or unserviceable: over 3.3 crore were silent calls, while the rest were prank or missed calls."
-    },
-    {
-     "w": "ability",
-     "sentence": "A national emergency service is only as useful as its ability to respond when someone needs help."
-    },
-    {
-     "w": "abusing",
-     "sentence": "It is a critical public resource, and abusing it may put other people’s lives at risk."
-    },
-    {
-     "w": "accident",
-     "sentence": "Every unnecessary call consumes an operator’s time and occupies a line that could be needed by someone facing violence, a fire, or an accident."
-    },
-    {
-     "w": "adequate",
-     "sentence": "A 24-hour emergency service cannot be expected to meet public demand without adequate infrastructure and staffing."
-    }
-   ]
-  },
-  {
-   "paper": "The Daily Star",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Don't let collective blame put Indigenous women at risk",
-   "date": "2026-12-15",
-   "url": "https://www.thedailystar.net/opinion/views/news/dont-let-collective-blame-put-indigenous-women-risk-4361071",
-   "excerpt": "Online threats and harassment targeting Indigenous women after KNF's deadly attack in CHT have raised concerns.",
-   "fullText": "Sumit Banik Sumit Banik File illustration: Mong Shonie Rakhaine \"> File illustration: Mong Shonie Rakhaine The wave of online threats and harassment targeting Indigenous women that followed the Kuki-Chin National Front’s (KNF) deadly attack in the Chittagong Hill Tracts (CHT) has raised concerns about our commitment to human rights, gender equality, and ethnic harmony. A recent report by The Daily Star revealed that while the region has been grappling with the fallout of that attack, many Indigenous women have become targets of hostility, intimidation and organised abuse online, only because of their ethnic identity.\n\nViolence against members of the security forces, abduction, and killings are serious crimes that demand a lawful and effective response. The state has a responsibility to identify those responsible and bring perpetrators to justice. However, the alleged criminal activities of KNF cannot justify hostility towards entire ethnic communities, nor do they provide a moral basis for targeting Indigenous women. Collective punishment, whether expressed through physical violence or digital intimidation, is fundamentally incompatible with the principles of justice and constitutional equality.\n\nThe experiences documented in The Daily Star report illustrate how quickly a security-related incident can become a gendered campaign of intimidation. Indigenous women, including university students and rights advocates, have reportedly faced sexualised insults, ethnic slurs, threats of rape and death, made worse by the circulation of misleading information. The case of Hema Chakma, a DUCSU member and Indigenous rights activist, is particularly disturbing. Following online threats and targeted harassment, she reportedly left her residential hall and sought refuge elsewhere. She also missed an examination after receiving a death threat and subsequently filed a general diary with the police. These are not merely unpleasant online encounters; they represent a direct assault on a woman’s freedom, dignity, and personal security.\n\nFrom a gender perspective, the nature of these attacks reveals a familiar but deeply troubling pattern of violence against women occupying public spaces. When women speak about political issues, advocate for community rights, or challenge discrimination, sexualised threats are used to silence and humiliate them and discourage their participation in public life. This is particularly dangerous for Indigenous women, who experience overlapping forms of discrimination based on gender, ethnicity, social marginalisation and unequal access to institutional protection. Their vulnerability is not simply a consequence of being women or belonging to minority communities; it is produced by the intersection of these identities within unequal power structures.\n\nThe reported findings of coordinated or similarly worded posts targeting them raise further concerns about organised digital mobilisation. When old photographs, unrelated videos or misleading claims are presented as evidence of current events, they can reinforce prejudice and create an atmosphere in which harassment appears socially acceptable. The danger then is no longer confined to individual users; it extends to the normalisation of hatred through repeated, amplified and often deliberately provocative digital narratives.\n\nThe consequences extend far beyond the online environment. Women who receive rape or death threats or ethnic abuse may experience fear, anxiety, social isolation and a loss of confidence in their ability to participate in public life. Students may hesitate to attend classes or examinations; activists may withdraw from advocacy; families may restrict women’s movement out of concern for their safety. Such intimidation can gradually exclude Indigenous women from educational institutions, civic engagement and leadership opportunities.\n\nThere is also a broader danger to our social fabric. Bangladesh is home to diverse ethnic, cultural and linguistic communities, and the recognition of this diversity is central to an inclusive national identity. The CHT, with its distinct histories, cultures and political experiences, requires a particularly sensitive approach to questions of security, development and human rights. Treating Indigenous communities as collectively responsible for the actions of an armed group risks deepening mistrust and alienation. It can reinforce historical grievances, weaken confidence in state institutions and undermine the prospects for lasting peace.\n\nThe responsibility to prevent further harm rests first and foremost with the state institutions. Local administration, law enforcement agencies and other relevant authorities must take credible and timely measures to protect Indigenous women who have received threats, as well as strengthen their response to gender-based online violence. Complaints must be investigated seriously, perpetrators identified, and appropriate legal action initiated. Political leaders, civil society organisations, media professionals, academics and social media users also have an important role to play in preventing the culture of gender-based abuse and ethnic hostility, online or offline. Threats of rape, murder, sexual harassment, identity-based abuse and deliberate misinformation should not be dismissed as personal opinion. Freedom of expression does not provide immunity for criminal intimidation, incitement to violence or targeted harassment.\n\nEqually important, the government must address the underlying security challenges in the CHT. The activities of KNF or any other armed group that threaten public safety, territorial integrity or national sovereignty require effective, lawful and proportionate action by strengthening intelligence, ensuring civilian protection, preventing further violence and restoring public confidence. However, security operations must remain consistent with human rights standards. The state must ensure that protecting national security and protecting the rights of Indigenous people are not seen as competing objectives. Both are responsibilities of a democratic government.",
-   "hasFullText": true,
-   "words": [
-    {
-     "w": "indigenous",
-     "sentence": "Sumit Banik Sumit Banik File illustration: Mong Shonie Rakhaine \"> File illustration: Mong Shonie Rakhaine The wave of online threats and harassment targeting Indigenous women that followed the Kuki-Chin National Front’s (KNF) deadly attack in the Chittagong Hill Tracts (CHT) has raised concerns abo"
-    },
-    {
-     "w": "security",
-     "sentence": "Violence against members of the security forces, abduction, and killings are serious crimes that demand a lawful and effective response."
-    },
-    {
-     "w": "threats",
-     "sentence": "Sumit Banik Sumit Banik File illustration: Mong Shonie Rakhaine \"> File illustration: Mong Shonie Rakhaine The wave of online threats and harassment targeting Indigenous women that followed the Kuki-Chin National Front’s (KNF) deadly attack in the Chittagong Hill Tracts (CHT) has raised concerns abo"
-    },
-    {
-     "w": "violence",
-     "sentence": "Violence against members of the security forces, abduction, and killings are serious crimes that demand a lawful and effective response."
-    },
-    {
-     "w": "harassment",
-     "sentence": "Sumit Banik Sumit Banik File illustration: Mong Shonie Rakhaine \"> File illustration: Mong Shonie Rakhaine The wave of online threats and harassment targeting Indigenous women that followed the Kuki-Chin National Front’s (KNF) deadly attack in the Chittagong Hill Tracts (CHT) has raised concerns abo"
-    },
-    {
-     "w": "intimidation",
-     "sentence": "A recent report by The Daily Star revealed that while the region has been grappling with the fallout of that attack, many Indigenous women have become targets of hostility, intimidation and organised abuse online, only because of their ethnic identity."
-    },
-    {
-     "w": "communities",
-     "sentence": "However, the alleged criminal activities of KNF cannot justify hostility towards entire ethnic communities, nor do they provide a moral basis for targeting Indigenous women."
-    },
-    {
-     "w": "confidence",
-     "sentence": "Women who receive rape or death threats or ethnic abuse may experience fear, anxiety, social isolation and a loss of confidence in their ability to participate in public life."
-    },
-    {
-     "w": "digital",
-     "sentence": "Collective punishment, whether expressed through physical violence or digital intimidation, is fundamentally incompatible with the principles of justice and constitutional equality."
-    },
-    {
-     "w": "hostility",
-     "sentence": "A recent report by The Daily Star revealed that while the region has been grappling with the fallout of that attack, many Indigenous women have become targets of hostility, intimidation and organised abuse online, only because of their ethnic identity."
-    },
-    {
-     "w": "identity",
-     "sentence": "A recent report by The Daily Star revealed that while the region has been grappling with the fallout of that attack, many Indigenous women have become targets of hostility, intimidation and organised abuse online, only because of their ethnic identity."
-    },
-    {
-     "w": "institutions",
-     "sentence": "Such intimidation can gradually exclude Indigenous women from educational institutions, civic engagement and leadership opportunities."
-    }
-   ]
-  },
-  {
-   "paper": "The Daily Star",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "The RTI Act can help citizens track their MPs' development funds",
-   "date": "2026-12-15",
-   "url": "https://www.thedailystar.net/opinion/views/news/the-rti-act-can-help-citizens-track-their-mps-development-funds-4361081",
-   "excerpt": "There is no reason citizens cannot use the RTI law to keep an eye on development work undertaken at their MPs’ recommendations.",
-   "fullText": "Can citizens make use of the Right to Information (RTI) Act, 2009 to keep an eye on how the money is spent? Can they ask their MPs for such information? If not, where should they go? We thought it would be useful to look into these questions.\n\nSection 4 of the RTI Act gives citizens the right to obtain information from any authority covered by the law. The definition of an authority under Section 2 is broad and does not exclude institutions belonging to the legislative branch. Whether individual MPs fall within the law’s purview, however, is a different matter.\n\nFortunately, citizens need not concern themselves with this question. When an MP recommends the construction of a road or bridge or upgrade of a school building, the recommendation is normally sent to a government authority for necessary action. It thus becomes part of that authority’s official records, to which citizens have access under the RTI Act, subject to its exemptions. Depending on the nature of the work, citizens may approach the Local Government Division, the Local Government Engineering Department, the district or upazila administration, or any other concerned authority.\n\nReaders may recall that Section 6 of the RTI Act requires authorities to make much of the information relating to their activities, decisions and proposed work available to citizens on their own initiative. When RTI applications are necessary, authorities are normally required to respond within 20 working days . The fact that development work was undertaken at the recommendation of an MP does not absolve the authorities concerned of their responsibilities under the RTI law.\n\nIndia’s experience is of particular interest to us in this case. Under its Members of Parliament Local Area Development Scheme (MPLADS), MPs recommend development projects, leaving their approval and implementation to district authorities and designated agencies. The guidelines governing the scheme specifically allow citizens to obtain information under India’s RTI Act, 2005, about projects recommended by MPs, including which were approved or rejected, how much money was sanctioned, who undertook the work, and the quality of the work done. District authorities are responsible for providing such information.\n\nIn the UK, individual MPs don’t come within the purview of the Freedom of Information Act, 2000. However, information relating to their activities, including correspondence on constituency matters, may be obtained from the relevant government departments. The Independent Parliamentary Standards Authority, which administers MPs’ parliamentary business expenses, is itself subject to the FOI law.\n\nKenya’s experience with constituency development funds raises another question relevant to us. How far should MPs, whose primary responsibilities are to make laws, represent their constituents and hold the executive accountable, be involved in functions normally performed by the executive? This is perhaps a subject for a separate discussion.\n\nThere is no reason citizens cannot use the RTI law to keep an eye on development work undertaken at their MPs’ recommendations. They may ask: what projects did their MP recommend and on what basis? Which were approved and how much money was allocated for each? People living in an area are often better placed than officials in distant offices to determine whether the work has been properly done. All they need is access to the relevant information. What can we do in Bangladesh? This is, of course, not the first time in Bangladesh that funds have been made available for development work on MPs’ recommendations. A 2020 study by Transparency International Bangladesh highlighted several shortcomings in earlier arrangements. From our experience with grassroots RTI work, we believe citizens can do much to help overcome some of these shortcomings. Let us share two examples with our readers.\n\nIn Sayar union parishad in Rangpur, RTI activist Mominul Sarkar obtained a copy of the UP’s 2021-22 audit report. Finding that apparently no action had been taken on the irregularities mentioned therein, he submitted another RTI application, this time to the LGRD ministry, asking what action had been taken on the report. A subsequent investigation by the ministry revealed irregularities involving Tk 5 crore. No work had been done against Tk 3 crore, while only about half the work had been done against another Tk 2 crore. The ministry then directed those responsible to return the money.\n\nIn Chirirbandar, Dinajpur, people suffered for years because road repair work were left unfinished. In July 2023, RTI activist Naushad Hossain and others sought information about the project and its budget. Not satisfied with the information received, they appealed and eventually took the matter to the Information Commission. At the hearing, the commission directed the executive engineer concerned to provide the information within 10 days. The latter also undertook to resume the work, which, much to the satisfaction of the local people, subsequently proceeded in earnest.\n\nThere is no reason citizens cannot use the RTI law to keep an eye on development work undertaken at their MPs’ recommendations. They may ask: what projects did their MP recommend and on what basis? Which were approved and how much money was allocated for each? Who was given the contract? Was the work done in accordance with the approved specifications? People living in an area are often better placed than officials in distant offices to determine whether the work has been properly done. All they need is access to the relevant information.\n\nWe believe it would be useful for the government, while finalising the modalities for the proposed allocations, to publish such information on the websites of the authorities concerned, preferably constituency-wise. The Information Commission could also help by clarifying the position under the RTI law and advising the authorities concerned accordingly.\n\nWhether or not individual MPs come within the purview of our RTI law need not, therefore, stand in the way of citizens keeping an eye on the use of development funds in their constituencies. Both MPs and their constituents need to bear in mind that the money in question is public money. While MPs may have a role in deciding where it could be used best, citizens have an equally legitimate right to know how it is used.",
-   "hasFullText": true,
-   "words": [
-    {
-     "w": "information",
-     "sentence": "Can citizens make use of the Right to Information (RTI) Act, 2009 to keep an eye on how the money is spent?"
-    },
-    {
-     "w": "citizens",
-     "sentence": "Can citizens make use of the Right to Information (RTI) Act, 2009 to keep an eye on how the money is spent?"
-    },
-    {
-     "w": "authorities",
-     "sentence": "Readers may recall that Section 6 of the RTI Act requires authorities to make much of the information relating to their activities, decisions and proposed work available to citizens on their own initiative."
-    },
-    {
-     "w": "authority",
-     "sentence": "Section 4 of the RTI Act gives citizens the right to obtain information from any authority covered by the law."
-    },
-    {
-     "w": "concerned",
-     "sentence": "Depending on the nature of the work, citizens may approach the Local Government Division, the Local Government Engineering Department, the district or upazila administration, or any other concerned authority."
-    },
-    {
-     "w": "approved",
-     "sentence": "The guidelines governing the scheme specifically allow citizens to obtain information under India’s RTI Act, 2005, about projects recommended by MPs, including which were approved or rejected, how much money was sanctioned, who undertook the work, and the quality of the work done."
-    },
-    {
-     "w": "projects",
-     "sentence": "Under its Members of Parliament Local Area Development Scheme (MPLADS), MPs recommend development projects, leaving their approval and implementation to district authorities and designated agencies."
-    },
-    {
-     "w": "relevant",
-     "sentence": "However, information relating to their activities, including correspondence on constituency matters, may be obtained from the relevant government departments."
-    },
-    {
-     "w": "whether",
-     "sentence": "Whether individual MPs fall within the law’s purview, however, is a different matter."
-    },
-    {
-     "w": "another",
-     "sentence": "Kenya’s experience with constituency development funds raises another question relevant to us."
-    },
-    {
-     "w": "commission",
-     "sentence": "Not satisfied with the information received, they appealed and eventually took the matter to the Information Commission."
-    },
-    {
-     "w": "constituency",
-     "sentence": "However, information relating to their activities, including correspondence on constituency matters, may be obtained from the relevant government departments."
-    }
-   ]
-  },
-  {
-   "paper": "The Daily Star",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Our approach to funding public universities deserves a rethink",
-   "date": "2026-12-15",
-   "url": "https://www.thedailystar.net/opinion/views/news/our-approach-funding-public-universities-deserves-rethink-4361076",
-   "excerpt": "A fairer approach can make higher education accessible to everyone, but not necessarily free for everyone.",
-   "fullText": "Bangladesh has limited public financial resources and several competing priorities, such as primary education, healthcare, infrastructure, poverty reduction and social protection. A large number of people in the country still live below the poverty line. The cost of living is increasing due to persistently high inflation. Simultaneously, economic growth, led by low employment, is failing to produce income-generating opportunities for young people. Getting primary healthcare services is still beyond the capacity of many. The country is also underdeveloped in terms of infrastructure, leaving a significant portion of the population at a disadvantage.\n\nFully subsidising all public university students would require the government to finance almost all educational expenses, including teachers’ salaries, research, laboratories, libraries, maintenance and infrastructure. This will certainly divert resources from other sectors that benefit a larger proportion of the population. Hence, government spending should be allocated according to social needs and available resources. Free higher education for everyone may not be financially sustainable for the country.\n\nStudents from financially well-off families often have better access to quality schools, private tutoring, coaching and other academic advantages. These students may have a greater chance of securing admission to prestigious public universities. If the government provides completely free university education to everyone, taxpayers—including low-income citizens who may never attend a university—also help finance the education of wealthier students. The proportion of indirect taxes paid mainly by relatively poor people is much higher than the direct taxes paid by the richer segment of society. This raises questions about fairness in the distribution of public resources. Universal subsidies can unintentionally benefit wealthier households more than the disadvantaged ones.\n\nUniversity graduates often gain access to better employment opportunities. Higher education can increase earning potential, career mobility and professional opportunities. Since graduates receive significant personal economic benefits, it is reasonable for those who can afford it to partially finance their own education. Public funding can still cover the portion of higher education that benefits society as a whole. Therefore, the cost of higher education should be shared between the government and individuals.\n\nIf universities depend entirely on government funding, they may become overly dependent on annual budget allocations. Limited funding can affect research facilities, laboratory equipment, faculty development, infrastructure, and academic innovation. Universities may have fewer opportunities or incentives to generate additional income for improving their educational services. A reasonable contribution from students who can afford it could provide institutions with an additional source of revenue. Thus, a diversified funding system can help universities maintain financial flexibility and improve education quality, provided that fees are transparently managed.\n\nBangladesh still needs substantial investment in basic education, particularly in rural and disadvantaged communities. Primary and secondary education benefit a much larger population and provide the foundation for future university students. Spending an excessive proportion of limited resources on free university education could reduce the funds available for improving schools, training for schoolteachers, and basic primary and secondary educational infrastructure. Hence, the government should balance its investment across all levels of education instead of directing disproportionate resources towards university education. Besides, reasonable cost-sharing by university students can encourage more responsible use of publicly funded resources.\n\nRather than completely eliminating tuition fees, the country could adopt a progressive cost-sharing model. Extremely poor students can be given a 100 percent tuition waiver and financial assistance; low-income students may be given substantial tuition subsidy; middle-income students may be allowed partial subsidy. However, wealthy students have to pay a rational share of tuition costs.\n\nThere may be questions about the operationalisation of the model. The income-based tuition policies of students must be operated under a transparent mechanism. The TIN information of the students’ guardians may be used to assess their income levels. Before that, people with taxable income should also be identified.\n\nIf the government provides completely free university education to everyone, taxpayers—including low-income citizens who may never attend a university—also help finance the education of wealthier students. The proportion of indirect taxes paid mainly by relatively poor people is much higher than the direct taxes paid by the richer segment of society. This raises questions about fairness in the distribution of public resources. Universal subsidies can unintentionally benefit wealthier households more than the disadvantaged ones. The argument against heavily subsidising higher education is not an argument against free education for poor students. The point is to avoid providing identical financial benefits to students regardless of their economic circumstances. A fairer approach can make higher education accessible to everyone, but not necessarily free for everyone. The government should protect students who cannot afford university education while encouraging those who have the financial ability to share some of its costs. This would help balance education equity, financial sustainability, institutional quality, and the country’s broader development priorities.\n\nA recent sample survey by this author on 100 students of a department in Dhaka University found that all respondents had a smartphone. More than 85 percent of students spent at least Tk 300 monthly on mobile phone data. Only one respondent did not spend any money on private tuition to help with his higher secondary education. More than 50 percent of respondents spent at least Tk 5,000 per month on private tuition. At least 40 percent of students spent more than Tk 10,000 per month on private tuition. More than 20 percent of respondents shifted from rural to urban areas after completing their secondary education, which means their education expenses, including living and accommodation, increased abruptly.\n\nFor admission into Dhaka University, all the respondents took admission at coaching centres, spending a minimum of Tk 15,000. But after admission to the university, they pay tuition of Tk 30 per month only. Almost 50 percent of them stay in residential halls and receive high subsidies on food and accommodation. But the benefit of government subsidies goes indiscriminately to all categories of students, although many students have relatively sound financial backgrounds, as evident from their lifestyle and the realities described above. What is the rationale behind giving subsidies to well-off students? Why should a poor farmer’s family, struggling to afford basic necessities, use its tax contributions to finance the university education of a wealthy family’s child?\n\nHigher education creates both public and private benefits. Therefore, its financial responsibility should be shared fairly between the government and those who can afford to pay.\n\nThe Daily Star welcomes diverse opinions on nationally important topics.",
-   "hasFullText": true,
-   "words": [
-    {
-     "w": "education",
-     "sentence": "Bangladesh has limited public financial resources and several competing priorities, such as primary education, healthcare, infrastructure, poverty reduction and social protection."
-    },
-    {
-     "w": "students",
-     "sentence": "Fully subsidising all public university students would require the government to finance almost all educational expenses, including teachers’ salaries, research, laboratories, libraries, maintenance and infrastructure."
-    },
-    {
-     "w": "university",
-     "sentence": "Fully subsidising all public university students would require the government to finance almost all educational expenses, including teachers’ salaries, research, laboratories, libraries, maintenance and infrastructure."
-    },
-    {
-     "w": "tuition",
-     "sentence": "Rather than completely eliminating tuition fees, the country could adopt a progressive cost-sharing model."
-    },
-    {
-     "w": "financial",
-     "sentence": "Bangladesh has limited public financial resources and several competing priorities, such as primary education, healthcare, infrastructure, poverty reduction and social protection."
-    },
-    {
-     "w": "resources",
-     "sentence": "Bangladesh has limited public financial resources and several competing priorities, such as primary education, healthcare, infrastructure, poverty reduction and social protection."
-    },
-    {
-     "w": "percent",
-     "sentence": "Extremely poor students can be given a 100 percent tuition waiver and financial assistance; low-income students may be given substantial tuition subsidy; middle-income students may be allowed partial subsidy."
-    },
-    {
-     "w": "benefit",
-     "sentence": "This will certainly divert resources from other sectors that benefit a larger proportion of the population."
-    },
-    {
-     "w": "everyone",
-     "sentence": "Free higher education for everyone may not be financially sustainable for the country."
-    },
-    {
-     "w": "finance",
-     "sentence": "Fully subsidising all public university students would require the government to finance almost all educational expenses, including teachers’ salaries, research, laboratories, libraries, maintenance and infrastructure."
-    },
-    {
-     "w": "infrastructure",
-     "sentence": "Bangladesh has limited public financial resources and several competing priorities, such as primary education, healthcare, infrastructure, poverty reduction and social protection."
-    },
-    {
-     "w": "private",
-     "sentence": "Students from financially well-off families often have better access to quality schools, private tutoring, coaching and other academic advantages."
-    }
-   ]
-  },
-  {
-   "paper": "The Daily Star",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Bangladesh needs a national biobank for better healthcare research",
-   "date": "2026-12-15",
-   "url": "https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061",
-   "excerpt": "The largest genetic study of Bangladeshi people in the world isn’t in Dhaka. It’s in East London.",
-   "fullText": "This remarkable science is already turning up gene variants found only in these communities. But it also raises an awkward question: why does a Bangladeshi have to move to Tower Hamlets before their DNA is studied? Part of the answer is that Bangladesh has no national biobank. There is no secure, properly governed place in the country to store the blood, tissue and DNA patients donate alongside their clinical records for future research. I work in a biobank in Sydney, and I see every day what a well-run biobank makes possible. Until we build one of our own, research on our health will keep happening somewhere else, led by someone else, on terms we didn’t set.\n\nOur health problems have changed faster than our research system. The World Health Organization estimates that non-communicable diseases such as heart disease, stroke, cancer, diabetes and chronic lung disease now cause about 71 percent of deaths in Bangladesh , and more than half of those deaths are premature. Around 1 .4 crore adults have diabetes , the seventh largest number in any country. But little is known about why these diseases hit Bangladeshis the way they do. South Asians are roughly a quarter of the world’s population, but they make up fewer than 2 percent of the people in genome-wide association studies . More than 80 percent of the genomic data behind modern medicine comes from people of European ancestry. Put simply, many of the risk calculators and dosing rules our doctors rely on were built around the bodies of populations quite dissimilar to us.\n\nThat isn’t to say nothing is happening. Dhaka-based health research institute icddr,b has decades of experience with research samples. Projahnmo Research Foundation’s team in Sylhet maintains a pregnancy biobank of samples from mothers and newborns, BRAC University took part in the multi-country South Asia Biobank , and cardiac surgeons at Bangladesh Medical University (formerly BSMMU) have launched a biobank study on heart disease . But each of these is tied to one project, often with an overseas funder. When the money runs out, samples can sit unused, and the data rarely reaches Bangladeshi researchers outside the original team.\n\nA biobank isn’t just a room full of freezers. It collects samples with proper consent, processes them to set protocols, stores them at −80 degrees Celsius or in liquid nitrogen, and links each one to anonymised clinical information. An independent committee then decides who may use the samples, and on what terms. Run well, one blood sample from a diabetic patient in Rajshahi or a tumour removed in Chattogram can feed dozens of studies over decades. The UK, Taiwan and Qatar have all built national biobanks that researchers around the world now draw on.\n\nIn 2022, the country’s largest medical university hosted a side event on biobanking at the UN General Assembly , and in January 2024, the university co-organised a roundtable in Brussels with the EU to lay the groundwork for a national biobank. Governments have changed since then. The need hasn’t.\n\nSo, what would we gain by establishing a biobank? First, better medicine. British South Asians have three to four times the risk of coronary heart disease compared to White Britons , and two to four times the risk of type 2 diabetes. Samples collected here would let us work out which genes, diets and exposures drive that risk in Bangladesh itself, and build screening tools tuned to our own population. Even the genes that govern how we process common medicines vary widely within South Asia. For example, differences in the CYP2C9 gene affect how people respond to the blood thinner warfarin.\n\nSecond, answers for families with rare diseases. Genetic studies of South Asian patients have found strong founder effects , which make certain rare inherited variants far more common in the region than elsewhere, and easier to trace. A national resource would help these families get a diagnosis at home rather than posting samples overseas, if they get one at all.\n\nThird, investment. In 2022, seven drug companies, including Pfizer, GSK and Novo Nordisk, put 25 million pounds into Genes & Health, largely because South Asian data is so scarce. A Bangladeshi biobank with strong governance could attract similar partnerships, bring in clinical trials, and create skilled jobs for laboratory scientists and data analysts.\n\nFourth, control. When samples leave the country, so does the say over how they are used and who profits from them. A national biobank lets us set the conditions: Bangladeshi co-authors, training for local staff, and benefit-sharing written into every access agreement.\n\nGetting it right matters more than getting it fast. A biobank runs on public trus t, and trust is easy to lose. When Genes & Health asked its own participants what mattered most to them about genetic testing, trust came out on top. Some of the legal groundwork now exists: the Personal Data Protection Ordinance , gazetted in November 2025, classifies genetic and health data as sensitive, stipulating stronger protection. What we still lack are clear rules for human tissue itself, covering who owns a donated sample, what consent for future research really covers, and when samples may leave the country.\n\nOn the practical side, start with a central facility in Dhaka linked to collection sites at divisional medical colleges, all working to the same protocols and feeding one shared database, so existing collections can join rather than compete. Give it an access committee that includes ethicists, clinicians and patient representatives, not just the institution that owns the freezers. Budget properly for backup power and temperature alarms, because one failed freezer can wipe out years of work. Ensure training and career paths for coordinators, technicians and data managers. Plenty of Bangladeshi scientists working abroad would gladly help in this initiative.\n\nBangladesh has done public health at scale before, from oral rehydration salts to thousands of community clinics. Chronic disease now demands the same ambition on the research side. Every year we go without a national biobank, samples given in good faith are thrown away or shipped overseas, and what they could have taught us goes with them.\n\nThe health ministry, the Bangladesh Medical Research Council, and our universities should commit to a funded, legally grounded national biobank within five years. Our patients are already giving their blood for science. We should keep it, and record what it can tell us at home.\n\nMohammad Shafayat Hossain Chowdhury is senior biobank coordinator at Melanoma Institute Australia (MIA), Australia.",
-   "hasFullText": true,
-   "words": [
-    {
-     "w": "biobank",
-     "sentence": "Part of the answer is that Bangladesh has no national biobank."
-    },
-    {
-     "w": "samples",
-     "sentence": "Dhaka-based health research institute icddr,b has decades of experience with research samples."
-    },
-    {
-     "w": "research",
-     "sentence": "There is no secure, properly governed place in the country to store the blood, tissue and DNA patients donate alongside their clinical records for future research."
-    },
-    {
-     "w": "bangladeshi",
-     "sentence": "But it also raises an awkward question: why does a Bangladeshi have to move to Tower Hamlets before their DNA is studied?"
-    },
-    {
-     "w": "disease",
-     "sentence": "The World Health Organization estimates that non-communicable diseases such as heart disease, stroke, cancer, diabetes and chronic lung disease now cause about 71 percent of deaths in Bangladesh , and more than half of those deaths are premature."
-    },
-    {
-     "w": "medical",
-     "sentence": "Projahnmo Research Foundation’s team in Sylhet maintains a pregnancy biobank of samples from mothers and newborns, BRAC University took part in the multi-country South Asia Biobank , and cardiac surgeons at Bangladesh Medical University (formerly BSMMU) have launched a biobank study on heart disease"
-    },
-    {
-     "w": "university",
-     "sentence": "Projahnmo Research Foundation’s team in Sylhet maintains a pregnancy biobank of samples from mothers and newborns, BRAC University took part in the multi-country South Asia Biobank , and cardiac surgeons at Bangladesh Medical University (formerly BSMMU) have launched a biobank study on heart disease"
-    },
-    {
-     "w": "clinical",
-     "sentence": "There is no secure, properly governed place in the country to store the blood, tissue and DNA patients donate alongside their clinical records for future research."
-    },
-    {
-     "w": "diabetes",
-     "sentence": "The World Health Organization estimates that non-communicable diseases such as heart disease, stroke, cancer, diabetes and chronic lung disease now cause about 71 percent of deaths in Bangladesh , and more than half of those deaths are premature."
-    },
-    {
-     "w": "diseases",
-     "sentence": "The World Health Organization estimates that non-communicable diseases such as heart disease, stroke, cancer, diabetes and chronic lung disease now cause about 71 percent of deaths in Bangladesh , and more than half of those deaths are premature."
-    },
-    {
-     "w": "genetic",
-     "sentence": "Genetic studies of South Asian patients have found strong founder effects , which make certain rare inherited variants far more common in the region than elsewhere, and easier to trace."
-    },
-    {
-     "w": "overseas",
-     "sentence": "But each of these is tied to one project, often with an overseas funder."
-    }
-   ]
-  },
-  {
-   "paper": "দৈনিক ইত্তেফাক",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "মোটরসাইকেলের সিসির সীমা ৩৯৯ করার সুপারিশ বিআরটিএর, শঙ্কায় নির্মাতারা ও নিরাপত্তা বিশ্লেষকেরা",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxOcy1UUFhpR3JIanhZSm1pdVAtVVJWTFhONXNjdzFaNVJMczQ3WWRZdVNXQng5NmZQOHVCc282OVRtYUhjSlo0VDJEWDZkRGRLb0FMTVdQNzdwUHh1V0tjSnNBcU1DeWpMWmNvMG9Jb0g0SG1jTlBDLUVuSjZXNDE4X1Y1aGk5dEY4UURRd3BfdzhDQUxXVE4taldFaDN0LWFKLU1tWV9xZ3BFSFU1M0kxcXp5WW1rY1ljS3JMQ3FYeHhreHE2Z01yck1wQjV1TmZwUmRRUTdUUnVwNWJZd1ZrWlNqYnMzb3VRY3Z2SUtfZ1NCTHBISWNqVjhFUERQS2VfRHpDeFpSZFphcmE0QmdUR2doM2wyN3lyQzRrUjdaX2xhZ0p0R1ZPUGZFZFhHOUlmQ0lRRFpjV0hBdWpEb25zVmk4dko1VzBFWnhSazcycFVaMjRHSzNQNURtdk82QjN2UmstcV9SWENJNVBXbjNNNndMXzlSbEtOLUtOY3Qwam4xWDU4d3d3ZTFRZXU5aDhhNjNXWFR5SnA5NXVhQkhUMzdkWlVkNG1hd05pWmFsRVdMYU1aQkVQdXJ2Nnlaa0RwX1NyQWRpRm9FMDV0aHEzVm84aDlOaER2OTU1VWVXbUY4WDRFdFZZVThWckNsV2dWc1Vjci10N1lBdzZTT1MtTHFoSnpGLWxkekNscy05eUFxY2RmdmVyR3dDTnNRbXNHRVBFYkloTktzRWF3MUV5QktZMnhWdVRkOHduSkhFdWktaEtLWndScTdSNm10YnoxRmRyRmdB0gHbBEFVX3lxTFAxY21HM0FZbUlTT1l6NWtNZTJZSTNvcXFaeHZWN0NyRkt5dUxVNkZrNzJ0NU9VakpMMjJ0bkprWmpWaGVVUEhHcUZVSTNMWDI5bU1TZmpmWW1KVFZ6Si1nNldUc3ppWkdYcE5wZ2tXWEJpS2JhOE1mWEdHU1BUazdYR25ZR2FNdVBHYmI3UDZrMXU0MzRTZzFsLVlHazgtaVc3eXM1Y0Z6YlNFX29Sd3BDb2hNaVNTSTQ5YzhpRUthUHJsWDJZejFweDlxMFVnWmJYcFJkaVgtUklUdnByX2JoSXJxY2NMMnB4UjFnNGl4UlRBQ29FNDlkZDdiZ080NG4xUVZQZzdvTlJjMUdqdkZXX2dfWVNRNVRubXZzTGNoSlNZRTZtRGlvdGMzZlJOd0NOMlRGdElMRzEzM25paDlwLXluR1FaZ0FlVTZiNThwSWMtUGdqdHVmLXg1cENwVVpscXBXTmtGVEkyLTdZeTNhTk9mNnNXbjdhQjhuM3hDMGs0M185REVCeGZiMnphOEJKeGpZSUU0RXFqQzRYbXl0MkFrZHBqSUlKaXdkZ1BYUUVoZ0ZoUG85WllsUFh4OTFoM1Q3dGlrTEtUbEhBVXNPYTNyamgwS3pwQXRMSG5VTjQ3WjVxR08yN3ZlX2RvQ1Ezc0hHNXA0UkduTnhHb2d0cmIxZ3Y5dWJkOVdpWFg5MFlJVDNsN1NQTFVkTW1JenE4Zmdob3FFNUFId2lsbVVjdHNWZ3pjWWo0Nm9tUUZZQ205cjBYREVDYWlRYjJkSTR6V2ljR1pYNFVXUQ?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "দৈনিক ইত্তেফাক",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "ক্ষমতায় এসেই নেতানিয়াহুর বিতর্কিত আইন বাতিল করল আইজেনকট সরকার",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxPU3ZDMUUtS0Rhc2NzNzA3NW5XbFlVTWc2dGRiRXVkYU9MYVJYd3ZDVDdsYkhJYVdTVk5va29tNWpoTGF2cm1PMlpJbk95eGxCYVp0cnVxX2tYbzJhZEtkSlNENHQ5a2NHM0FFWkxIQU1yNXNmalFETmxMOW5NNlh3RHRNSDYtYmpUbTlwbVBzUHZSdndEcERyMV9GUVN6OFVwS1pYOHdIZzN2aUduNnAyODhEX3lOTlNsVlVtQ0N6M2JicEpWeVRqSFhBV1V1YTdEUFVBN29KNWdwdDV4QlY5V3VKR0pUVE9DWWFkMWZTWnFaVkQtOVJvbU00eHFHM0tUeE1HSEFZOGpTeEkza09GSUw3NXNUZ0xJV2FrQ1I0NG1NOW9ITGdNdTFJc0JnTEZDcENDY0NCWDc4QU11OFZSZGFzWmx6WGVFZVBkU2VRc2hrRjdqSjJpQ3V5R0dxWXdFZ3JvV3dTTm8xREdqdVZsSWtpa3NHejh1TlZPSmVaME5ZMmdBUVVCVXhuc01GTU5aWUJSMEcxRWxROG5YZEVpUVh0RFBXRENJZ1Q0TzBzVXRGUTFQcTBVcFYxLVJydnZVSTV0Z1hhM29fLUVjYkZkRkM5NnJNXzd0Q09WWEJBc1hTRTZtMEV2OGdTMjJRb0hhRk1TVElZNlpiYlk1SjF0eEFQU21UeGE5VENkOVFXcThYUjE3SUltQ0t6UDFweW8yQWhYZWZJd0JwcENLNmhCQXZXR0g0U2x5RXpidlp30gHDBEFVX3lxTE84SVhha1hOMHd2NVZ2TUljYVljYXNySnB2a2RpQ04zUjJURnczdG9sZmlTOHFlRDZXZHJ6S0lBTXNSOERDRUdaTnhoYUoxUk91cmlVQnFFcGJRdUhUXzJDRG9xTWFOQjF4aE9Bbm9mOWtEWS1uUWlIUmhXN29FamZ0Q05iYUJIMzZRVkRNZ3hzaVFkMkNZX1pkMWRFbEVhclpYSTc5VXhPWVQ4VXY5ci12YUtpOWxEOG9wYTBmLXZhZ2sySkh5cGtvbnFhdWhiaDNvblNVeVZMQnI0eEJ1WEVWdGNEUmY4bndKc0JGcHRSVDNPeWxSMDlGU1BERDF6UFhJUWF2MS14R09jVFF1LUlFTkl6WmwzWXpJZk9VYnV6T2FiaVNsYkhMUzlzdWJmVm1LSl9sXzBadTlxVGdHOUVhZ3JwSl9fY0tPOC1TaEduQXoweENTT05udVlkWGU5Y0NxMTZOeXNsRHdmb2k3aEZIdEJuT2tzQnplRml4WTJVQWs5TVNITl9xOFlUX0tkMWlndVZGal9iSTN2MFU4Tzk1Y1ZYOHE5Sk5LQTF1czFyLUt6TThpdW03cWJ4TjZyZXo0czdRTU5kUGFidXRjcjlwdURXSGU1c0kzS1NjdENuRXdyUjRRTVZsUnZlSjlVWG96Q0VFRzdHQlhmN0lDazUyYVgwSXUwelY3MVlnUGk1NWVHQ0ZIdU41UEJYeGRmOWlFNVpoZXQ4eUhVYUFRaTFvT0k2U0lhY2o1Q1dZUlFMMVBoMA?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "দৈনিক ইত্তেফাক",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "প্রথম সংস্করণ পৃষ্ঠা: 17 - ই-পেপার | দৈনিক ই-ইত্তেফাক | - দৈনিক ই-ইত্তেফাক",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ERzFCNzE4Y1kwZktscnN5SXl1QktLTFR4V19MMXhWQXRnUkFIWUNvek8wQkQ4OW1oOUJfZE5WR09nZzdIUG5IcFVRaXh5ZUo0RkphQjl1YkIwbUlHcWozMTkzcWhfUXFiNUZjcE5ydw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "সমকাল",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "রাজনৈতিক সদিচ্ছা প্রবহমান থাকুক",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxObkZfZjAtWGZTSVpYMVdTZXhtaW1ZTGpqVUhweExaeXp5SXNGWjlCVDNXNzQ5TlByMC02SnRkVm0zNGwxVHhWa1RNMVBwQzJlaVcyalR4YXhDZVhoSmlMQk1uV081bUlhbzVUOFplN0VQVGFCd3R3aWF5Vm5xRXY2ZlQ2eE5RMkM0YUZIbXpjSGZMQ0J5UnpkM1dHcHRONEJNUlE3TTIzYkVDMWZrcTdiekdERnYwRTYxN2N1eFBXMU9ZMk9IOXZlTGhkUG14NEVJTlM3aW1xQzh4R3ZTWTk2eHlPbUp0eUI4YW1pNkNPNlB2Um5CSDF4b1YxTWstTlhYam1sX2dNUk1TQkZPczBRel90WGZYZ1BHWkFQQVBsaGlIR2d2dnMzaHpnWE85U1BKOEpfSEFBZTdnSjdrV25sTTV2TERpU1llUkNvLXBWeFhIMW5HZkVKME9yTW10NnpZWlFHYnZhWUhfcWRYTVBpRlR3cDJOYWNJcDdCXy0yejhhQ3p4a3dVelRWb0d5Q3I1cGM0d0NFQmZudGJLQ0pER09GRWVQM2hiYmc?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "সমকাল",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "আইসিজের রায় পরবর্তী কূটনীতি",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNUkhGWDJQb05mZTdwb0dPWTV4SzQ3OGJfUkt0OGZ5MWd6cEhNZ280UlpfRThmSWk4V3pqUWtDb1BfYk1OLURJNEJiSklwd3NWUDZlVFFnUEZHNWRCWG9YR3pUZVZWeHlJZElBU1JrQjVWbGd3Zk95STlYSjAwSW8tQUFyTU1JQmpWOWVCdDh3Nnl5Njl4ZF94azlWYTRqeE0wMWc2enV5MmU1S0daQ1hMcjA2eVI4Z0xmaWtwYVhsblJOVGc3dGpPbl9YbnhIcF81ajh6MWtZWTVxS1VZemN5ZUtLMFdxeUwzY1ZmekxFeDRQVU1VSWFXcmlBNnhBU1VXbHMweXZER2xLTDZwMkg0REJGZFJzMzlRd2J4Q2hFaDUxeThOMkpRUExNRVNJZ0JGR2pYR3FwdmxlSmx4c3drWDlTY056OHFFazNUSFhHNlBiTTB1YVZ3OGQ4VnphYW82ZlNRVllfeGRuOFRuV2oxUkh3WEllU1UtZUE?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "সমকাল",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "ডিমের বাজারের প্রকৃত সমীকরণ",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxObFl2WTJPUEdval8zUlNaOWc4Rl9sNkhTY0ZFQjBVSmx3UFB6OFNEZndVY0k2dGFRam1hbm5PdUN6WDZHTUQtUUY4NWFYUHh6R1JRNFQ5T2J2ME5wWkpBTV9HWVh3OHVjWWNCYmhCVkUzMjM0b3VrYWJBb0RfXzN6dzVpU01XV2F0SklkRXVrS05ZRm5rRUluMkhtcHNzM1dIRXlJNVg0OFBKTnNWc0xKWkRZN3QtSmUzSGFMbURaSHZEcEZuTkZiZHF2YW9PT2diZEpkSXhUamdhM3g1Zm1zSHFkcVdaWUlEclhPTUpHd0lJVTNsV3A1US1GSXB2NTlwSWI1UG9YeDVFQV9xRDEwQ1NvaVRDeUVxMWdERlRfeDJITEZLVEpPcEZDNHAzNWwyQlhCTF9jWGF4WVItek9adFk4bDlHbTBJS0x4LWRQUndsMGs5Z2lSNks2dHUxa2pueG1QMWtqazFYdHZsRG16MmFrNTBFSWpibEE?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "বাংলাদেশ প্রতিদিন",
-   "lang": "bn",
-   "kind": "editorial",
-   "title": "বিজয় দিবসে দর্শনার্থীদের জন্য উন্মুক্ত থাকবে নৌবাহিনীর জাহাজ - bd-pratidin.com",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NcGxSVUVZRVVGN20zN1dHTXFvRnBzYUtwZ1hfZUhFMk9qM2NscXdZQWZNdnVGMmtNRDFsZzBNVWdrcWRoMnk4V2NxdXpNbjVlZUlsM3hqcjBlMUduRk5iUHp3aGJzdw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Guardian — Opinion",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "What the medical profession got so wrong about HRT – and what it has cost women | Ranjana Srivastava",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQXzNKanBXS1pIbHN6Si1lci1JY29HRUhRU2FXZ1JUaU85Z0ozWk82QXp5QVlaeVpkUEk0YURIbFVGSE5qWFVfQ1BBano0NDV2bWh0Z2pOS2lWa3luRXJMa2ZoY1ZzSGpSYi1mZU83VEdwWVVNX05oVFQtT2dRU2tsd3pMSU9NcUgtUGgyNWxxTGZRTm45VjZaVGotTHZtRTlIYmZOaTNieV9Fc2YyckV4Vm82RC0wRlhUdzlSU3Bjc21hZWVUM2VvSGFSWHc0MWtGbk5VcXRxRktDMlEzSlJoYmQxcw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Guardian — Opinion",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT2ZSa1BlcGhGbm16V1YxY2J3Y2tpbVRFRm9sSUduV0RyX1NMRlVQU01YTHl3bVoxT1JJNU9kNGhZSFVVTlQ4UGcyYU9IVFpwdHhUTExuazFuOUE5SW0xNXFfNGVKN0drNkhjbFI2TllCZUpKeHJZdlJrOWhnVjVNNWFVTldfRE1kTHdZVkNqZHFkVEN6MXhtSjRuLVVhdlhpczNiRVZ2cVRuaTdzQ2E5YmpPb2dCX0gxb0hGMkxIT3JSdjUtME4wU2d3T3g5RUJhNS1XOFZCSGIwY1k?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "ORF — Observer Research Foundation",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Ethiopia’s Constitutional Reform and the Perils of Pseudo-Democracy",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1d6NXhWVTctZDhyNGRKZmEtOG5XQTNyaWpyWGcxVlhvNUtnZjlYclFxT1llYlNWaTJBbnR6M3h3N3Z4dV9WX3hIZ2lBMGo3VmpWZGVxMFExR2x3ZDVscllwUFphczV4eDJUeGxad2RaRzdEdjNPU3BudW0wY0xCYTFnTjJCeGxXYUNhTlQ1V183QTlwVldwcEVna0wzM21OMUNHRHg3V0gtUQ?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Stimson Center",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Why Disarmament Alone Will Not Work in Lebanon",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHQ4cUxmYjBOOHBTdGlFMzZZNWlHazlWa0piTjBKQjA2bU94aFFVM3hfb0R5N2RzMXdMd0hrYVB5bDJycUg2T0ZZSHJ1d1g5VFdFbHVsUXM5cnJkTE9SYXhKaFlIUUJ4RlE4THA2NXZqNU9YaDlBVEIxZm5hZ0NqM0tn?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Financial Times",
-   "lang": "en",
-   "kind": "news",
-   "title": "G20 summit: Trump to meet Xi in Miami",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0ttektKOFJwT1MtZFhmbTJyOVJoUENMeW1odE4zcmY4c2VNdUlnVnZnNXRGNjZRUE5NaFZpSG9lVEdaMU00ekpmY3Jodm9zbXFXejZoUXhQa2I3S2NGWUdEOHpTcUF5R2VIYy1KUU5uTzJVaWRWcHZPUThUMHViY2NEalQ?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The New York Times",
-   "lang": "en",
-   "kind": "news",
-   "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmRwbEh4b2NDZVc3a2NDMDdhbDlNRzZ3dDFXdlh3NTBJQUJGc1BlSDNKbVVFVGtjMzZxaXJjY0tUcWxQOUxUU3ZZblhEWGVWa1lBRnBZdDBWQ09QY1ktT1BYNDZzRENaMUN6ajl5bDNFNl80bUViWVhKR2lUNW12cFl6d3B1VDhEeTh4SEczbE4?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Daily Sun",
-   "lang": "en",
-   "kind": "news",
-   "title": "Bangladesh’s Economic Future: Three Challenges, One Shared Destiny",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEhjTnJsNHR5d0dvcnJDcS1XeGZWQzJMWFplRmpuQWh2LWhxY0lBOUtQS2xLczU2X1RleW9UanNPODlTVlRiTlVFTGxPLWFOZ2xrMUs1ekQ4alFWM2JoN1pZLUp5cWNDX0dnamdQcUVhOGFWNUZ1UmtDZ0V0QkRfOUlYY3pVSGJVcFlQejU3TVUweXJwOEhZWXQ2NWc5OUdrMEZRNG1GYnk?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Business Standard",
-   "lang": "en",
-   "kind": "news",
-   "title": "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVC1BVnNUUHFFN3Ffa0o0V1ozXzhiQ3JuSHpmRVF0YlQ1S2V0bUpKYUlaaFBKN01tQ1ZBUXl3R2tncTBXX3RhR1lCLTRGYnZDQ3B2V0JKYi00Uk1mYnFWTWVfQi1xX2d4NUNobGtKSmxaaTJLWkZvRmx3V25idVhxN3FwX0VtX3V5aEJQZktuaWdRdkJKd3VRNThMd1RZS0p6TXlib21DbDNGdmF1MW5BYmFqVGpvZm9QU082bnV4cjU5Q2F5UG5CdnVVVGE3YmZLQVF1Sy1pWFctTHZSZ2I0OHhHMDR1RDkwNXfSAe8BQVVfeXFMUDBGcFZqQXZXUXhkVDRNQzNLQnVHaXZTdlVjMTZ6aTFUTnkxYXJNWElLM1dva1BpbzR5QWVPazBkWGg1RDJ3SUd3aDBlb3VxUzI2TzZxMUFCeC1wRW8tRGEya0NuQmFwbFRUdEF4dW9FM2N3NGU4MjltRGF2cDhlMFQzOXJjUzhDcUhxemc3MXJfLUI0eGxyY21Hb1ZBSG1udFJDWFI2TFdWeGlDLTNyT3l1NDdfLWJHdHRxanJnR2lIbXZJMGllbjhETlE4QXZYUWJGay0xbVRWcW8zcjJTQVJZUzNIMUxPN3VHR25mbnc?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Climate Watch",
-   "lang": "en",
-   "kind": "news",
-   "title": "Himalayas to Bay of Bengal: Bangladesh calls for stronger climate cooperation",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWVzZS02Z2tFekIwNzRvTkFBVW9EMmZMZWRTZVNkX1h5QTZVYW9sU1pwTVN5TW9LQlhzSVJrUGpYbmlCWlhTeGs4VS1aRXRIOG5hVGVGX19rSERlZVJsRzVaRjJkSGp4NzQ1S3dUNTZ1ZE9pZm96cXZBT3lna0wwdDJFY01MUHE3SVlObkNMc09UUUZaOGRHVTNEeTZPVlhSYU5ZQTZZTGU?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Banglanews24",
-   "lang": "bn",
-   "kind": "news",
-   "title": "বাংলাদেশ-ভারতের মধ্যে সামরিক সংঘাতের পরিস্থিতি নেই: প্রধানমন্ত্রীর তথ্য উপদেষ্টা",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kWUNpd2hhc2dlMExxUGlCUVZKUWRFbEFpMm1UVURHYjgxS2dMNklFenFXVzhfRC1wd29EcFYxOVNDckxlN1RyWktmUmt3aHdnYm1jbUJsYUpSRmJUbnR5eUZpbEpMNEVQaHV6dW9R?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Daily Ittefaq",
-   "lang": "bn",
-   "kind": "news",
-   "title": "বাংলাদেশ সীমান্তে ১২ ফুট চওড়া পরিখা খনন করছে ভারত",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxNaUxaTHZ2NlFvN0FyLThQZ0Q0MEJaLVZXSkphUV81QW5VYzh0TmxZZXpua0I1VGNtZTVrRnBGTXE5NndhVFdoRWh1N3hLNUQ2blBvNkttN3JJZmIyY2gyS2pLOE9DUlF0WTNVM1NWRXBVQU1JWkFfRUxHSjlySnA3WjlWTXZYU2NadXMyd1VtdllkS3RqVHFKQjBMZE4wR1l6S1Rsa1BGaEt2ZS15QXVDeEVIUGJaaFpZd1Q0a3NYSnF0NDJNNkEyeGttNmV2bk1taFM0dlFkTmd5Z3NiM3VJMmhoaGE5eGJHdEI5TnhFTkd2UnVVbUkwcEJWZ1Y5UFZRWm14bFUxVFkzNEh4ajR6c1VieElMOGN1ZTZLbjN5ZXVaQkNwZ3NvSjYwb1p6OTJMY1psT1JzVmRxU3RWVWJINVRTU0hfeHFsLVBiTTFzVVFYVEo3Q01FX3RZczVCVnpLMTRfeFZrNUlhc0huR2VXV0NBN2R4NjZxZXJERl9EVU4xYkQ2MnBjYmRPbHN1TTN6UFpFRHdFcktrNUQ3aG5heGZua0JYQ1NMOENFc0FsMEI0dF9lZGNIZVVjNk9wTmRCTUNrQVVMVkJyYkhpOUdxRDI5YklacE41Z284N1k3OXRDQnMyUjJtRTFhMWZpWGJ3SElZN3VZclpCWUpiT2FUSEJyNnQ1MU9EQTNIc3FKTkprU2ZqOV8xakFmUGVYcjNIMnZQdzRXWVJ4ZGpjbEZnXzBISHJTUkt1eXRiTEJXWWVycld3MEVZYjdNSTPSAdIEQVVfeXFMTWV6SlB4S2pHeW5HWk5JLUstU0ZCeVlzaGxzOF9KcGFxZVZveENpVFc2UEhUX3R4Mm9tYnlKLXU1eU9MU25KNkxRbzIwWDBDUEpOUUp2UThSU1JiRHA2OHZuZDhsYVBQaEJQTEV2US1BbHEzSmJyZldLcTM5dklwd19neVBBUm0zcnZUcDN4azdKWUV2VE5UUDJQU3pielFSUXlnMnl5UURSMlZ2ZzFaMUJTdkZGU1E3LS1XQ2p3LWk4aXhtUmEwaDdMdkNMaGFCeGhlMlExcGtOWWZlSlk5akRBSmZCbU9mRTNqTUdBNkhlSTZ6dmh6QmM2bGhHd3MtZU5qUktpT0l6LW1KTGoycUc1RWtQektnenM2eTRjQjIwRUplSll3TVhNVkpDaWNaWmFlaV9hTFJsYzNhcU45VHczcERsTHZBUmxuaWNPekxwOWE4WDFTZGY5THlRWXFVUWwtU0dSZjFza3R3b0F5TWpVMjVKaEFTalBqVUQwUkRyUThOOGlUMU0wT0JqeDJYbkZqUEtBRlhJSExXRkJLMDV3UHEtSWhlalladWFUako4NFJIUXNJUkhxM0xoZlBpOFBiRWtJeF9iY3F3NVMyQnZQNTJINWVFU3RqVmRMQ0pjcEVVOXVnTTRyaWhEcTBaMFZ6Vk1pNk9OYzlHWEpNT29Wb3dmbHdCaC1wYjRaaG1JZjJNbDRkY2RIcW1vdFY2NDhjZ3RtNDlpSTFBbFJKbjRBOXhwX0ZRMDBnZnpJSkJjczFlby1EVlp4Y1kzbUZYcHhB?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Banglanews24",
-   "lang": "bn",
-   "kind": "news",
-   "title": "ঢাকায় বসছে আন্তর্জাতিক ব্যাডমিন্টনের দুই বড় আসর, লড়াইয়ে বিশ্বসেরা শাটলাররা",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kRGs0SnBSMDZ1U1FoSmYtZmJ5ZExjQkFvRUxOZnpPTkxpdHRjaWhPQW5TWF8yeFdwMkhPVXV1X0c1UUdUYmpqNmFPZXNLN2Y5eno4RUE1SmNLRzNhczFfQnIwZ2JTNVVmTDBB?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "medivoicebd.com",
-   "lang": "bn",
-   "kind": "news",
-   "title": "পরিবেশ ও জলবায়ু সুরক্ষায় বাংলাদেশ-মালদ্বীপের সমঝোতা স্মারক স্বাক্ষর",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxQUzVqLWh3UHRBTGNnRDVDTUx1ZF82ODJNSGx0NFFmVjdZd1VnRk1DOUpDQ0ZnQnVMT3YtLXJWSFo5QXh1VFI2ODBHVVpIYW15WmJXQTFHYzdrcDl2bjk1VlNzTy1nR0ZFamhCUk1XdFJxUGlGQ3RoaHZOUy1VRkdIZUloSGRXVUNVUG8zZWpqQXRsWkN5bjFETHpuZ3pHcm10aTFpVTZjeUlGU3VpT3RZal9SX1cxcjdicF9fVGhGa2pzYjYxRW5PVkFnZHkyRFlDT1F2aFdKNDBaT0RrMTZ1S25UNGVrUXBDaWZ0c29tdjVZU0JPc2ZHNTdKSG80Zk5kcnNBaGZobUJELWkwSWd0VWFCRGFZa0xfWlVLWVpsRXZBSHAzdUVfb0xXalI1anpSLXB1eFpwck9GZk05Y0JfZVdiNjlnZlNscmZyVm9lTGZwMmNqZ3JueUptUlctSGZ0QlU3TmMwZnNQZEI5d2NuN2JRaFdvWlZta3ZQZGowdDQzdERLLWx3eGNRd1hSOFdSdlFPNWs0NnY5eHZzY3REOGkyN0FNU2Z5QmdKbzVHZDRaaS0xOS1nX3kyQVktcGsxRWNteDh5WUJUNGZkVFRNTjgxb21TUUU3c1Q4c1UtOTNlM0FYVWxsUkNTRUpRbUY0QVFjdFc4TldQX3JkTjBGVWhhRGVxUjdINWIzRWw0bFRodXFmX1o0OGFCd2NuWHBaTEhSVVhzNVZCa3BsclRnSFpFX1V4MmwwUkRZME82U2ktQjlGQS1qdVp1ekx1dXJ4SUxHdng5R2V6V0dvd0FBeHNlMms1Y1Rvd19fMDM1N1NGWE5HVXpKMWdKYl9PNGk2SUxRRm45MDJ0ZEIxLW1laUhoSXJSOU44cXBLWDlacW1ES0JIaGg1SE1sWGd6eS1wVzVHN0IyUnRISUlSN0IwdmFIVWprMVJ5Zl9oSC11Uk1xRVBzMnRZTUZITGJtYjZsREJnU1VjRGtyVXlYREc0NnkyQUR6UUZKN0pHSzZSNWcxNlZDUTJTYV9KclJldDRxYjB3RnV3V2ZwMWlwUmc?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "khabor.com",
-   "lang": "bn",
-   "kind": "news",
-   "title": "শুল্ক বিরোধ কাটিয়ে ভারত-যুক্তরাষ্ট্রের বাণিজ্য চুক্তি চূড়ান্ত",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9iN01HbWFwVkhPcVROX2ZxS1prSmFJazFqWFZBSXFOVkk4eXJaN2ZtdDNMaVhSR2F6d2JDRW8zRnZfQ2xhUlZpT1hB?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "TV Channel Bangladesh",
-   "lang": "bn",
-   "kind": "news",
-   "title": "জি-২০ সম্মেলনে ইউক্রেন যুদ্ধ-এআই নিয়ে উত্তপ্ত আলোচনা",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQVjlXcG9QaDJFaVVBZ3lrWmtyeXhCLS1GVjJfWE5uSEd2VW1PNWplRnZhSjFNWkFtdHpjWGxNX1JsbFNHWHdJV0xjS0h3RnlLenFhNVZPa0h1QXZETzRaYnpWZlkyM2NzdEZmTXByRDRhZk5YM3JUbTF2bnE1Wm5XU0toYUF5MWdROHRfQWVHNmhUbXJHNnFiSVg1VDZlX252OWw2eElTN3l4SEs4VGZCdFhFUjczOHdMNnFSdHp2M0lyWU1oVUc4eEt1MlM3dGNKdlBJeXhmTGZCZFlwT2RzbkY0SjVUU0NUNEhHZkhwNENxNF8ybkU3cnZGa0hlSHdKRlE4aU1fSzhzSzA0UUg2Yi1jc1lub3hMWlJtdDBwRU1haFNRZ2lDbWEtVV83enlBaEY3Q192amZLZw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Daily Naya Diganta",
-   "lang": "bn",
-   "kind": "news",
-   "title": "ইরান ও ইউক্রেন যুদ্ধের ছায়ায় জি-২০ সম্মেলন, বাণিজ্যেও মতবিরোধ",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XN3I3WTI0cE5uX2ZCRzlDdEhpWFc2YnNPVmpCRjRlVlUydm1qQlJmU1B0dUlNV2hyY3JILXZXVnZrWE96OF80ZHdLemNwN0pYNVlyX3k4ZGFKUWxia1E?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Vietnam.vn",
-   "lang": "bn",
-   "kind": "news",
-   "title": "জি-২০ সম্মেলনে প্রেসিডেন্ট পুতিন 'মিয়ামি সংকেত' প্রস্তাব করেছেন: বাণিজ্য যুদ্ধে কোনো পক্ষই লাভবান হয় না।",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTURYYVBMR1VKX1lSYVJLV2hjWlBoNzlDb0NiaUpZZklxV2xJYXQtMnVpSnZOS19RSEJKTDZELVBmODJMUTBYaTN1Vzl6eE9zeVlnTHczbDQ2SUZ3Qnc2VUVOVS1NWU9oUjBpclFOYmxEN2lOOGljZDhfdzBXMENvdHk0M09rQUpQdjRoX3ZxVUdlVC1ZSHpWa0FCZ2VRQ1ExTjA1SmdmYmNNTzBHY0dJa0FfMnRHSUFYMVhNSg?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "www.lvivherald.com",
-   "lang": "en",
-   "kind": "news",
-   "title": "António Guterres and the decline of the United Nations: a wasted decade",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGJLamVzS3NLQ2g3NENtQ2NSU0R3eGNWTUFXejdSWElDR1BaeTdsS09fdE5PRll3WjRrUGU3STRrYVZIUVlwaDBWVTA4Q3dRdk5hT3QtQVNRbUp6RGNpZnZMSktpWnhENEdZdlp6U1pYUXdGalB1SVNkb0pteHJPaWJWbU5rV1h5endrNVZJakkyYTF5MXVhZXhyT2ZQNDlHWEprODMyUTRwRGM?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Chatham House",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "‘Stop talking about rejoining the EU and focus on growth’",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYWRtRmdOSkhoWkhlMVJSN3hVcVlVNkdPR2hxU3dyOVJjQ2V5ZjF5S0dlcDlqQWc4YVZiMUJtRmRqMnRVNkZyYXZ2OUVvcHIzM1drV1VYR1c1bk8zY1V0aGx5NXBRQVRVZ1Y0M0NxRGtqc1JUaUktbXVzYjJ2eUVHeWs5ejJLYjB3cEFVMElQcHVjdEpDX1BQU0RmM0hkTHFGaFh2Mko1ZlBpamI2VVZoVDROUkM?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "CSIS",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "FP-7",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TZUhUaENUV3FzVEg5NThEaWRIZVdtaU5ZOWpGcUNvOWlmTmxQYjlDOXdQUlBHeGg3NWZ1UW9ZRldDNDgzWmNQS0RCZUZMdUQzMTlnUWNMMjB2Q0lOT2lndy13?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Chatham House",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "China’s 63 ways to throttle the global economy",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXE3M3Jzckh3Z21XRFJnaGxIanpSQzBSaE4xYk0yaFpyM0pQMXNneXlwbkVITUQzNEE1cEZGcElqMDhnT0dhcVZqZGlpbXVDS0NBVnR3ODNZZkstR3dReFp0OE03ektPVl9IcURmTUpBZ3ctQkdMUkF5VE5YdXgyMFU1T3U0OWNHcEl4Rm5uekJNczJsS2djYUU5RzB5eWtncmlhMnN0RQ?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Brookings",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Today’s evolving drug crisis requires new metrics and goals",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWwtZ3pvUTBwNkxrLTREQXIzWHJQTnJZOWxmVEtrN3M1SVZxWGpFRWJ6R1hnZVhjTHZrSXI1U2V2VDVRNzZBeWlDYl83eWJvZm0zdjBha0NUOERQaVNMZDZldndsVktxenZReFR6SzNoZHBRajFjWmx3aERHYXRrZkJVSXVzWHNfSEdWSV9JdVlvdHdHOTZpMmNn?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Chatham House",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Radosław Sikorski: Russia may ‘take a decade’ to end its war on Ukraine",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTh1a2RjTTRqXzR6Q28tSnA1WEotU3RLX1U4MHFWZ0FmN1ZUU3NpbE1aNVNQNHRaTWkxTjJ0TTBNdEJ6LXY3OWxGT3lyekJET0sxYmxzcHF1M3VWU29CN0pHM2xnSDFvZVBOY2N5MUxFZ0FBNmk0c0pqdC1Ya1ZKcGdVZTdMajUzR3JiQ2tvTkloQ201Q1VENHhUdUNQRjlVTkZrdXZmemNNY01jVnJHVURRLVJpaEpQbzRabUZEWVdBczM3?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Britannica",
-   "lang": "en",
-   "kind": "news",
-   "title": "Office of the United Nations High Commissioner for Human Rights (OHCHR)",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN09zd3UzT2FiakVEbU5USVREc2ZYTGZlNWxsbXBZMkJ5dUp3dm1sZXJTV3dZSnFUbnRSeWhmM1pLMFpZUmJHWDNSemtxTUpDdTE3VUhYUUZ3bzh4ZlBjRGxkNW12OWZMdzlXWnFVV1RpdmJiYXU0RU1pSzJJU3VwSWFYR29jRV9WaXhETnpKeXVjTjhPdFoxRjFjMWw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "The Detroit News",
-   "lang": "en",
-   "kind": "news",
-   "title": "Trump opens G20 Florida summit with trade push, tensions over Ukraine",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmpiNW5WM0JvSEtqdDhUbUh1ZW5lNkdpRDZIdVAxdWNzNFRwYUR1b3pLZksyX25ZS1pVaE9QOTFaUlctcnhFRFVNRGpXaTRaUWpZM09IWWVJcVVyZ0dnRGRlYlhNd0xPelBtS0JPa1l3RkhaY2hNUUVHdkpndUhHS0ZyU2xDUXZ1NUFrMm4zelo0alBsVzhmb0RlbmhNSkR2MVhpdmdIb0tvVHVSeEdRcHJBYnh3TDlYUm5NQ2FoRTNzQQ?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Carnegie Endowment",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Drones and AI: Reconfiguring Warfare and Sovereignty in Europe",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUnJxTDFESVRkc0M4V2hnQlJobGVlSzA3cVllRnpBUU1BUExUMk12bU45Ym1hRzl1Q3JnU0ZNYnBBU25OZlpLdmJCYk5PMzhncFFKUF9pTXVEVldjVl9xVkY3VXcySWd6d3VTLV96VFpoQ2RITkdBYWlnbENVSGt2M1IwVHZQTG40MG9Ubk01MGZMNmxBYWZqbUxDbjVoMVB6LU5udWYya2lhelJqQXctX0YzTW4wdw?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "Atlantic Council",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Tracking Russia’s Everywhere War",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84cnlucGp0YmxiNGFuS20yWm15S1luVnpuWVZhSDVjbnRDb1NsaThINUpsN2tuLWd2OXNlYkExVWhYRTF1LVUtSE5qZklybjVMZzlfMDU5aGo1WElGSDhQQTFtR1NKZ1d2T3doSGpJMVBlQQ?oc=5",
-   "excerpt": "",
-   "fullText": null,
-   "hasFullText": false,
-   "words": []
-  },
-  {
-   "paper": "ORF — Observer Research Foundation",
-   "lang": "en",
-   "kind": "editorial",
-   "title": "Blue Education and Ocean Careers: Building Skills, Opportunities and Ocean-Aware Societies",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNW91M191Q2ZRY3prQ2dTc0VmRG1NSEo2aVlpc3BmWGlrZ0pTMllZXzFHLURvN2xVNVhlNjdlN0lXbmJuZ1dhdHNfUGNFZzF1eWVPTmU0bUgtbFFUWDBFbkZILUtDREY2SUVnXzBmMUJrd0Y2QTE3WmZyejFfV014M0M2LTZmZ2hsYjhlLVBzWTBRNC1peHFXX1kwSUQtcWF4TGhlSDhERTNiUDRwYmNOUFU3bHNwWWdyNFg2bw?oc=5",
    "excerpt": "",
    "fullText": null,
    "hasFullText": false,
